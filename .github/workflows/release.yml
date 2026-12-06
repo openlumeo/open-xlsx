@@ -117,7 +117,8 @@ jobs:
           mkdir bin && tar -xzf artifacts/bin-x86_64-unknown-linux-gnu/*.tar.gz -C bin
           ./bin/$BIN --version
           ./bin/$MCP --version
-          ./bin/$BIN outline "$FIXTURE" | python -c "import json, os, sys; o = json.load(sys.stdin); assert o['format'] == os.environ['FORMAT'], o; print('outline ok')"
+          ./bin/$BIN outline "$FIXTURE" > outline.json && python -c "import json; json.load(open('outline.json')); print('outline ok')"
+          ./bin/$BIN schema "$FORMAT" | python -c "import json, os, sys; o = json.load(sys.stdin); assert o['format'] == os.environ['FORMAT'], o; print('schema ok')"
           ls bin
 
   publish:

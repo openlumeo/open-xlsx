@@ -1,12 +1,16 @@
 name: release
 
-# Runs on a version tag (v0.2.0). Builds the Python wheels and the command-line and MCP binaries,
-# then publishes the wheels to PyPI through a trusted publisher (configure it on pypi.org for this
-# repository and the `pypi` environment first) and attaches the binaries to a GitHub release.
+# On a version tag (v0.2.0): builds the Python wheels, the source package and the command-line and
+# MCP binaries, checks them (verify), then publishes the wheels to PyPI through a trusted publisher
+# (configure it on pypi.org for this repository and the `pypi` environment first) and attaches the
+# binaries to a GitHub release.
+# Run by hand (Actions > release > Run workflow, or `gh workflow run release.yml`): a dry run that
+# builds and checks everything and publishes nothing.
 
 on:
   push:
     tags: ["v*"]
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -79,8 +83,46 @@ jobs:
           name: bin-${{ matrix.target }}
           path: open-xlsx-*.tar.gz
 
-  publish:
+  # Installs what was built, as a user would, before anything is published.
+  verify:
     needs: [wheels, sdist, binaries]
+    runs-on: ubuntu-latest
+    env:
+      BIN: open-xlsx
+      MCP: open-xlsx-mcp
+      MODULE: open_xlsx
+      FORMAT: xlsx
+      FIXTURE: tests/corpus/paper-evals/revenue-plan-row-insertion--revenue-plan.xlsx
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+      - name: the Linux wheel installs and opens a file
+        run: |
+          python -m venv /tmp/wheel && . /tmp/wheel/bin/activate
+          pip install artifacts/wheel-x86_64/*manylinux*x86_64*.whl
+          python -c "import os, importlib; m = importlib.import_module(os.environ['MODULE']); d = m.open(os.environ['FIXTURE']); assert d.format == os.environ['FORMAT'], d.format; assert d.verify()['passed']; print(m.__name__, m.FORMATS, d.format, 'ok')"
+      - name: the source package builds and installs
+        run: |
+          python -m venv /tmp/sdist && . /tmp/sdist/bin/activate
+          pip install artifacts/sdist/*.tar.gz
+          python -c "import os, importlib; m = importlib.import_module(os.environ['MODULE']); d = m.open(os.environ['FIXTURE']); assert d.format == os.environ['FORMAT']; print(m.__name__, 'from sdist ok')"
+      - name: the Linux binaries run
+        run: |
+          mkdir bin && tar -xzf artifacts/bin-x86_64-unknown-linux-gnu/*.tar.gz -C bin
+          ./bin/$BIN --version
+          ./bin/$MCP --version
+          ./bin/$BIN outline "$FIXTURE" | python -c "import json, os, sys; o = json.load(sys.stdin); assert o['format'] == os.environ['FORMAT'], o; print('outline ok')"
+          ls bin
+
+  publish:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [verify]
     runs-on: ubuntu-latest
     environment: pypi
     permissions:

@@ -1,7 +1,7 @@
-//! Python bindings: the `open_xlsx._native` extension module.
-//! The public API lives in `python/open_xlsx/__init__.py`.
+//! Python bindings: the `lumeo_xlsx._native` extension module.
+//! The public API lives in `python/lumeo_xlsx/__init__.py`.
 //!
-//! The package name (`open_xlsx`) is defined in pyproject.toml; build.rs
+//! The package name (`lumeo_xlsx`) is defined in pyproject.toml; build.rs
 //! passes it here as `LUMEO_PY_PACKAGE` ([`PACKAGE`]) and checks the folder
 //! and the `#[pyclass(module = ...)]` literal against it.
 
@@ -20,7 +20,7 @@ compile_error!("lumeo-py needs at least one format feature: xlsx, docx or pptx")
 /// The Python package, from pyproject.toml's `module-name` (see build.rs).
 const PACKAGE: &str = env!("LUMEO_PY_PACKAGE");
 
-/// Raise `open_xlsx.Refusal` carrying the refusal's fields.
+/// Raise `lumeo_xlsx.Refusal` carrying the refusal's fields.
 fn refusal_err(py: Python<'_>, r: &Refusal) -> PyErr {
     let built = (|| -> PyResult<PyErr> {
         let data = pythonize(py, &r.to_json())?;
@@ -60,7 +60,7 @@ fn ops_from(py: Python<'_>, ops: &Bound<'_, PyAny>) -> PyResult<Vec<Value>> {
 }
 
 /// An open document: an editing session with plan/commit/undo/verify/save.
-#[pyclass(module = "open_xlsx")]
+#[pyclass(module = "lumeo_xlsx")]
 struct Document {
     session: Session,
 }

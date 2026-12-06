@@ -1,6 +1,6 @@
 # Third-party notices
 
-open-xlsx (Lumeo Office for Excel) is licensed under MIT OR Apache-2.0 (`LICENSE-MIT`, `LICENSE-APACHE`). It includes or
+lumeo-xlsx (Lumeo Office for Excel) is licensed under MIT OR Apache-2.0 (`LICENSE-MIT`, `LICENSE-APACHE`). It includes or
 uses the following third-party material.
 
 ## Vendored code

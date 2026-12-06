@@ -1,4 +1,4 @@
-//! The command line (`open-xlsx`; the name comes from
+//! The command line (`lumeo-xlsx`; the name comes from
 //! [`lumeo_core::program`]): inspect, plan and apply agent edits to Office files.
 //!
 //! Output is one line of JSON on stdout: by default the compact report built
@@ -322,7 +322,7 @@ fn sh_quote(s: &str) -> String {
     }
 }
 
-/// `open-xlsx apply FILE OPS` as the caller wrote it (inline or piped ops
+/// `lumeo-xlsx apply FILE OPS` as the caller wrote it (inline or piped ops
 /// are not repeated).
 fn apply_command(file: &Path, ops_src: &str) -> String {
     let inline = ops_src == "-" || ops_src.trim_start().starts_with(['[', '{']);
@@ -920,7 +920,7 @@ enum AsCommand {
 
 /// The engine words a fix that is not a list of ops as a tool call, the way
 /// an MCP client makes it: `{"tool": "read", "target": "pivots"}`. On the
-/// command line that is `open-xlsx read FILE pivots`.
+/// command line that is `lumeo-xlsx read FILE pivots`.
 fn call_as_command(call: &Value, file: &str) -> AsCommand {
     let text = |k: &str| call.get(k).and_then(Value::as_str);
     let number = |k: &str| call.get(k).and_then(Value::as_u64);

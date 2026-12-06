@@ -1,4 +1,4 @@
-//! Spawn `open-xlsx-mcp` and speak raw newline-delimited JSON-RPC to it.
+//! Spawn `lumeo-xlsx-mcp` and speak raw newline-delimited JSON-RPC to it.
 
 use serde_json::{json, Value};
 use std::io::{BufRead, BufReader, Write};
@@ -15,7 +15,7 @@ struct Client {
 
 impl Client {
     fn spawn() -> Self {
-        let mut child = Command::new(env!("CARGO_BIN_EXE_open-xlsx-mcp"))
+        let mut child = Command::new(env!("CARGO_BIN_EXE_lumeo-xlsx-mcp"))
             .stdin(Stdio::piped())
             .stdout(Stdio::piped())
             .stderr(Stdio::null())

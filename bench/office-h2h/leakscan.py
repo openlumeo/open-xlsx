@@ -1,6 +1,6 @@
 """Check that nothing the CLI shows a model repeats text from Paper's benchmark tasks.
 
-A model under test reads `open-xlsx --help`, `schema`, `schema docx OP`, `schema pptx OP`
+A model under test reads `lumeo-xlsx --help`, `schema`, `schema docx OP`, `schema pptx OP`
 and the agent guides (docs/SKILL.md, docs/docx/SKILL.md, docs/pptx/SKILL.md). If an op
 example there quotes a task's instruction or fixture (an anchor text, a name, a cell and its
 list values), the example hands that task's answer to the model. This script collects every
@@ -8,7 +8,7 @@ quoted string of four or more characters that contains a space or a capital lett
 output, and reports those that occur in any Paper xlsx, docx or pptx task instruction or in the
 text of a docx or pptx task's input files. Stdlib only, no network.
 
-Usage (from the repository root, after `cargo build --release -p open-xlsx`):
+Usage (from the repository root, after `cargo build --release -p lumeo-xlsx-cli`):
     python3 -I bench/office-h2h/leakscan.py
 Exit 0 when only the allowed generic strings match, 1 otherwise.
 """
@@ -24,7 +24,7 @@ import sys
 import zipfile
 from pathlib import Path
 
-BIN = Path(os.environ.get("CARGO_TARGET_DIR", str(Path(__file__).resolve().parents[2] / "target"))) / "release" / "open-xlsx"
+BIN = Path(os.environ.get("CARGO_TARGET_DIR", str(Path(__file__).resolve().parents[2] / "target"))) / "release" / "lumeo-xlsx"
 EVALS = Path(os.environ.get("PAPER_EVALS", Path(__file__).resolve().parents[2].parent / "paper-office-evals"))
 ALLOWED: set[str] = {
     "`, `",  # punctuation between two code spans in a guide (`"6cm"`, `"40pt"`), not task text
@@ -65,7 +65,7 @@ def task_text() -> str:
 
 def main() -> int:
     if not BIN.exists():
-        print(f"build first: cargo build --release -p open-xlsx ({BIN} missing)", file=sys.stderr)
+        print(f"build first: cargo build --release -p lumeo-xlsx-cli ({BIN} missing)", file=sys.stderr)
         return 2
     shown, tasks = shown_text(), task_text()
     if not tasks:

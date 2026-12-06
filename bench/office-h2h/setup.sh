@@ -13,5 +13,5 @@ uv pip install --python venvs/openpyxl/bin/python openpyxl==3.1.5
 uv venv --python 3.13 venvs/formulas
 uv pip install --python venvs/formulas/bin/python "formulas[excel]==1.3.4"
 
-(cd "$REPO" && cargo build --release -p open-xlsx && cargo build --release -p lumeo-calc --examples)
+(cd "$REPO" && cargo build --release -p lumeo-xlsx-cli && cargo build --release -p lumeo-calc --examples)
 (cd ironcalc-oracle && CARGO_TARGET_DIR="$REPO/target/bench" cargo build --release)

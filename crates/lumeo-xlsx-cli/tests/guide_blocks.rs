@@ -21,7 +21,7 @@ fn block_op_examples_still_plan_when_enabled() {
 fn help_lists_block_features_only_when_enabled() {
     let dir = tempfile::tempdir().unwrap();
     for blocks in [true, false] {
-        let (code, out) = run_in(dir.path(), blocks, "open-xlsx --help");
+        let (code, out) = run_in(dir.path(), blocks, "lumeo-xlsx --help");
         assert_eq!(code, 0);
         assert!(
             out.lines().count() <= 48,
@@ -36,7 +36,7 @@ fn help_lists_block_features_only_when_enabled() {
             );
         }
         assert_eq!(out.split_whitespace().any(|w| w == "blocks"), blocks);
-        let (_, schema) = run_in(dir.path(), blocks, "open-xlsx schema");
+        let (_, schema) = run_in(dir.path(), blocks, "lumeo-xlsx schema");
         assert_eq!(
             schema.contains("add_row {block, values"),
             blocks,
@@ -74,7 +74,7 @@ fn block_features_are_hidden_and_refused_unless_enabled() {
     // off: no listing, no target, no op, no schema entry
     for file in ["rows.xlsx", "cols.xlsx"] {
         for full in ["", " --full"] {
-            let cmd = format!("open-xlsx outline {file} --budget 6000{full}");
+            let cmd = format!("lumeo-xlsx outline {file} --budget 6000{full}");
             let (code, off) = json(false, &cmd);
             assert_eq!(code, 0);
             let text = off.to_string();
@@ -102,16 +102,16 @@ fn block_features_are_hidden_and_refused_unless_enabled() {
             );
         }
     }
-    let (code, v) = json(false, "open-xlsx read rows.xlsx blocks");
+    let (code, v) = json(false, "lumeo-xlsx read rows.xlsx blocks");
     assert_eq!(code, 2);
     assert_eq!(v["refusal"]["kind"], "target_not_found");
-    let (code, v) = json(false, "open-xlsx read rows.xlsx 'blocks:Revenue Plan'");
+    let (code, v) = json(false, "lumeo-xlsx read rows.xlsx 'blocks:Revenue Plan'");
     assert_eq!(code, 2);
     assert!(
         !v["refusal"]["why"].as_str().unwrap().contains("blocks["),
         "{v}"
     );
-    let (code, v) = json(false, "open-xlsx plan rows.xlsx add.json");
+    let (code, v) = json(false, "lumeo-xlsx plan rows.xlsx add.json");
     assert_eq!(code, 2);
     assert_eq!(v["refusal"]["kind"], "invalid_op");
     let why = v["refusal"]["why"].as_str().unwrap();
@@ -119,7 +119,7 @@ fn block_features_are_hidden_and_refused_unless_enabled() {
         why.starts_with("unknown op 'add_row'") && !why.contains("add_col"),
         "{why}"
     );
-    for cmd in ["open-xlsx schema", "open-xlsx schema --full"] {
+    for cmd in ["lumeo-xlsx schema", "lumeo-xlsx schema --full"] {
         let (_, schema) = json(false, cmd);
         let text = schema.to_string();
         assert!(
@@ -127,32 +127,32 @@ fn block_features_are_hidden_and_refused_unless_enabled() {
             "{cmd}"
         );
     }
-    let (code, _) = json(false, "open-xlsx schema add_row");
+    let (code, _) = json(false, "lumeo-xlsx schema add_row");
     assert_eq!(code, 2, "a hidden op has no schema page");
     // "0" is off as well
     let (code, out) = run_in(
         dir.path(),
         false,
-        "LUMEO_BLOCKS=0 open-xlsx plan rows.xlsx add.json",
+        "LUMEO_BLOCKS=0 lumeo-xlsx plan rows.xlsx add.json",
     );
     assert_eq!(code, 2, "{out}");
 
     // on: all four are there
-    let (code, v) = json(true, "open-xlsx read rows.xlsx blocks");
+    let (code, v) = json(true, "lumeo-xlsx read rows.xlsx blocks");
     assert_eq!(code, 0);
     assert_eq!(v["blocks"][0]["data"], "A5:D6");
-    let (code, v) = json(true, "open-xlsx plan rows.xlsx add.json --full");
+    let (code, v) = json(true, "lumeo-xlsx plan rows.xlsx add.json --full");
     assert_eq!(code, 0, "{v}");
     assert_eq!(v["items"][0]["what"], "block_grown");
-    let (_, schema) = json(true, "open-xlsx schema --full");
+    let (_, schema) = json(true, "lumeo-xlsx schema --full");
     assert!(schema.to_string().contains("add_row") && schema.to_string().contains("\"blocks\""));
-    let (code, v) = json(true, "open-xlsx schema add_row");
+    let (code, v) = json(true, "lumeo-xlsx schema add_row");
     assert_eq!(code, 0, "{v}");
     assert_eq!(v["required"], serde_json::json!(["block", "values"]));
     // a full apply recalculates the new formula and the grown totals
     let (code, v) = json(
         true,
-        "open-xlsx apply rows.xlsx add.json --out out/rows.xlsx --full",
+        "lumeo-xlsx apply rows.xlsx add.json --out out/rows.xlsx --full",
     );
     assert_eq!(code, 0, "{v}");
     assert_eq!(v["verify"]["passed"], true);
@@ -168,7 +168,7 @@ fn block_features_are_hidden_and_refused_unless_enabled() {
     let (code, out) = run_in(
         dir.path(),
         true,
-        "open-xlsx apply rows.xlsx add.json --out out/rows2.xlsx",
+        "lumeo-xlsx apply rows.xlsx add.json --out out/rows2.xlsx",
     );
     assert_eq!(code, 0, "{out}");
     for needle in [

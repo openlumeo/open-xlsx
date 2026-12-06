@@ -5,7 +5,7 @@ members = [
     "crates/lumeo-xlsx",
     "crates/lumeo-calc",
     "crates/lumeo-office",
-    "crates/open-xlsx",
+    "crates/lumeo-xlsx-cli",
     "crates/lumeo-mcp",
     "crates/lumeo-py",
 ]
@@ -17,7 +17,7 @@ exclude = ["vendor/ironcalc"]
 version = "0.1.0"
 edition = "2021"
 license = "MIT OR Apache-2.0"
-repository = "https://github.com/openlumeo/open-xlsx"
+repository = "https://github.com/openlumeo/lumeo-xlsx"
 
 [workspace.dependencies]
 lumeo-core = { path = "crates/lumeo-core" }

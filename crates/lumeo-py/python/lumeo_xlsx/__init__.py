@@ -1,7 +1,7 @@
-"""Lumeo Office for Excel (open-xlsx): let agents edit existing .xlsx files safely.
+"""Lumeo Office for Excel (lumeo-xlsx): let agents edit existing .xlsx files safely.
 
-    import open_xlsx
-    doc = open_xlsx.open("book.xlsx")   # or open_xlsx.create("new.xlsx", sheets=["Summary"])
+    import lumeo_xlsx
+    doc = lumeo_xlsx.open("book.xlsx")   # or lumeo_xlsx.create("new.xlsx", sheets=["Summary"])
     doc.outline(budget=2000)
     receipt = doc.commit(ops, expect=doc.revision)
     assert doc.verify()["passed"]

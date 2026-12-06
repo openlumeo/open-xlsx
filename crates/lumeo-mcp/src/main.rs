@@ -1,4 +1,4 @@
-//! `open-xlsx-mcp`: an MCP server over stdio that lets a model edit existing
+//! `lumeo-xlsx-mcp`: an MCP server over stdio that lets a model edit existing
 //! Office files through lumeo-office sessions.
 //!
 //! A build with one format (`--no-default-features --features xlsx|docx|pptx`)
@@ -26,7 +26,7 @@ const DEFAULT_OUTLINE_BUDGET: usize = 2000;
 const DEFAULT_READ_LIMIT: usize = 200;
 
 #[cfg(not(any(feature = "xlsx", feature = "docx", feature = "pptx")))]
-compile_error!("open-xlsx-mcp needs at least one format feature: xlsx, docx or pptx");
+compile_error!("lumeo-xlsx-mcp needs at least one format feature: xlsx, docx or pptx");
 
 fn has(format: &str) -> bool {
     FORMATS.contains(&format)

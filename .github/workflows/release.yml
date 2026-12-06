@@ -70,27 +70,27 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
         with:
           targets: ${{ matrix.target }}
-      - run: cargo build --release --locked --target ${{ matrix.target }} -p open-xlsx -p lumeo-mcp
+      - run: cargo build --release --locked --target ${{ matrix.target }} -p lumeo-xlsx-cli -p lumeo-mcp
       - shell: bash
         run: |
           mkdir -p out
           ext=""; [ "${{ runner.os }}" = "Windows" ] && ext=".exe"
-          cp target/${{ matrix.target }}/release/open-xlsx$ext target/${{ matrix.target }}/release/open-xlsx-mcp$ext out/
+          cp target/${{ matrix.target }}/release/lumeo-xlsx$ext target/${{ matrix.target }}/release/lumeo-xlsx-mcp$ext out/
           cp LICENSE-MIT LICENSE-APACHE THIRD_PARTY_NOTICES.md out/
-          tar -czf open-xlsx-${{ github.ref_name }}-${{ matrix.target }}.tar.gz -C out .
+          tar -czf lumeo-xlsx-${{ github.ref_name }}-${{ matrix.target }}.tar.gz -C out .
       - uses: actions/upload-artifact@v4
         with:
           name: bin-${{ matrix.target }}
-          path: open-xlsx-*.tar.gz
+          path: lumeo-xlsx-*.tar.gz
 
   # Installs what was built, as a user would, before anything is published.
   verify:
     needs: [wheels, sdist, binaries]
     runs-on: ubuntu-latest
     env:
-      BIN: open-xlsx
-      MCP: open-xlsx-mcp
-      MODULE: open_xlsx
+      BIN: lumeo-xlsx
+      MCP: lumeo-xlsx-mcp
+      MODULE: lumeo_xlsx
       FORMAT: xlsx
       FIXTURE: tests/corpus/paper-evals/revenue-plan-row-insertion--revenue-plan.xlsx
     steps:

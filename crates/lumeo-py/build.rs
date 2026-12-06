@@ -3,7 +3,7 @@
 //! as `LUMEO_PY_PACKAGE` and checks the two places that cannot read it: the
 //! `python/<package>/` folder and the `#[pyclass(module = "...")]` attribute
 //! (a string literal by pyo3's rules). Renaming the package (the Lumeo Office
-//! export names it `open_xlsx`) is therefore: pyproject.toml, the folder,
+//! export names it `lumeo_xlsx`) is therefore: pyproject.toml, the folder,
 //! that one attribute; the build refuses anything that disagrees.
 
 use std::path::Path;

@@ -9,7 +9,7 @@ unmodified grader scores the output. Lumeo was added to that harness as one more
 the guide swapped. Each of Paper's five models ran each of Paper's 19 xlsx tasks once per setup,
 as in Paper's post.
 
-| | Paper (paper-xlsx) | Lumeo (open-xlsx) |
+| | Paper (paper-xlsx) | Lumeo (lumeo-xlsx) |
 |---|---|---|
 | Passed (5 models x 19 tasks x 1 trial) | 85/95 (89.5%) | 89/95 (93.7%) |
 | Mean tokens per trial | 216,033 | 79,753 (-63%) |
@@ -47,12 +47,12 @@ are not in this repository.
 ## The same tasks without a model
 
 `office-h2h/run_tasks.py` applies a fixed list of Lumeo ops to each of Paper's 19 xlsx tasks and grades the
-output with the task's own grader, copied unmodified. With this repository's `open-xlsx`, Lumeo passes 19/19.
+output with the task's own grader, copied unmodified. With this repository's `lumeo-xlsx`, Lumeo passes 19/19.
 The op lists were written by the engine's developers, with Paper's graders available
 to them: they test what the engine can express, not what a model does with it.
 
 ```sh
-cargo build --release -p open-xlsx
+cargo build --release -p lumeo-xlsx-cli
 PAPER_EVALS=/path/to/paper-office-evals python3 -I bench/office-h2h/run_tasks.py
 ```
 

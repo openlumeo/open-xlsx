@@ -1,9 +1,9 @@
-# open-xlsx
+# lumeo-xlsx
 
 Lumeo Office for Excel: a command line, an MCP server and a Python package that let AI agents edit
 existing Excel workbooks (.xlsx, .xlsm) without breaking them.
 
-An agent sends JSON ops. `open-xlsx` applies all of them or none, checks the result and saves it, and it
+An agent sends JSON ops. `lumeo-xlsx` applies all of them or none, checks the result and saves it, and it
 reports every change it made, including the ones that followed from the request. Parts of the file
 that an edit does not need are written back byte for byte. When an op cannot be done safely, it is
 refused with a reason written for a model and, when the fix is knowable, ready-to-run corrected ops.
@@ -15,7 +15,7 @@ What it covers: rows and columns inserted or deleted with every reference, name,
 
 Agents asked to change an Office file tend to unzip it and edit the XML, or to regenerate it with a
 library that drops what it does not model. Both break real files: references go stale, formatting
-and comments disappear, the application refuses to open the result or "repairs" it. open-xlsx is built
+and comments disappear, the application refuses to open the result or "repairs" it. lumeo-xlsx is built
 for the other case: a person's existing file, where everything except the requested change must
 stay as it was, and where the agent needs to know what its edit touched.
 
@@ -24,26 +24,28 @@ stay as it was, and where the agent needs to know what its edit touched.
 Needs a recent stable Rust (tested with 1.99 and 1.100).
 
 ```sh
-git clone https://github.com/openlumeo/open-xlsx && cd open-xlsx
-cargo install --path crates/open-xlsx   # the open-xlsx command
-cargo install --path crates/lumeo-mcp   # the open-xlsx-mcp server
-pip install ./crates/lumeo-py           # the Python package open_xlsx (built with maturin)
+git clone https://github.com/openlumeo/lumeo-xlsx && cd lumeo-xlsx
+cargo install --path crates/lumeo-xlsx-cli   # the lumeo-xlsx command
+cargo install --path crates/lumeo-mcp        # the lumeo-xlsx-mcp server
+pip install ./crates/lumeo-py                # the Python package lumeo_xlsx (built with maturin)
 ```
 
-Release binaries and wheels (`pip install open-xlsx`) come with tagged releases.
+Release binaries and wheels (`pip install lumeo-xlsx`) come with tagged releases.
+
+An earlier build was briefly published on PyPI as `open-xlsx` 0.1.0; it is yanked. Install `lumeo-xlsx`.
 
 ## Quick start
 
 ```sh
 cd "$(mktemp -d)"
-open-xlsx new budget.xlsx --sheet Plan '[{"op":"set_range","target":"Plan!A1:B3","values":[["Item","Cost"],["Rent",1200],["Power",150]]},{"op":"set_range","target":"Plan!A4","values":[["Total"]]},{"op":"set_formula","target":"Plan!B4","formula":"=SUM(B2:B3)"}]'
-open-xlsx outline budget.xlsx                  # sheets, headers, a sample of rows
-open-xlsx read budget.xlsx "Plan!A1:B4"        # values, formulas and computed results
-open-xlsx apply budget.xlsx '[{"op":"insert_rows","sheet":"Plan","before":4,"grow_adjacent":true},{"op":"set_range","target":"Plan!A4:B4","values":[["Water",60]]}]' --out budget-v2.xlsx
+lumeo-xlsx new budget.xlsx --sheet Plan '[{"op":"set_range","target":"Plan!A1:B3","values":[["Item","Cost"],["Rent",1200],["Power",150]]},{"op":"set_range","target":"Plan!A4","values":[["Total"]]},{"op":"set_formula","target":"Plan!B4","formula":"=SUM(B2:B3)"}]'
+lumeo-xlsx outline budget.xlsx                  # sheets, headers, a sample of rows
+lumeo-xlsx read budget.xlsx "Plan!A1:B4"        # values, formulas and computed results
+lumeo-xlsx apply budget.xlsx '[{"op":"insert_rows","sheet":"Plan","before":4,"grow_adjacent":true},{"op":"set_range","target":"Plan!A4:B4","values":[["Water",60]]}]' --out budget-v2.xlsx
 #   changed: shifted A4:B4 -> A5:B5, repaired SUM(B2:B3) -> SUM(B2:B4), recalculated 1350 -> 1410
-open-xlsx apply budget.xlsx '[{"op":"rename_sheet","sheet":"Nope","to":"Costs"}]' --out x.xlsx
+lumeo-xlsx apply budget.xlsx '[{"op":"rename_sheet","sheet":"Nope","to":"Costs"}]' --out x.xlsx
 #   exit 2, nothing written: target_not_found, with the corrected op as a ready-to-run option
-open-xlsx schema                               # every op on one line; `schema OP` for one op in detail
+lumeo-xlsx schema                               # every op on one line; `schema OP` for one op in detail
 ```
 
 Output is one line of JSON; `--full` prints the complete report. Exit codes: 0 done, 2 refused
@@ -52,20 +54,20 @@ whole manual for a model; give it to your agent as a skill.
 
 ## MCP server and Python
 
-`claude mcp add open-xlsx -- open-xlsx-mcp` (or any MCP client, stdio). Tools: open, create, outline, read, find, explain, plan, commit, verify, undo, save, close, op_schema. The server's
+`claude mcp add lumeo-xlsx -- lumeo-xlsx-mcp` (or any MCP client, stdio). Tools: open, create, outline, read, find, explain, plan, commit, verify, undo, save, close, op_schema. The server's
 instructions and tool descriptions carry the editing loop and how to act on each refusal.
 
 ```python
-import open_xlsx
+import lumeo_xlsx
 
-doc = open_xlsx.open("budget.xlsx")
+doc = lumeo_xlsx.open("budget.xlsx")
 doc.outline(budget=2000)
 receipt = doc.commit([{"op": "set", "target": "Plan!B2", "value": 1250}], expect=doc.revision)
 assert doc.verify()["passed"]
 doc.save("budget-v3.xlsx")
 ```
 
-Every failure raises `open_xlsx.Refusal` with `kind`, `where_`, `why`, `retryable` and `options`. The MCP,
+Every failure raises `lumeo_xlsx.Refusal` with `kind`, `where_`, `why`, `retryable` and `options`. The MCP,
 Python and Rust reference is [`docs/API.md`](docs/API.md).
 
 ## Benchmark: Paper's harness
@@ -73,7 +75,7 @@ Python and Rust reference is [`docs/API.md`](docs/API.md).
 Paper Instruments' published Office eval (Harbor + OpenCode, Paper's tasks and unmodified graders),
 with Lumeo added as one more setup: 19 xlsx tasks x 5 models x 1 trial per setup, Paper's method.
 
-| | Paper (paper-xlsx) | Lumeo (open-xlsx) |
+| | Paper (paper-xlsx) | Lumeo (lumeo-xlsx) |
 |---|---|---|
 | Passed (5 models x 19 tasks x 1 trial) | 85/95 (89.5%) | 89/95 (93.7%) |
 | Mean tokens per trial | 216,033 | 79,753 (-63%) |
@@ -115,7 +117,8 @@ From [`bench/office-h2h/RESULTS.md`](bench/office-h2h/RESULTS.md), on generated 
 - `crates/lumeo-core`: the package layer (safe zip intake, byte-preserving save) and the agent contract
   (ops, receipts, refusals, verify).
 - `crates/lumeo-xlsx`: the engine. `crates/lumeo-calc`: recalculation with IronCalc (vendored in `vendor/ironcalc`).
-- `crates/lumeo-office`: opens a file as an editing session. `crates/open-xlsx`: the command line.
+- `crates/lumeo-office`: opens a file as an editing session. `crates/lumeo-xlsx-cli`: the command line
+  (binary `lumeo-xlsx`; the crate is `lumeo-xlsx-cli` because `lumeo-xlsx` is the engine).
   `crates/lumeo-mcp`: the MCP server. `crates/lumeo-py`: the Python package.
 - `tests/corpus`: hostile packages, Paper's MIT eval fixtures for xlsx, and one docx and one pptx fixture that the shared tests open read-only; `tests/corpus/blocks`: generated workbooks for the block detector and the guide's examples.
 - `bench`: the benchmark scripts, specs and records.
@@ -128,9 +131,9 @@ Gates: `cargo fmt --all --check`, `cargo clippy --workspace --all-targets -- -D 
 The three repositories share one core and are exported from one source, so `lumeo-core` is the same in
 each; parts of the shared source that serve the other formats are compiled out here.
 
-- [`open-xlsx`](https://github.com/openlumeo/open-xlsx): Excel (this repository)
-- [`open-docx`](https://github.com/openlumeo/open-docx): Word
-- [`open-pptx`](https://github.com/openlumeo/open-pptx): PowerPoint
+- [`lumeo-xlsx`](https://github.com/openlumeo/lumeo-xlsx): Excel (this repository)
+- [`lumeo-docx`](https://github.com/openlumeo/lumeo-docx): Word
+- [`lumeo-pptx`](https://github.com/openlumeo/lumeo-pptx): PowerPoint
 
 ## License and credits
 

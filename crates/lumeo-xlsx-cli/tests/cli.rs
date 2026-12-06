@@ -19,7 +19,7 @@ const PPTX: &str = "paper-evals/freeze-autofit-with-explicit-sizing--eval_fixtur
 
 /// Run the binary; returns (exit code, parsed stdout JSON or Null).
 fn run(args: &[&str], stdin: Option<&str>) -> (i32, Value) {
-    let mut child = Command::new(env!("CARGO_BIN_EXE_open-xlsx"))
+    let mut child = Command::new(env!("CARGO_BIN_EXE_lumeo-xlsx"))
         .args(args)
         .stdin(Stdio::piped())
         .stdout(Stdio::piped())
@@ -43,7 +43,7 @@ fn p(name: &str) -> String {
 
 /// Run the binary; returns (exit code, stdout, stderr).
 fn text(args: &[&str]) -> (i32, String, String) {
-    let out = Command::new(env!("CARGO_BIN_EXE_open-xlsx"))
+    let out = Command::new(env!("CARGO_BIN_EXE_lumeo-xlsx"))
         .args(args)
         .output()
         .unwrap();

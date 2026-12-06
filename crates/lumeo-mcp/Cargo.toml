@@ -1,6 +1,6 @@
 [package]
 name = "lumeo-mcp"
-description = "Lumeo Office for Excel: the open-xlsx-mcp server (stdio), editing sessions on .xlsx files as MCP tools"
+description = "Lumeo Office for Excel: the lumeo-xlsx-mcp server (stdio), editing sessions on .xlsx files as MCP tools"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
@@ -8,7 +8,7 @@ repository.workspace = true
 publish = false
 
 [[bin]]
-name = "open-xlsx-mcp"
+name = "lumeo-xlsx-mcp"
 path = "src/main.rs"
 
 [features]
@@ -27,7 +27,7 @@ serde_json.workspace = true
 [dev-dependencies]
 tempfile.workspace = true
 
-# Code for the sibling formats (open-xlsx, open-docx, open-pptx share this source)
+# Code for the sibling formats (the lumeo-xlsx, lumeo-docx, lumeo-pptx repositories share this source)
 # is compiled out here; these feature names are known, not available.
 [lints.rust]
 unexpected_cfgs = { level = "warn", check-cfg = ['cfg(feature, values("docx", "pptx"))'] }

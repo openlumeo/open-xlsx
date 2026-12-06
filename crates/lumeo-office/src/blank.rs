@@ -1,5 +1,5 @@
 //! Minimal valid packages per format, used to instantiate an engine when only
-//! its op schema is wanted (`open-xlsx schema xlsx`).
+//! its op schema is wanted (`lumeo-xlsx schema xlsx`).
 
 use lumeo_core::{Refusal, RefusalKind, Result};
 use std::io::{Cursor, Write};

@@ -24,7 +24,7 @@ struct Out {
 }
 
 fn run_in(dir: &Path, args: &[&str]) -> Out {
-    let out = Command::new(env!("CARGO_BIN_EXE_open-xlsx"))
+    let out = Command::new(env!("CARGO_BIN_EXE_lumeo-xlsx"))
         .args(args)
         .current_dir(dir)
         .stdin(Stdio::null())

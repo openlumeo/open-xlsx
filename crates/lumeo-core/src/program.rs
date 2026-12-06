@@ -6,14 +6,14 @@
 //! literally anywhere else.
 //!
 //! It is a plain constant on purpose (not `option_env!`): the single-format
-//! export (`open-xlsx`, `open-docx`, `open-pptx`) rewrites the one line below,
+//! export (`lumeo-xlsx`, `lumeo-docx`, `lumeo-pptx`) rewrites the one line below,
 //! so an exported repo builds with no environment variable to remember.
 
 /// The command name. The export rewrites this line, and only this line, to
-/// `pub const PROGRAM: &str = "open-<fmt>";`.
-pub const PROGRAM: &str = "open-xlsx";
+/// `pub const PROGRAM: &str = "lumeo-<fmt>";`.
+pub const PROGRAM: &str = "lumeo-xlsx";
 
-/// The command name: `open-xlsx` in this repository.
+/// The command name: `lumeo-xlsx` in this repository.
 pub const fn program() -> &'static str {
     PROGRAM
 }

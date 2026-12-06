@@ -1,5 +1,5 @@
 {
-  "about": "Runnable examples behind the op signatures in SKILL-cli.md / SKILL-blocks.md. crates/lumeo-cli/tests/guide.rs runs every group with `open-xlsx plan` on its fixture (tests/corpus/paper-evals/<fixture>) and checks that, per op, the examples use every field the guide lists and no other. logo.png is a 1x1 PNG the test writes next to the workbook.",
+  "about": "Runnable examples behind the op signatures in SKILL-cli.md / SKILL-blocks.md. crates/lumeo-cli/tests/guide.rs runs every group with `lumeo-xlsx plan` on its fixture (tests/corpus/paper-evals/<fixture>) and checks that, per op, the examples use every field the guide lists and no other. logo.png is a 1x1 PNG the test writes next to the workbook.",
   "groups": [
     {
       "fixture": "revenue-plan-row-insertion--revenue-plan.xlsx",

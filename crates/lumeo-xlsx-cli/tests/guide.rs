@@ -35,7 +35,7 @@ fn guide_fits_and_every_command_runs() {
     let cmds = commands(&md).join("\n");
     for sub in ["outline", "read", "find", "explain", "apply", "new"] {
         assert!(
-            cmds.contains(&format!("open-xlsx {sub} ")),
+            cmds.contains(&format!("lumeo-xlsx {sub} ")),
             "the guide shows `{sub}`"
         );
     }
@@ -112,7 +112,7 @@ fn every_read_target_in_the_guide_exists() {
         let (code, out) = run_in(
             dir.path(),
             false,
-            &format!("open-xlsx read {file} \"{target}\""),
+            &format!("lumeo-xlsx read {file} \"{target}\""),
         );
         assert_eq!(code, 0, "read target `{t}` (as {target}) failed: {out}");
     }
@@ -139,7 +139,7 @@ fn guide_teaches_only_the_default_interface() {
     let (_, help) = run_in(
         tempfile::tempdir().unwrap().path(),
         false,
-        "open-xlsx apply --help",
+        "lumeo-xlsx apply --help",
     );
     for span in code_spans(&md) {
         for flag in span.split_whitespace().filter(|w| w.starts_with("--")) {
@@ -195,7 +195,7 @@ fn guide_holds_no_task_fixture_word_and_no_task_answer() {
             dir.path(),
             false,
             &format!(
-                "open-xlsx outline '{}' --full --budget 100000",
+                "lumeo-xlsx outline '{}' --full --budget 100000",
                 path.display()
             ),
         );
@@ -265,7 +265,7 @@ fn guide_holds_no_task_fixture_word_and_no_task_answer() {
 #[test]
 fn help_is_a_one_screen_cheat_sheet() {
     let dir = tempfile::tempdir().unwrap();
-    let (code, out) = run_in(dir.path(), false, "open-xlsx --help");
+    let (code, out) = run_in(dir.path(), false, "lumeo-xlsx --help");
     assert_eq!(code, 0);
     assert!(
         out.chars().count() <= HELP_MAX,
@@ -315,6 +315,6 @@ fn help_is_a_one_screen_cheat_sheet() {
         "--help must not look like a refusal"
     );
     // no arguments: the same screen
-    let (_, bare) = run_in(dir.path(), false, "open-xlsx");
+    let (_, bare) = run_in(dir.path(), false, "lumeo-xlsx");
     assert!(bare.contains("xlsx ops:"));
 }

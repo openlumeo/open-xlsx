@@ -1,21 +1,21 @@
 ---
-name: open-xlsx
-description: Edit Excel (.xlsx) files with the open-xlsx command line.
+name: lumeo-xlsx
+description: Edit Excel (.xlsx) files with the lumeo-xlsx command line.
 ---
 
-# open-xlsx
+# lumeo-xlsx
 
-Edit Excel files only with `open-xlsx`: never unzip the XML or rebuild the file with another library. Output: one line of JSON.
+Edit Excel files only with `lumeo-xlsx`: never unzip the XML or rebuild the file with another library. Output: one line of JSON.
 
 ## Commands
 
 ```sh
-open-xlsx outline book.xlsx
-open-xlsx read book.xlsx "'Order Log'!A3:D8"
-open-xlsx find book.xlsx Total
-open-xlsx explain book.xlsx "'Order Log'!D8"  # dependencies
-open-xlsx apply book.xlsx ops.json --out out/book.xlsx
-open-xlsx new out/new.xlsx --sheet Data '[{"op":"set_range","target":"Data!A1:B2","values":[["Item","Qty"],["Pens",4]]}]'
+lumeo-xlsx outline book.xlsx
+lumeo-xlsx read book.xlsx "'Order Log'!A3:D8"
+lumeo-xlsx find book.xlsx Total
+lumeo-xlsx explain book.xlsx "'Order Log'!D8"  # dependencies
+lumeo-xlsx apply book.xlsx ops.json --out out/book.xlsx
+lumeo-xlsx new out/new.xlsx --sheet Data '[{"op":"set_range","target":"Data!A1:B2","values":[["Item","Qty"],["Pens",4]]}]'
 ```
 
 `read` targets: `Sheet!A1:D9`, `Sheet`, `table:Name`, `name:Name`, `styles:Sheet!A1:D9`, `part:NAME`, and lists: `names`, `tables`, `validations`, `conditional_formats`, `charts`, `images`, `pivots`, `errors`, `parts`.
@@ -32,7 +32,7 @@ OPS is a file or inline JSON. `apply` runs all ops or none, recalculates, verifi
  {"op":"set_formula","target":"'Order Log'!D8","formula":"=B8*C8"}]
 ```
 
-`target` is sheet-qualified. `?` = optional. `*` = also takes `acknowledge_protection?`. One op with an example: `open-xlsx schema OP`.
+`target` is sheet-qualified. `?` = optional. `*` = also takes `acknowledge_protection?`. One op with an example: `lumeo-xlsx schema OP`.
 
 - `set* {target, value}`, `set_formula* {target, formula}`, `set_range* {target, values}` (2D array)
 - `insert_rows / insert_cols {sheet, before, count?, format_from?, grow_adjacent?}`: new cells copy the neighbour's format. Set `grow_adjacent: true` to add at the END of a list, so ranges ending just before it (`SUM`, names, validations, conditional formats, charts) grow too.

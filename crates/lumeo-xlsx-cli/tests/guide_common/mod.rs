@@ -56,7 +56,7 @@ fn code_blocks(md: &str, lang: &str) -> Vec<String> {
     out
 }
 
-/// `open-xlsx ...` lines of the guide's sh blocks, without trailing comments.
+/// `lumeo-xlsx ...` lines of the guide's sh blocks, without trailing comments.
 pub fn commands(md: &str) -> Vec<String> {
     code_blocks(md, "sh")
         .iter()
@@ -65,7 +65,7 @@ pub fn commands(md: &str) -> Vec<String> {
             Some((cmd, _)) => cmd.trim().to_string(),
             None => l.trim().to_string(),
         })
-        .filter(|l| l.starts_with("open-xlsx "))
+        .filter(|l| l.starts_with("lumeo-xlsx "))
         .collect()
 }
 
@@ -149,7 +149,7 @@ pub fn engine_signatures(blocks: bool) -> Signatures {
 }
 
 pub fn run_in(dir: &Path, blocks: bool, script: &str) -> (i32, String) {
-    let bin = Path::new(env!("CARGO_BIN_EXE_open-xlsx"));
+    let bin = Path::new(env!("CARGO_BIN_EXE_lumeo-xlsx"));
     let path = format!(
         "{}:{}",
         bin.parent().unwrap().display(),
@@ -215,7 +215,7 @@ pub fn run_guide_commands(md: &str, blocks: bool) -> usize {
             let (code, out) = run_in(
                 dir.path(),
                 blocks,
-                "open-xlsx apply book.xlsx quoted.json --out out/quoted.xlsx",
+                "lumeo-xlsx apply book.xlsx quoted.json --out out/quoted.xlsx",
             );
             assert_eq!(code, 0, "op quoted in the guide failed: {span}\n{out}");
             let v: Value = serde_json::from_str(out.trim()).unwrap_or(Value::Null);
@@ -259,7 +259,7 @@ pub fn run_examples(
             }
         }
         std::fs::write(dir.path().join("ops.json"), g["ops"].to_string()).unwrap();
-        let (code, out) = run_in(dir.path(), blocks, "open-xlsx plan book.xlsx ops.json");
+        let (code, out) = run_in(dir.path(), blocks, "lumeo-xlsx plan book.xlsx ops.json");
         assert_eq!(code, 0, "examples refused: {}\n{out}", g["ops"]);
     }
     used

@@ -21,7 +21,7 @@ stay as it was, and where the agent needs to know what its edit touched.
 
 ## Install from source
 
-Needs Rust 1.80 or newer.
+Needs a recent stable Rust (tested with 1.99 and 1.100).
 
 ```sh
 git clone https://github.com/openlumeo/open-xlsx && cd open-xlsx

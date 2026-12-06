@@ -1,0 +1,16 @@
+# Text files keep LF line endings on every platform (tests read guides and fixtures byte for byte).
+* text=auto eol=lf
+# Office files, images and archives are binary.
+*.xlsx binary
+*.xlsm binary
+*.docx binary
+*.docm binary
+*.pptx binary
+*.pptm binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.emf binary
+*.zip binary
+*.whl binary

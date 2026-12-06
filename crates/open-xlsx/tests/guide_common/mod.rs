@@ -32,7 +32,10 @@ pub fn fixture(name: &str) -> PathBuf {
 
 /// The default agent guide: the command-line guide every user gets.
 pub fn default_guide() -> String {
-    std::fs::read_to_string(repo().join("docs/SKILL.md")).unwrap()
+    // A checkout with CRLF line endings (git's autocrlf on Windows) reads the same as LF.
+    std::fs::read_to_string(repo().join("docs/SKILL.md"))
+        .unwrap()
+        .replace("\r\n", "\n")
 }
 
 /// Fenced code blocks of one language, in order.

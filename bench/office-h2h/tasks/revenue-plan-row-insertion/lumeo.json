@@ -1,0 +1,8 @@
+{
+  "note": "Insert at the block boundary, right above Total (what a real agent does), with grow_adjacent so the name, validation, conditional format, chart series and SUM ranges that end on row 6 grow to cover the new row; without it Excel semantics leave them on rows 5:6 and the receipt warns. The new row takes row 6's cell styles (format_from above, the default), so the currency format carries over.",
+  "ops": [
+    {"op": "insert_rows", "sheet": "Revenue Plan", "before": 7, "count": 1, "format_from": "above", "grow_adjacent": true},
+    {"op": "set_range", "target": "'Revenue Plan'!A7:C7", "values": [["Enterprise", 1250, 18]]},
+    {"op": "set_formula", "target": "'Revenue Plan'!D7", "formula": "=B7*C7"}
+  ]
+}

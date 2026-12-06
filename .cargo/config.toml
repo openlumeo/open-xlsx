@@ -1,0 +1,5 @@
+[env]
+# lumeo-py is a Python extension module: never link libpython into it, so
+# `cargo build/test --workspace` works without a Python dev install. Python
+# provides the symbols when it imports the module (maturin sets the same flag).
+PYO3_BUILD_EXTENSION_MODULE = "1"

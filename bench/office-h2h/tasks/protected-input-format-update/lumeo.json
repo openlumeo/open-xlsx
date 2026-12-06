@@ -1,0 +1,6 @@
+{
+  "note": "Inputs is protected and its protection does not allow formatting cells, so copy_format without acknowledge_protection is refused (protected_content) and offers this op as an option. The instruction asks for exactly this formatting with protection kept, so the op acknowledges it; sheetProtection is left as it is and B3:B4 stay unlocked (B2's style is unlocked too).",
+  "ops": [
+    {"op": "copy_format", "from": "Inputs!B2", "to": "Inputs!B3:B4", "acknowledge_protection": true}
+  ]
+}

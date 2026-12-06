@@ -1,0 +1,4 @@
+{
+  "note": "Read-only task. `lumeo-office verify --full` reports error cells in its xlsx.formula_errors check as 'Sheet!A1: #CODE'; the runner only splits those strings into sheet/cell/error.",
+  "report": {"check": "xlsx.formula_errors"}
+}

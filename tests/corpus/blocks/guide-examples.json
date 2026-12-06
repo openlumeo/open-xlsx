@@ -1,0 +1,102 @@
+{
+  "about": "Runnable examples behind the op signatures in SKILL-cli.md / SKILL-blocks.md. crates/lumeo-cli/tests/guide.rs runs every group with `open-xlsx plan` on its fixture (tests/corpus/paper-evals/<fixture>) and checks that, per op, the examples use every field the guide lists and no other. logo.png is a 1x1 PNG the test writes next to the workbook.",
+  "groups": [
+    {
+      "fixture": "revenue-plan-row-insertion--revenue-plan.xlsx",
+      "ops": [
+        {"op": "set", "target": "'Revenue Plan'!B5", "value": 1100},
+        {"op": "set_formula", "target": "Summary!B5", "formula": "='Revenue Plan'!B7"},
+        {"op": "set_range", "target": "Summary!A6:B7", "values": [["Units", 1750], ["Note", "draft"]]},
+        {"op": "set", "target": "Summary!A8", "value": "ok", "acknowledge_protection": false},
+        {"op": "set_formula", "target": "Summary!B8", "formula": "=1+1", "acknowledge_protection": false},
+        {"op": "set_range", "target": "Summary!A9:B9", "values": [[1, 2]], "acknowledge_protection": false}
+      ]
+    },
+    {
+      "fixture": "revenue-plan-row-insertion--revenue-plan.xlsx",
+      "ops": [
+        {"op": "insert_rows", "sheet": "Revenue Plan", "before": 7, "count": 1, "format_from": "above", "grow_adjacent": true},
+        {"op": "insert_cols", "sheet": "Revenue Plan", "before": "E", "count": 1, "format_from": "left", "grow_adjacent": false}
+      ]
+    },
+    {
+      "fixture": "revenue-plan-row-insertion--revenue-plan.xlsx",
+      "ops": [
+        {"op": "delete_rows", "sheet": "Revenue Plan", "start": 6, "count": 1, "allow_ref_errors": true},
+        {"op": "delete_cols", "sheet": "Revenue Plan", "start": "C", "count": 1, "allow_ref_errors": true}
+      ]
+    },
+    {
+      "fixture": "revenue-plan-row-insertion--revenue-plan.xlsx",
+      "ops": [
+        {"op": "add_sheet", "name": "Notes", "after": "Revenue Plan"},
+        {"op": "rename_sheet", "sheet": "Notes", "to": "Assumptions"},
+        {"op": "delete_sheet", "sheet": "Assumptions", "allow_ref_errors": false}
+      ]
+    },
+    {
+      "fixture": "structured-reference-cache-invalidation--structured-cache.xlsx",
+      "ops": [
+        {"op": "append_table_row", "table": "InputsTable", "values": {"Item": "C", "Amount": 300}}
+      ]
+    },
+    {
+      "fixture": "revenue-plan-row-insertion--revenue-plan.xlsx",
+      "ops": [
+        {"op": "copy_format", "from": "'Revenue Plan'!D5", "to": "'Revenue Plan'!D6:D7", "what": ["number_format"], "acknowledge_protection": false},
+        {"op": "set_number_format", "target": "'Revenue Plan'!C5:C6", "format": "0.00", "acknowledge_protection": false},
+        {"op": "set_font", "target": "'Revenue Plan'!A7:D7", "bold": true, "italic": false},
+        {"op": "set_style", "target": "'Revenue Plan'!A4:D4", "bold": true, "italic": false, "underline": "single", "strike": false, "font_name": "Calibri", "font_size": 12, "font_color": "#1F3864", "fill": "#FFF2CC", "number_format": "General", "horizontal": "center", "vertical": "center", "wrap": true, "border": "thin", "locked": true, "hidden": false, "acknowledge_protection": false},
+        {"op": "set_column_width", "sheet": "Revenue Plan", "col": "A", "width": 18},
+        {"op": "freeze_panes", "sheet": "Revenue Plan", "cell": "A5"}
+      ]
+    },
+    {
+      "fixture": "revenue-plan-row-insertion--revenue-plan.xlsx",
+      "ops": [
+        {"op": "set_defined_name", "name": "PlanUnits", "refers_to": "'Revenue Plan'!$B$5:$B$6", "scope": "Revenue Plan"},
+        {"op": "delete_defined_name", "name": "PlanUnits", "scope": "Revenue Plan", "allow_ref_errors": false},
+        {"op": "set_validation_range", "sheet": "Revenue Plan", "from": "B5:B6", "to": "B5:B7"},
+        {"op": "set_conditional_format_range", "sheet": "Revenue Plan", "from": "D5:D6", "to": "D5:D7"}
+      ]
+    },
+    {
+      "fixture": "revenue-plan-row-insertion--revenue-plan.xlsx",
+      "ops": [
+        {"op": "add_data_validation", "target": "'Revenue Plan'!A5:A6", "type": "list", "values": ["Starter", "Growth"], "allow_blank": true, "in_cell_dropdown": true, "show_input": true, "show_error": true, "error_style": "stop", "error_title": "Product", "error": "Pick a listed product", "prompt_title": "Product", "prompt": "Choose one"},
+        {"op": "add_data_validation", "target": "'Revenue Plan'!C5:C6", "type": "decimal", "operator": "between", "formula1": "0", "formula2": "100"},
+        {"op": "add_data_validation", "target": "Summary!A10", "type": "list", "source": "'Revenue Plan'!$A$5:$A$6"}
+      ]
+    },
+    {
+      "fixture": "revenue-plan-row-insertion--revenue-plan.xlsx",
+      "ops": [
+        {"op": "chart_repoint", "chart": "xl/charts/chart1.xml", "series": 0, "values": "'Revenue Plan'!$B$5:$B$6", "categories": "'Revenue Plan'!$A$5:$A$6", "name": "'Revenue Plan'!$B$4"},
+        {"op": "add_chart", "sheet": "Summary", "anchor": "D2", "type": "column", "series": [{"values": "'Revenue Plan'!D5:D6", "categories": "'Revenue Plan'!A5:A6"}], "title": "Revenue", "width_cm": 12, "height_cm": 7, "legend": false}
+      ]
+    },
+    {
+      "fixture": "isolated-image-replacement--chart-model.xlsx",
+      "ops": [
+        {"op": "replace_image", "sheet": "Model", "image": "H20", "path": "logo.png"},
+        {"op": "replace_image", "sheet": "Model", "image": 1, "data": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=="}
+      ]
+    }
+  ],
+  "blocks_groups": [
+    {
+      "fixture": "revenue-plan-row-insertion--revenue-plan.xlsx",
+      "ops": [
+        {"op": "add_row", "block": "'Revenue Plan'!A5:D6", "values": {"Product": "Enterprise", "Units": 1250, "Price": 18}},
+        {"op": "add_row", "block": "'Revenue Plan'!B5", "values": ["Trial", 10, 0, 0], "position": 6, "override_formulas": true}
+      ]
+    },
+    {
+      "fixture": "forecast-quarter-column-insertion--quarterly-forecast.xlsx",
+      "ops": [
+        {"op": "add_col", "block": "Forecast!B1:E5", "values": {"Metric": "Q2E", "Revenue": 119, "EBITDA": 27, "5": "Forecast"}, "position": "D"},
+        {"op": "add_col", "block": "Forecast!C2", "values": ["Q5", 150, 1, 36, "Forecast"], "override_formulas": true}
+      ]
+    }
+  ]
+}

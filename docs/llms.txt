@@ -1,0 +1,9 @@
+# open-xlsx (Lumeo Office for Excel)
+
+> Edits existing Excel (.xlsx, .xlsm) files for AI agents without breaking them: JSON ops, all-or-nothing apply, a report of every consequence, refusals with ready-to-run fixes. No network.
+
+- Command line: SKILL.md (next to this file) is the whole guide.
+- `open-xlsx --help`: every command and read target on one screen.
+- `open-xlsx schema`: one line per op. `open-xlsx schema OP`: one op with an example and its rules.
+- Output is compact JSON; add `--full` for the complete report.
+- Not needed for the command line: the MCP server (`open-xlsx-mcp`), the Python package (`open_xlsx`) and the Rust crates take the same ops and give the same refusals; their reference is docs/API.md in the source repository.

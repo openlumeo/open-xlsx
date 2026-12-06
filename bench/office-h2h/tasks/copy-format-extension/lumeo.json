@@ -1,0 +1,6 @@
+{
+  "note": "Copy all of B2's formatting (its style index is reused, styles.xml is not touched) onto B3:B5. Style-only edit: values and the B4 formula cache are kept.",
+  "ops": [
+    {"op": "copy_format", "from": "Inputs!B2", "to": "Inputs!B3:B5"}
+  ]
+}

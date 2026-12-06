@@ -1,0 +1,16 @@
+[package]
+name = "lumeo-calc"
+description = "Formula recalculation for agent-edited xlsx files (IronCalc-based; computes values, never writes files)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+lumeo-core.workspace = true
+quick-xml.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+ironcalc = "=0.9.1"
+ironcalc_base = "=0.9.1"

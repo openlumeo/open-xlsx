@@ -1,0 +1,16 @@
+[package]
+name = "ironcalc-oracle"
+version = "0.0.0"
+edition = "2021"
+publish = false
+description = "Bench-only: print IronCalc (via lumeo-calc) values for every formula cell of each xlsx given"
+
+# Standalone: not a member of the repo workspace.
+[workspace]
+
+[dependencies]
+lumeo-calc = { path = "../../../crates/lumeo-calc" }
+serde_json = "1"
+
+[patch.crates-io]
+ironcalc = { path = "../../../vendor/ironcalc" }

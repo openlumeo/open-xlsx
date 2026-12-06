@@ -1,0 +1,983 @@
+{
+ "cases": [
+  {
+   "file": "01-clean-totals.xlsx",
+   "what": "title, blank rows, header, 6 rows, totals row",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A4:D4",
+     "data": "A5:D10",
+     "totals": "A11:D11"
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "02-clean-no-totals.xlsx",
+   "what": "header in row 1, 8 rows, no totals",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A1:D1",
+     "data": "A2:D9",
+     "totals": null
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "03-clean-offset.xlsx",
+   "what": "block that starts at C6, with totals",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "C6:F6",
+     "data": "C7:F11",
+     "totals": "C12:F12"
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "04-clean-title-adjacent.xlsx",
+   "what": "title directly above the header, no blank row",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A2:D2",
+     "data": "A3:D6",
+     "totals": "A7:D7"
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "05-clean-styled.xlsx",
+   "what": "bold header, zebra fills, currency formats (styles differ per row)",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A3:D3",
+     "data": "A4:D10",
+     "totals": "A11:D11"
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "06-clean-dates.xlsx",
+   "what": "date column, text, number and a formula column; no totals",
+   "expect": [
+    {
+     "sheet": "Invoices",
+     "axis": "rows",
+     "header": "A1:D1",
+     "data": "A2:D8",
+     "totals": null
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "07-clean-two-total-rows.xlsx",
+   "what": "Total and Average rows right after the data",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A2:D2",
+     "data": "A3:D7",
+     "totals": "A8:D9"
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "08-clean-subtotal-function.xlsx",
+   "what": "totals row uses SUBTOTAL(9, ...)",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A1:D1",
+     "data": "A2:D7",
+     "totals": "A8:D8"
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "09-clean-name-validation-cf.xlsx",
+   "what": "defined name, data validation and conditional format over the data",
+   "expect": [
+    {
+     "sheet": "Plan",
+     "axis": "rows",
+     "header": "A4:D4",
+     "data": "A5:D9",
+     "totals": "A10:D10"
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "10-clean-total-after-gap.xlsx",
+   "what": "blank row between the data and a SUM that already covers the gap",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A4:D4",
+     "data": "A5:D10",
+     "totals": null
+    }
+   ],
+   "not_confident": [],
+   "note": "the detached total is a dependent, not a totals row"
+  },
+  {
+   "file": "11-clean-matrix-both-ways.xlsx",
+   "what": "products x 12 months with a total column and a totals row: a block both ways",
+   "expect": [
+    {
+     "sheet": "Matrix",
+     "axis": "rows",
+     "header": "A1:N1",
+     "data": "A2:N7",
+     "totals": "A8:N8"
+    },
+    {
+     "sheet": "Matrix",
+     "axis": "cols",
+     "header": "A1:A8",
+     "data": "B1:M8",
+     "totals": "N1:N8"
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "12-clean-grid-both-ways.xlsx",
+   "what": "metrics x quarters, numbers only, no totals: a block both ways",
+   "expect": [
+    {
+     "sheet": "Model",
+     "axis": "rows",
+     "header": "A1:E1",
+     "data": "A2:E4",
+     "totals": null
+    },
+    {
+     "sheet": "Model",
+     "axis": "cols",
+     "header": "A1:A4",
+     "data": "B1:E4",
+     "totals": null
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "13-clean-5000-rows.xlsx",
+   "what": "5,000 data rows with a totals row",
+   "expect": [
+    {
+     "sheet": "Big",
+     "axis": "rows",
+     "header": "A1:D1",
+     "data": "A2:D5001",
+     "totals": "A5002:D5002"
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "14-clean-running-sum.xlsx",
+   "what": "a running-sum column (=SUM(B$2:B2) copied down): the same relative formula",
+   "expect": [
+    {
+     "sheet": "Ledger",
+     "axis": "rows",
+     "header": "A1:C1",
+     "data": "A2:C10",
+     "totals": null
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "15-running-sum-row.xlsx",
+   "what": "months as columns with a year-to-date row (=SUM($B2:B2) copied right)",
+   "expect": [
+    {
+     "sheet": "KPI",
+     "axis": "cols",
+     "header": "A1:A3",
+     "data": "B1:F3",
+     "totals": null
+    }
+   ],
+   "not_confident": [],
+   "note": "row 2 is one record with a running sum under it, not a rows block with a totals row"
+  },
+  {
+   "file": "16-two-number-columns-both-ways.xlsx",
+   "what": "labels and two plain number columns, no formulas, no totals",
+   "expect": [
+    {
+     "sheet": "Stock",
+     "axis": "rows",
+     "header": "A1:C1",
+     "data": "A2:C6",
+     "totals": null
+    },
+    {
+     "sheet": "Stock",
+     "axis": "cols",
+     "header": "A1:A6",
+     "data": "B1:C6",
+     "totals": null
+    }
+   ],
+   "not_confident": [],
+   "note": "judgement call: by the both-directions rule the two like-typed columns are also records of a cols block (a third measure column can be added)"
+  },
+  {
+   "file": "17-stacked-different.xlsx",
+   "what": "two different blocks stacked with a blank row between",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A1:D1",
+     "data": "A2:D5",
+     "totals": "A6:D6"
+    },
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A9:D9",
+     "data": "A10:D14",
+     "totals": null
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "18-stacked-same-schema.xlsx",
+   "what": "two blocks with the same columns, each with header and totals, blank row between",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A2:D2",
+     "data": "A3:D6",
+     "totals": "A7:D7"
+    },
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A10:D10",
+     "data": "A11:D13",
+     "totals": "A14:D14"
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "19-side-by-side-same-height.xlsx",
+   "what": "two blocks side by side with a blank column between",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A2:D2",
+     "data": "A3:D7",
+     "totals": "A8:D8"
+    },
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "F2:I2",
+     "data": "F3:I7",
+     "totals": null
+    }
+   ],
+   "not_confident": [],
+   "note": "detection is per block; add_row is refused for both (a sheet row insert cuts the other)"
+  },
+  {
+   "file": "20-side-by-side-different-height.xlsx",
+   "what": "two blocks side by side, different heights",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A2:D2",
+     "data": "A3:D5",
+     "totals": "A6:D6"
+    },
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "G2:J2",
+     "data": "G3:J11",
+     "totals": null
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "21-notes-under-totals.xlsx",
+   "what": "text notes directly under the totals row",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A1:D1",
+     "data": "A2:D6",
+     "totals": "A7:D7"
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "22-notes-under-data.xlsx",
+   "what": "a text note directly under the last data row (no totals)",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A1:D1",
+     "data": "A2:D7",
+     "totals": null
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "23-notes-around.xlsx",
+   "what": "notes above and below, separated by blank rows",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A5:D5",
+     "data": "A6:D9",
+     "totals": "A10:D10"
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "24-excel-table.xlsx",
+   "what": "an Excel table (ListObject) with a calculated column",
+   "expect": [
+    {
+     "sheet": "Sales",
+     "axis": "rows",
+     "header": "A1:D1",
+     "data": "A2:D6",
+     "totals": null,
+     "table": "SalesTable"
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "25-excel-table-totals.xlsx",
+   "what": "an Excel table with a totals row",
+   "expect": [
+    {
+     "sheet": "Sales",
+     "axis": "rows",
+     "header": "A3:D3",
+     "data": "A4:D7",
+     "totals": "A8:D8",
+     "table": "OrdersTable"
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "26-periods-as-columns.xlsx",
+   "what": "quarters as columns with an FY total column",
+   "expect": [
+    {
+     "sheet": "Forecast",
+     "axis": "cols",
+     "header": "A1:A5",
+     "data": "B1:E5",
+     "totals": "F1:F5"
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "27-periods-as-columns-no-total.xlsx",
+   "what": "six months as columns, no total column",
+   "expect": [
+    {
+     "sheet": "Monthly",
+     "axis": "cols",
+     "header": "A1:A5",
+     "data": "B1:G5",
+     "totals": null
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "28-periods-with-chart.xlsx",
+   "what": "quarters as columns, a chart over one row, a summary sheet reading the FY column",
+   "expect": [
+    {
+     "sheet": "Forecast",
+     "axis": "cols",
+     "header": "A1:A4",
+     "data": "B1:E4",
+     "totals": "F1:F4"
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "29-hidden-rows.xlsx",
+   "what": "two hidden rows inside the data",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A2:D2",
+     "data": "A3:D9",
+     "totals": "A10:D10"
+    }
+   ],
+   "not_confident": [],
+   "note": "hidden rows are ordinary records"
+  },
+  {
+   "file": "30-one-row-with-totals.xlsx",
+   "what": "one data row framed by a header and a totals row",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A3:D3",
+     "data": "A4:D4",
+     "totals": "A5:D5"
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "31-one-row-no-totals.xlsx",
+   "what": "a header and one data row, nothing else",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A1:D1",
+     "data": "A2:D2",
+     "totals": null,
+     "accept": "missed"
+    }
+   ],
+   "not_confident": [],
+   "note": "one record cannot show a pattern; not reporting it is the documented limit"
+  },
+  {
+   "file": "32-unrelated-chart.xlsx",
+   "what": "a block next to a chart that plots another sheet",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A2:D2",
+     "data": "A3:D7",
+     "totals": "A8:D8"
+    }
+   ],
+   "not_confident": [
+    {
+     "sheet": "Other",
+     "range": "A1:B4",
+     "why": "no header"
+    }
+   ]
+  },
+  {
+   "file": "33-chart-on-block.xlsx",
+   "what": "a chart that plots the block's own rows, and a summary sheet",
+   "expect": [
+    {
+     "sheet": "Plan",
+     "axis": "rows",
+     "header": "A4:D4",
+     "data": "A5:D8",
+     "totals": "A9:D9"
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "34-numeric-text-whole-column.xlsx",
+   "what": "a quantity column where every number is stored as text",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A1:D1",
+     "data": "A2:D7",
+     "totals": null
+    }
+   ],
+   "not_confident": [],
+   "note": "uniform (all text); reported as text with a note"
+  },
+  {
+   "file": "35-totals-above-header.xlsx",
+   "what": "the totals row sits above the header",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A3:D3",
+     "data": "A4:D9",
+     "totals": null
+    }
+   ],
+   "not_confident": [],
+   "note": "the total above is a dependent, not a totals row"
+  },
+  {
+   "file": "36-numeric-text-some-cells.xlsx",
+   "what": "two numbers in a numeric column are stored as text",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A1:D1",
+     "data": "A2:D9",
+     "totals": null,
+     "accept": "ambiguous"
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "37-blank-cell-in-column.xlsx",
+   "what": "one missing value in a numeric column",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A2:D2",
+     "data": "A3:D8",
+     "totals": "A9:D9",
+     "accept": "ambiguous"
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "38-totals-between-header-and-data.xlsx",
+   "what": "the totals row sits between the header and the data",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A1:D1",
+     "data": "A3:D8",
+     "totals": null,
+     "accept": "ambiguous"
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "39-spacer-column-inside.xlsx",
+   "what": "an empty spacer column inside the block",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A1:E1",
+     "data": "A2:E6",
+     "totals": null,
+     "accept": "ambiguous"
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "40-lone-row-same-pattern.xlsx",
+   "what": "a clean block and, far below, one loose row with the same pattern",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A1:D1",
+     "data": "A2:D6",
+     "totals": null,
+     "accept": "ambiguous"
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "41-text-only-table.xlsx",
+   "what": "a header and rows that are all text",
+   "expect": [
+    {
+     "sheet": "People",
+     "axis": "rows",
+     "header": "A1:C1",
+     "data": "A2:C7",
+     "totals": null,
+     "accept": "missed"
+    }
+   ],
+   "not_confident": [],
+   "note": "documented limit: a block needs one non-text field"
+  },
+  {
+   "file": "42-merged-group-header-above.xlsx",
+   "what": "a merged group header above an intact header row",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A2:D2",
+     "data": "A3:D7",
+     "totals": "A8:D8",
+     "accept": "ambiguous"
+    }
+   ],
+   "not_confident": []
+  },
+  {
+   "file": "43-blank-row-inside-with-totals.xlsx",
+   "what": "a blank row in the middle; the totals cover both halves",
+   "expect": [],
+   "not_confident": [
+    {
+     "sheet": "Data",
+     "range": "A1:D9",
+     "why": "blank row inside"
+    }
+   ]
+  },
+  {
+   "file": "44-blank-row-inside-no-totals.xlsx",
+   "what": "a blank row in the middle, no totals",
+   "expect": [],
+   "not_confident": [
+    {
+     "sheet": "Data",
+     "range": "A1:D9",
+     "why": "blank row inside"
+    }
+   ]
+  },
+  {
+   "file": "45-blank-row-inside-5000.xlsx",
+   "what": "5,000 rows with one blank row in the middle",
+   "expect": [],
+   "not_confident": [
+    {
+     "sheet": "Big",
+     "range": "A1:D5002",
+     "why": "blank row inside"
+    }
+   ]
+  },
+  {
+   "file": "46-subtotals-inside.xlsx",
+   "what": "groups of rows each followed by a subtotal, then a grand total",
+   "expect": [],
+   "not_confident": [
+    {
+     "sheet": "Data",
+     "range": "A1:D10",
+     "why": "subtotals inside"
+    }
+   ]
+  },
+  {
+   "file": "47-subtotals-with-group-labels.xlsx",
+   "what": "group label rows, data rows, subtotals",
+   "expect": [],
+   "not_confident": [
+    {
+     "sheet": "Data",
+     "range": "A1:D10",
+     "why": "subtotals inside"
+    }
+   ]
+  },
+  {
+   "file": "48-mixed-formula-middle.xlsx",
+   "what": "one row holds a typed number where the others have the formula",
+   "expect": [],
+   "not_confident": [
+    {
+     "sheet": "Data",
+     "range": "A1:D9",
+     "why": "mixed formulas in a column"
+    }
+   ]
+  },
+  {
+   "file": "49-mixed-formula-last.xlsx",
+   "what": "the last row uses a different formula (a discount)",
+   "expect": [],
+   "not_confident": [
+    {
+     "sheet": "Data",
+     "range": "A1:D9",
+     "why": "mixed formulas in a column"
+    }
+   ]
+  },
+  {
+   "file": "50-mixed-formula-first.xlsx",
+   "what": "the first row uses a different formula",
+   "expect": [],
+   "not_confident": [
+    {
+     "sheet": "Data",
+     "range": "A1:D9",
+     "why": "mixed formulas in a column"
+    }
+   ]
+  },
+  {
+   "file": "51-merged-cells-inside.xlsx",
+   "what": "two data cells merged vertically",
+   "expect": [],
+   "not_confident": [
+    {
+     "sheet": "Data",
+     "range": "A1:D8",
+     "why": "merged cells inside"
+    }
+   ]
+  },
+  {
+   "file": "52-merged-header-cells.xlsx",
+   "what": "a header label merged over two columns",
+   "expect": [],
+   "not_confident": [
+    {
+     "sheet": "Data",
+     "range": "A1:D6",
+     "why": "merged header cells"
+    }
+   ]
+  },
+  {
+   "file": "53-header-missing.xlsx",
+   "what": "data starts in row 1, no header",
+   "expect": [],
+   "not_confident": [
+    {
+     "sheet": "Data",
+     "range": "A1:D6",
+     "why": "no header"
+    }
+   ]
+  },
+  {
+   "file": "54-header-missing-title-only.xlsx",
+   "what": "a title, then data rows, no header row",
+   "expect": [],
+   "not_confident": [
+    {
+     "sheet": "Data",
+     "range": "A1:D7",
+     "why": "no header"
+    }
+   ]
+  },
+  {
+   "file": "55-hard-coded-totals.xlsx",
+   "what": "the Total row holds typed numbers, not formulas",
+   "expect": [],
+   "not_confident": [
+    {
+     "sheet": "Data",
+     "range": "A1:C6",
+     "why": "hard-coded totals look like a data row"
+    }
+   ]
+  },
+  {
+   "file": "56-partial-totals.xlsx",
+   "what": "the totals row sums only the first four of six rows",
+   "expect": [],
+   "not_confident": [
+    {
+     "sheet": "Data",
+     "range": "A1:D8",
+     "why": "the total covers only part of the rows"
+    }
+   ]
+  },
+  {
+   "file": "57-repeated-header-inside.xlsx",
+   "what": "the header row is repeated in the middle; the total covers everything",
+   "expect": [],
+   "not_confident": [
+    {
+     "sheet": "Data",
+     "range": "A1:D11",
+     "why": "two candidates under one total"
+    }
+   ]
+  },
+  {
+   "file": "58-second-header-years.xlsx",
+   "what": "a second header line of years (2023, 2024, 2025), no formatting, no totals",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "cols",
+     "header": "A1:A6",
+     "data": "B1:D6",
+     "totals": null
+    }
+   ],
+   "not_confident": [
+    {
+     "sheet": "Data",
+     "range": "A1:D6",
+     "why": "row 2 is a second header line, not a record",
+     "axis": "rows"
+    }
+   ],
+   "note": "rows 2:6 share one pattern, so only the consecutive years give row 2 away; by columns it is a clean block"
+  },
+  {
+   "file": "59-second-header-years-totals.xlsx",
+   "what": "a second header line of years; the totals skip it",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "cols",
+     "header": "A1:A7",
+     "data": "B1:D7",
+     "totals": null
+    }
+   ],
+   "not_confident": [
+    {
+     "sheet": "Data",
+     "range": "A1:D7",
+     "why": "row 2 is a second header line, not a record",
+     "axis": "rows"
+    }
+   ]
+  },
+  {
+   "file": "60-second-header-styled.xlsx",
+   "what": "a bold second header line of plain numbers (targets)",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "cols",
+     "header": "A1:A6",
+     "data": "B1:D6",
+     "totals": null
+    }
+   ],
+   "not_confident": [
+    {
+     "sheet": "Data",
+     "range": "A1:D6",
+     "why": "row 2 is a second header line, not a record",
+     "axis": "rows"
+    }
+   ]
+  },
+  {
+   "file": "61-second-header-name-skips-it.xlsx",
+   "what": "a second header line of plain numbers; a defined name covers the rows below it",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "cols",
+     "header": "A1:A6",
+     "data": "B1:D6",
+     "totals": null
+    }
+   ],
+   "not_confident": [
+    {
+     "sheet": "Data",
+     "range": "A1:D6",
+     "why": "row 2 is a second header line, not a record",
+     "axis": "rows"
+    }
+   ]
+  },
+  {
+   "file": "62-units-row-under-header.xlsx",
+   "what": "a row of units (pcs, USD) between the header and the data",
+   "expect": [
+    {
+     "sheet": "Data",
+     "axis": "rows",
+     "header": "A1:D1",
+     "data": "A3:D7",
+     "totals": "A8:D8",
+     "accept": "ambiguous"
+    }
+   ],
+   "not_confident": [],
+   "note": "two lines of labels: declining is right, the header would be the units"
+  },
+  {
+   "file": "63-key-value-sheet.xlsx",
+   "what": "labels with unrelated values (number, text, date, formula): not a table",
+   "expect": [],
+   "not_confident": [
+    {
+     "sheet": "Settings",
+     "range": "A1:B6",
+     "why": "rows are not uniform"
+    }
+   ]
+  },
+  {
+   "file": "64-periods-spacer-column.xlsx",
+   "what": "periods as columns with an empty spacer column inside",
+   "expect": [],
+   "not_confident": [
+    {
+     "sheet": "Forecast",
+     "range": "A1:G4",
+     "why": "blank column inside"
+    }
+   ]
+  },
+  {
+   "file": "65-periods-mixed-formula.xlsx",
+   "what": "periods as columns; one quarter's formula row is a typed number",
+   "expect": [],
+   "not_confident": [
+    {
+     "sheet": "Forecast",
+     "range": "A1:F5",
+     "why": "mixed formulas in a row"
+    }
+   ]
+  }
+ ]
+}

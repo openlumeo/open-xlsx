@@ -1,0 +1,29 @@
+[package]
+name = "lumeo-office"
+description = "Open Office files as agent editing sessions: format dispatch over lumeo-core engines"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[features]
+default = ["xlsx"]
+# Excel edit engine plus IronCalc recalculation of cleared formula values.
+xlsx = ["dep:lumeo-xlsx", "dep:lumeo-calc"]
+
+[dependencies]
+lumeo-core.workspace = true
+lumeo-xlsx = { workspace = true, optional = true }
+lumeo-calc = { path = "../lumeo-calc", optional = true }
+quick-xml.workspace = true
+serde_json.workspace = true
+zip.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+# Code for the sibling formats (open-xlsx, open-docx, open-pptx share this source)
+# is compiled out here; these feature names are known, not available.
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(feature, values("docx", "pptx"))'] }

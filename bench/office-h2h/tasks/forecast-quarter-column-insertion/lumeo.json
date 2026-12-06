@@ -1,0 +1,13 @@
+{
+  "note": "Insert Q2E before Q3, fill it, total FY on Q2E instead of Q2, then repoint the EBITDA chart to Q2E..Q4 (D..F) with chart_repoint.",
+  "ops": [
+    {"op": "insert_cols", "sheet": "Forecast", "before": "D", "count": 1},
+    {"op": "set_range", "target": "Forecast!D1:D2", "values": [["Q2E"], [119]]},
+    {"op": "set_formula", "target": "Forecast!D3", "formula": "=D2*Drivers!$B$4"},
+    {"op": "set_range", "target": "Forecast!D4:D5", "values": [[27], ["Forecast"]]},
+    {"op": "set_formula", "target": "Forecast!G2", "formula": "=SUM(B2,D2:F2)"},
+    {"op": "set_formula", "target": "Forecast!G3", "formula": "=SUM(B3,D3:F3)"},
+    {"op": "set_formula", "target": "Forecast!G4", "formula": "=SUM(B4,D4:F4)"},
+    {"op": "chart_repoint", "chart": {"sheet": "Forecast"}, "series": 0, "values": "Forecast!$D$4:$F$4", "categories": "Forecast!$D$1:$F$1"}
+  ]
+}

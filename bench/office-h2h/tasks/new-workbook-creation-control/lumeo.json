@@ -1,0 +1,25 @@
+{
+  "create": {"sheets": ["Summary"]},
+  "note": "The grader compares the B6 validation's flags exactly with the reference (openpyxl defaults: allowBlank, showInputMessage and showErrorMessage all off), so they are set off here; Lumeo's own defaults are Excel's (on).",
+  "ops": [
+    {"op": "set_range", "target": "Summary!A1:D1", "values": [["Quarter", "Revenue", "Margin", "Gross profit"]]},
+    {"op": "set_range", "target": "Summary!A2:C5", "values": [["Q1", 100000, 0.40], ["Q2", 120000, 0.42], ["Q3", 135000, 0.43], ["Q4", 150000, 0.45]]},
+    {"op": "set_formula", "target": "Summary!D2", "formula": "=B2*C2"},
+    {"op": "set_formula", "target": "Summary!D3", "formula": "=B3*C3"},
+    {"op": "set_formula", "target": "Summary!D4", "formula": "=B4*C4"},
+    {"op": "set_formula", "target": "Summary!D5", "formula": "=B5*C5"},
+    {"op": "set_range", "target": "Summary!A6:B6", "values": [["Scenario", "Base"]]},
+    {"op": "set_font", "target": "Summary!A1:D1", "bold": true},
+    {"op": "set_number_format", "target": "Summary!B2:B5", "format": "currency0"},
+    {"op": "set_number_format", "target": "Summary!D2:D5", "format": "currency0"},
+    {"op": "set_number_format", "target": "Summary!C2:C5", "format": "percent"},
+    {"op": "set_column_width", "sheet": "Summary", "col": "A", "width": 12},
+    {"op": "set_column_width", "sheet": "Summary", "col": "B", "width": 14},
+    {"op": "set_column_width", "sheet": "Summary", "col": "C", "width": 10},
+    {"op": "set_column_width", "sheet": "Summary", "col": "D", "width": 14},
+    {"op": "add_data_validation", "target": "Summary!B6", "type": "list", "values": ["Base", "Upside", "Downside"],
+     "allow_blank": false, "show_input": false, "show_error": false},
+    {"op": "add_chart", "sheet": "Summary", "anchor": "F2", "type": "column", "title": "Quarterly revenue",
+     "series": [{"values": "Summary!B2:B5", "categories": "Summary!A2:A5", "name": "Summary!B1"}]}
+  ]
+}

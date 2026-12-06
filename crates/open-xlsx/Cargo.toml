@@ -1,0 +1,31 @@
+[package]
+name = "open-xlsx"
+description = "Lumeo Office for Excel: the open-xlsx command line (inspect, plan and apply agent edits to .xlsx files)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "open-xlsx"
+path = "src/main.rs"
+
+[features]
+default = ["xlsx"]
+xlsx = ["lumeo-office/xlsx", "dep:lumeo-xlsx"]
+
+[dependencies]
+lumeo-core.workspace = true
+lumeo-office.workspace = true
+# the op field lists behind `schema` (one line per op)
+lumeo-xlsx = { workspace = true, optional = true }
+clap.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+# Code for the sibling formats (open-xlsx, open-docx, open-pptx share this source)
+# is compiled out here; these feature names are known, not available.
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(feature, values("docx", "pptx"))'] }

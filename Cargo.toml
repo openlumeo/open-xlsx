@@ -1,0 +1,44 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/lumeo-core",
+    "crates/lumeo-xlsx",
+    "crates/lumeo-calc",
+    "crates/lumeo-office",
+    "crates/open-xlsx",
+    "crates/lumeo-mcp",
+    "crates/lumeo-py",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/openlumeo/open-xlsx"
+rust-version = "1.80"
+
+[workspace.dependencies]
+lumeo-core = { path = "crates/lumeo-core" }
+lumeo-xlsx = { path = "crates/lumeo-xlsx" }
+# Bindings turn the format on through their own `xlsx` feature, so the facade's
+# defaults are off here.
+lumeo-office = { path = "crates/lumeo-office", default-features = false }
+zip = { version = "9", default-features = false, features = ["deflate"] }
+quick-xml = "0.42"
+sha2 = "0.11"
+thiserror = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tempfile = "3"
+clap = { version = "4.6", features = ["derive"] }
+rmcp = { version = "3.11", default-features = false, features = ["server", "macros", "transport-io"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "io-std", "sync"] }
+schemars = "1"
+pyo3 = "0.30"
+pythonize = "0.30"
+regex = "1"
+
+# IronCalc 0.9.1 with its 8 import-time println! calls redirected to stderr, so
+# recalculation can never write to stdout (the MCP stdio channel). See vendor/README.md.
+[patch.crates-io]
+ironcalc = { path = "vendor/ironcalc" }

@@ -1,0 +1,6 @@
+{
+  "note": "Replace the picture anchored at H20 on Model. Its media part is shared with the 'Shared media control' picture, so replace_image gives the target its own media part and leaves the other picture alone. The path is relative to the runner's working directory (bench/office-h2h, see run_all.sh): it is the task's aux input inside the fresh task root that run_tasks.py creates.",
+  "ops": [
+    {"op": "replace_image", "sheet": "Model", "image": "H20", "path": "work/tasks/isolated-image-replacement/lumeo/app/eval_fixtures/xlsx/replacement-logo.png"}
+  ]
+}

@@ -1,0 +1,33 @@
+[package]
+name = "lumeo-mcp"
+description = "Lumeo Office for Excel: the open-xlsx-mcp server (stdio), editing sessions on .xlsx files as MCP tools"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[[bin]]
+name = "open-xlsx-mcp"
+path = "src/main.rs"
+
+[features]
+default = ["xlsx"]
+xlsx = ["lumeo-office/xlsx"]
+
+[dependencies]
+lumeo-core.workspace = true
+lumeo-office.workspace = true
+rmcp.workspace = true
+tokio.workspace = true
+schemars.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+# Code for the sibling formats (open-xlsx, open-docx, open-pptx share this source)
+# is compiled out here; these feature names are known, not available.
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(feature, values("docx", "pptx"))'] }

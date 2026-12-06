@@ -1,0 +1,1103 @@
+{
+  "corpus": {
+    "duplicate_part_name": {
+      "docx": {
+        "lumeo": {
+          "exit": 2,
+          "kind": "duplicate_part_name",
+          "peak_rss_bytes": 8323072,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "entries 'xl/Sheet.xml' and 'xl/sheet.xml' collide (OOXML part names are case-insensitive)"
+        },
+        "paper": {
+          "error": "MalformedPackageError: ZIP contains case-ambiguous member name 'xl/sheet.xml'",
+          "opened": false,
+          "peak_rss_bytes": 42074112,
+          "saved": false,
+          "seconds": 1.033,
+          "verdict": "refused",
+          "wall_s": 1.06
+        }
+      },
+      "pptx": {
+        "lumeo": {
+          "exit": 2,
+          "kind": "duplicate_part_name",
+          "peak_rss_bytes": 8355840,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "entries 'xl/Sheet.xml' and 'xl/sheet.xml' collide (OOXML part names are case-insensitive)"
+        },
+        "paper": {
+          "error": "PackageLimitError: ZIP contains case-ambiguous member name 'xl/sheet.xml'",
+          "opened": false,
+          "peak_rss_bytes": 50577408,
+          "saved": false,
+          "seconds": 3.793,
+          "verdict": "refused",
+          "wall_s": 3.83
+        }
+      },
+      "xlsx": {
+        "lumeo": {
+          "exit": 2,
+          "kind": "duplicate_part_name",
+          "peak_rss_bytes": 8339456,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "entries 'xl/Sheet.xml' and 'xl/sheet.xml' collide (OOXML part names are case-insensitive)"
+        },
+        "paper": {
+          "error": "UnsupportedStructureError: preserve-mode workbook: the archive contains ASCII-case-colliding OPC part names ('xl/Sheet.xml' / 'xl/sheet.xml'); they identify the same part. Nothing was loaded.",
+          "opened": false,
+          "peak_rss_bytes": 37306368,
+          "saved": false,
+          "seconds": 0.065,
+          "verdict": "refused",
+          "wall_s": 0.09
+        }
+      }
+    },
+    "duplicate_part_name_exact": {
+      "docx": {
+        "lumeo": {
+          "exit": 2,
+          "kind": "duplicate_part_name",
+          "peak_rss_bytes": 8306688,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "entry 'xl/sheet.xml' appears more than once in the archive, so different readers can see different content; ask for a re-saved copy"
+        },
+        "paper": {
+          "error": "MalformedPackageError: ZIP contains duplicate member name 'xl/sheet.xml'",
+          "opened": false,
+          "peak_rss_bytes": 33292288,
+          "saved": false,
+          "seconds": 0.047,
+          "verdict": "refused",
+          "wall_s": 0.08
+        }
+      },
+      "pptx": {
+        "lumeo": {
+          "exit": 2,
+          "kind": "duplicate_part_name",
+          "peak_rss_bytes": 8323072,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "entry 'xl/sheet.xml' appears more than once in the archive, so different readers can see different content; ask for a re-saved copy"
+        },
+        "paper": {
+          "error": "PackageLimitError: ZIP contains duplicate member name 'xl/sheet.xml'",
+          "opened": false,
+          "peak_rss_bytes": 40747008,
+          "saved": false,
+          "seconds": 0.065,
+          "verdict": "refused",
+          "wall_s": 0.1
+        }
+      },
+      "xlsx": {
+        "lumeo": {
+          "exit": 2,
+          "kind": "duplicate_part_name",
+          "peak_rss_bytes": 8323072,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "entry 'xl/sheet.xml' appears more than once in the archive, so different readers can see different content; ask for a re-saved copy"
+        },
+        "paper": {
+          "error": "UnsupportedStructureError: preserve-mode workbook: the archive contains duplicate ZIP entry names (xl/sheet.xml); readers may choose different copies. Nothing was loaded.",
+          "opened": false,
+          "peak_rss_bytes": 37322752,
+          "saved": false,
+          "seconds": 0.066,
+          "verdict": "refused",
+          "wall_s": 0.09
+        }
+      }
+    },
+    "not_a_zip": {
+      "docx": {
+        "lumeo": {
+          "exit": 2,
+          "kind": "not_a_zip",
+          "peak_rss_bytes": 8011776,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+        },
+        "paper": {
+          "error": "PackageNotFoundError: Package not found at 'WORK/hostile/corpus/docx/not_a_zip.docx'",
+          "opened": false,
+          "peak_rss_bytes": 33374208,
+          "saved": false,
+          "seconds": 0.041,
+          "verdict": "refused",
+          "wall_s": 0.07
+        }
+      },
+      "pptx": {
+        "lumeo": {
+          "exit": 2,
+          "kind": "not_a_zip",
+          "peak_rss_bytes": 7995392,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+        },
+        "paper": {
+          "error": "PackageNotFoundError: Package not found at 'WORK/hostile/corpus/pptx/not_a_zip.pptx'",
+          "opened": false,
+          "peak_rss_bytes": 40648704,
+          "saved": false,
+          "seconds": 0.058,
+          "verdict": "refused",
+          "wall_s": 0.09
+        }
+      },
+      "xlsx": {
+        "lumeo": {
+          "exit": 2,
+          "kind": "not_a_zip",
+          "peak_rss_bytes": 7995392,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+        },
+        "paper": {
+          "error": "UnsupportedStructureError: preserve-mode workbook has invalid ZIP structure (File is not a zip file). Nothing was loaded.",
+          "opened": false,
+          "peak_rss_bytes": 37126144,
+          "saved": false,
+          "seconds": 0.057,
+          "verdict": "refused",
+          "wall_s": 0.08
+        }
+      }
+    },
+    "suspicious_compression_ratio": {
+      "docx": {
+        "lumeo": {
+          "exit": 2,
+          "kind": "suspicious_compression_ratio",
+          "peak_rss_bytes": 8683520,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "part compresses 1028:1 (305761 -> 314572800 bytes), which looks like a zip bomb"
+        },
+        "paper": {
+          "error": "KeyError: \"no relationship of type 'http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument' in collection\"",
+          "opened": false,
+          "peak_rss_bytes": 743800832,
+          "saved": false,
+          "seconds": 0.211,
+          "verdict": "refused",
+          "wall_s": 0.25
+        }
+      },
+      "pptx": {
+        "lumeo": {
+          "exit": 2,
+          "kind": "suspicious_compression_ratio",
+          "peak_rss_bytes": 8667136,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "part compresses 1028:1 (305761 -> 314572800 bytes), which looks like a zip bomb"
+        },
+        "paper": {
+          "error": "KeyError: \"no relationship of type 'http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument' in collection\"",
+          "opened": false,
+          "peak_rss_bytes": 750845952,
+          "saved": false,
+          "seconds": 0.215,
+          "verdict": "refused",
+          "wall_s": 0.25
+        }
+      },
+      "xlsx": {
+        "lumeo": {
+          "exit": 2,
+          "kind": "suspicious_compression_ratio",
+          "peak_rss_bytes": 8683520,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "part compresses 1028:1 (305761 -> 314572800 bytes), which looks like a zip bomb"
+        },
+        "paper": {
+          "error": "OSError: File contains no valid workbook part",
+          "opened": false,
+          "peak_rss_bytes": 42450944,
+          "saved": false,
+          "seconds": 0.088,
+          "verdict": "refused",
+          "wall_s": 0.11
+        }
+      }
+    },
+    "trailing_or_leading_bytes": {
+      "docx": {
+        "lumeo": {
+          "exit": 2,
+          "kind": "trailing_or_leading_bytes",
+          "peak_rss_bytes": 7995392,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "the archive has extra bytes after its end record, so it could be read more than one way"
+        },
+        "paper": {
+          "error": "MalformedPackageError: the file does not end with an archive footer, so nothing marks where the package stops: usually bytes were appended after the archive, or the file was truncated in transfer. Word cannot open a .docx unless the archive is exactly the file. Re-saving the document fixes an appended tail; a truncated fi",
+          "opened": false,
+          "peak_rss_bytes": 33390592,
+          "saved": false,
+          "seconds": 0.041,
+          "verdict": "refused",
+          "wall_s": 0.07
+        }
+      },
+      "pptx": {
+        "lumeo": {
+          "exit": 2,
+          "kind": "trailing_or_leading_bytes",
+          "peak_rss_bytes": 7995392,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "the archive has extra bytes after its end record, so it could be read more than one way"
+        },
+        "paper": {
+          "error": "PackageLimitError: ZIP package has no end-of-central-directory record accounting for the end of the file: either bytes were appended after the archive, or the record declares an archive comment that is not there; PowerPoint refuses a package in this state, so remove the trailing bytes or re-save the package",
+          "opened": false,
+          "peak_rss_bytes": 40697856,
+          "saved": false,
+          "seconds": 0.053,
+          "verdict": "refused",
+          "wall_s": 0.08
+        }
+      },
+      "xlsx": {
+        "lumeo": {
+          "exit": 2,
+          "kind": "trailing_or_leading_bytes",
+          "peak_rss_bytes": 7979008,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "the archive has extra bytes after its end record, so it could be read more than one way"
+        },
+        "paper": {
+          "error": "OSError: File contains no valid workbook part",
+          "opened": false,
+          "peak_rss_bytes": 37421056,
+          "saved": false,
+          "seconds": 0.055,
+          "verdict": "refused",
+          "wall_s": 0.08
+        }
+      }
+    },
+    "unsafe_part_name": {
+      "docx": {
+        "lumeo": {
+          "exit": 2,
+          "kind": "unsafe_part_name",
+          "peak_rss_bytes": 8323072,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "part name has an empty, '.' or '..' segment"
+        },
+        "paper": {
+          "error": "MalformedPackageError: ZIP member name '../evil.xml' has a noncanonical path segment",
+          "opened": false,
+          "peak_rss_bytes": 33439744,
+          "saved": false,
+          "seconds": 0.038,
+          "verdict": "refused",
+          "wall_s": 0.08
+        }
+      },
+      "pptx": {
+        "lumeo": {
+          "exit": 2,
+          "kind": "unsafe_part_name",
+          "peak_rss_bytes": 8323072,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "part name has an empty, '.' or '..' segment"
+        },
+        "paper": {
+          "error": "PackageLimitError: ZIP member name '../evil.xml' has a noncanonical path segment",
+          "opened": false,
+          "peak_rss_bytes": 40599552,
+          "saved": false,
+          "seconds": 0.057,
+          "verdict": "refused",
+          "wall_s": 0.08
+        }
+      },
+      "xlsx": {
+        "lumeo": {
+          "exit": 2,
+          "kind": "unsafe_part_name",
+          "peak_rss_bytes": 8339456,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "part name has an empty, '.' or '..' segment"
+        },
+        "paper": {
+          "error": "OSError: File contains no valid workbook part",
+          "opened": false,
+          "peak_rss_bytes": 37388288,
+          "saved": false,
+          "seconds": 0.052,
+          "verdict": "refused",
+          "wall_s": 0.08
+        }
+      }
+    },
+    "unsafe_part_name_absolute": {
+      "docx": {
+        "lumeo": {
+          "exit": 2,
+          "kind": "unsafe_part_name",
+          "peak_rss_bytes": 8290304,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "part names must be relative, use forward slashes and contain no NUL"
+        },
+        "paper": {
+          "error": "MalformedPackageError: ZIP member name '/etc/evil.xml' is noncanonical",
+          "opened": false,
+          "peak_rss_bytes": 33439744,
+          "saved": false,
+          "seconds": 0.039,
+          "verdict": "refused",
+          "wall_s": 0.06
+        }
+      },
+      "pptx": {
+        "lumeo": {
+          "exit": 2,
+          "kind": "unsafe_part_name",
+          "peak_rss_bytes": 8339456,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "part names must be relative, use forward slashes and contain no NUL"
+        },
+        "paper": {
+          "error": "PackageLimitError: ZIP member name '/etc/evil.xml' is noncanonical",
+          "opened": false,
+          "peak_rss_bytes": 40697856,
+          "saved": false,
+          "seconds": 0.053,
+          "verdict": "refused",
+          "wall_s": 0.08
+        }
+      },
+      "xlsx": {
+        "lumeo": {
+          "exit": 2,
+          "kind": "unsafe_part_name",
+          "peak_rss_bytes": 8323072,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "part names must be relative, use forward slashes and contain no NUL"
+        },
+        "paper": {
+          "error": "OSError: File contains no valid workbook part",
+          "opened": false,
+          "peak_rss_bytes": 37404672,
+          "saved": false,
+          "seconds": 0.052,
+          "verdict": "refused",
+          "wall_s": 0.08
+        }
+      }
+    },
+    "valid_minimal": {
+      "docx": {
+        "lumeo": {
+          "exit": 0,
+          "peak_rss_bytes": 8273920,
+          "verdict": "accepted",
+          "wall_s": 0.0
+        },
+        "paper": {
+          "error": "KeyError: \"no relationship of type 'http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument' in collection\"",
+          "opened": false,
+          "peak_rss_bytes": 33652736,
+          "saved": false,
+          "seconds": 0.038,
+          "verdict": "refused",
+          "wall_s": 0.06
+        }
+      },
+      "pptx": {
+        "lumeo": {
+          "exit": 0,
+          "peak_rss_bytes": 8290304,
+          "verdict": "accepted",
+          "wall_s": 0.0
+        },
+        "paper": {
+          "error": "KeyError: \"no relationship of type 'http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument' in collection\"",
+          "opened": false,
+          "peak_rss_bytes": 41156608,
+          "saved": false,
+          "seconds": 0.057,
+          "verdict": "refused",
+          "wall_s": 0.08
+        }
+      },
+      "xlsx": {
+        "lumeo": {
+          "exit": 0,
+          "peak_rss_bytes": 8306688,
+          "verdict": "accepted",
+          "wall_s": 0.0
+        },
+        "paper": {
+          "error": "OSError: File contains no valid workbook part",
+          "opened": false,
+          "peak_rss_bytes": 37339136,
+          "saved": false,
+          "seconds": 0.053,
+          "verdict": "refused",
+          "wall_s": 0.08
+        }
+      }
+    }
+  },
+  "wrapped": {
+    "absolute_part_name": {
+      "docx": {
+        "input_bytes": 37321,
+        "lumeo": {
+          "exit": 2,
+          "kind": "unsafe_part_name",
+          "peak_rss_bytes": 8404992,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "part names must be relative, use forward slashes and contain no NUL"
+        },
+        "paper": {
+          "error": "MalformedPackageError: ZIP member name '/etc/evil.xml' is noncanonical",
+          "opened": false,
+          "peak_rss_bytes": 33259520,
+          "saved": false,
+          "seconds": 0.037,
+          "verdict": "refused",
+          "wall_s": 0.06
+        }
+      },
+      "pptx": {
+        "input_bytes": 40537,
+        "lumeo": {
+          "exit": 2,
+          "kind": "unsafe_part_name",
+          "peak_rss_bytes": 8454144,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "part names must be relative, use forward slashes and contain no NUL"
+        },
+        "paper": {
+          "error": "PackageLimitError: ZIP member name '/etc/evil.xml' is noncanonical",
+          "opened": false,
+          "peak_rss_bytes": 40697856,
+          "saved": false,
+          "seconds": 0.052,
+          "verdict": "refused",
+          "wall_s": 0.08
+        }
+      },
+      "xlsx": {
+        "input_bytes": 5111,
+        "lumeo": {
+          "exit": 2,
+          "kind": "unsafe_part_name",
+          "peak_rss_bytes": 8339456,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "part names must be relative, use forward slashes and contain no NUL"
+        },
+        "paper": {
+          "hostile_parts_in_saved_output": [
+            "/etc/evil.xml"
+          ],
+          "opened": true,
+          "peak_rss_bytes": 39911424,
+          "saved": true,
+          "saved_part_count": 10,
+          "seconds": 0.066,
+          "verdict": "accepted",
+          "wall_s": 0.09
+        }
+      }
+    },
+    "bomb_inside_main_part_300MB": {
+      "docx": {
+        "input_bytes": 343063,
+        "lumeo": {
+          "exit": 2,
+          "kind": "suspicious_compression_ratio",
+          "peak_rss_bytes": 8732672,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "part compresses 1026:1 (306455 -> 314574536 bytes), which looks like a zip bomb"
+        },
+        "paper": {
+          "error": "XMLSyntaxError: Resource limit exceeded: Text node too long, try XML_PARSE_HUGE, line 2, column 10003945 (<string>, line 2)",
+          "opened": false,
+          "peak_rss_bytes": 754040832,
+          "saved": false,
+          "seconds": 0.459,
+          "verdict": "refused",
+          "wall_s": 0.5
+        }
+      },
+      "pptx": {
+        "input_bytes": 346270,
+        "lumeo": {
+          "exit": 2,
+          "kind": "suspicious_compression_ratio",
+          "peak_rss_bytes": 8781824,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "part compresses 1026:1 (306406 -> 314574126 bytes), which looks like a zip bomb"
+        },
+        "paper": {
+          "error": "XMLSyntaxError: Resource limit exceeded: Text node too long, try XML_PARSE_HUGE, line 2, column 10003945 (<string>, line 2)",
+          "opened": false,
+          "peak_rss_bytes": 762150912,
+          "saved": false,
+          "seconds": 0.55,
+          "verdict": "refused",
+          "wall_s": 0.6
+        }
+      },
+      "xlsx": {
+        "input_bytes": 310832,
+        "lumeo": {
+          "exit": 2,
+          "kind": "suspicious_compression_ratio",
+          "peak_rss_bytes": 8699904,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "part compresses 1027:1 (306281 -> 314573884 bytes), which looks like a zip bomb"
+        },
+        "paper": {
+          "hostile_parts_in_saved_output": [],
+          "opened": true,
+          "peak_rss_bytes": 465354752,
+          "saved": true,
+          "saved_part_count": 9,
+          "seconds": 0.801,
+          "verdict": "accepted",
+          "wall_s": 0.83
+        }
+      }
+    },
+    "bomb_unreferenced_part_300MB": {
+      "docx": {
+        "input_bytes": 343076,
+        "lumeo": {
+          "exit": 2,
+          "kind": "suspicious_compression_ratio",
+          "peak_rss_bytes": 8716288,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "part compresses 1028:1 (305761 -> 314572800 bytes), which looks like a zip bomb"
+        },
+        "paper": {
+          "hostile_parts_in_saved_output": [],
+          "opened": true,
+          "peak_rss_bytes": 750141440,
+          "saved": true,
+          "saved_part_count": 18,
+          "seconds": 0.297,
+          "verdict": "accepted",
+          "wall_s": 0.34
+        }
+      },
+      "pptx": {
+        "input_bytes": 346304,
+        "lumeo": {
+          "exit": 2,
+          "kind": "suspicious_compression_ratio",
+          "peak_rss_bytes": 8798208,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "part compresses 1028:1 (305761 -> 314572800 bytes), which looks like a zip bomb"
+        },
+        "paper": {
+          "hostile_parts_in_saved_output": [],
+          "opened": true,
+          "peak_rss_bytes": 752566272,
+          "saved": true,
+          "saved_part_count": 48,
+          "seconds": 0.284,
+          "verdict": "accepted",
+          "wall_s": 0.33
+        }
+      },
+      "xlsx": {
+        "input_bytes": 310884,
+        "lumeo": {
+          "exit": 2,
+          "kind": "suspicious_compression_ratio",
+          "peak_rss_bytes": 8699904,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "part compresses 1028:1 (305761 -> 314572800 bytes), which looks like a zip bomb"
+        },
+        "paper": {
+          "hostile_parts_in_saved_output": [
+            "xl/worksheets/bomb.xml"
+          ],
+          "opened": true,
+          "peak_rss_bytes": 44007424,
+          "saved": true,
+          "saved_part_count": 10,
+          "seconds": 0.093,
+          "verdict": "accepted",
+          "wall_s": 0.12
+        }
+      }
+    },
+    "case_colliding_parts": {
+      "docx": {
+        "input_bytes": 37329,
+        "lumeo": {
+          "exit": 2,
+          "kind": "duplicate_part_name",
+          "peak_rss_bytes": 8421376,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "entries 'word/document.xml' and 'WORD/DOCUMENT.XML' collide (OOXML part names are case-insensitive)"
+        },
+        "paper": {
+          "error": "MalformedPackageError: ZIP contains case-ambiguous member name 'WORD/DOCUMENT.XML'",
+          "opened": false,
+          "peak_rss_bytes": 33390592,
+          "saved": false,
+          "seconds": 0.036,
+          "verdict": "refused",
+          "wall_s": 0.06
+        }
+      },
+      "pptx": {
+        "input_bytes": 40553,
+        "lumeo": {
+          "exit": 2,
+          "kind": "duplicate_part_name",
+          "peak_rss_bytes": 8470528,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "entries 'ppt/slides/slide1.xml' and 'PPT/SLIDES/SLIDE1.XML' collide (OOXML part names are case-insensitive)"
+        },
+        "paper": {
+          "error": "PackageLimitError: ZIP contains case-ambiguous member name 'PPT/SLIDES/SLIDE1.XML'",
+          "opened": false,
+          "peak_rss_bytes": 40796160,
+          "saved": false,
+          "seconds": 0.051,
+          "verdict": "refused",
+          "wall_s": 0.08
+        }
+      },
+      "xlsx": {
+        "input_bytes": 5133,
+        "lumeo": {
+          "exit": 2,
+          "kind": "duplicate_part_name",
+          "peak_rss_bytes": 8339456,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "entries 'xl/worksheets/sheet1.xml' and 'XL/WORKSHEETS/SHEET1.XML' collide (OOXML part names are case-insensitive)"
+        },
+        "paper": {
+          "error": "UnsupportedStructureError: preserve-mode workbook: the archive contains ASCII-case-colliding OPC part names ('xl/worksheets/sheet1.xml' / 'XL/WORKSHEETS/SHEET1.XML'); they identify the same part. Nothing was loaded.",
+          "opened": false,
+          "peak_rss_bytes": 37421056,
+          "saved": false,
+          "seconds": 0.053,
+          "verdict": "refused",
+          "wall_s": 0.08
+        }
+      }
+    },
+    "control_valid": {
+      "docx": {
+        "input_bytes": 37213,
+        "lumeo": {
+          "exit": 0,
+          "peak_rss_bytes": 8404992,
+          "verdict": "accepted",
+          "wall_s": 0.0
+        },
+        "paper": {
+          "hostile_parts_in_saved_output": [],
+          "opened": true,
+          "peak_rss_bytes": 40615936,
+          "saved": true,
+          "saved_part_count": 18,
+          "seconds": 0.051,
+          "verdict": "accepted",
+          "wall_s": 0.08
+        }
+      },
+      "pptx": {
+        "input_bytes": 40429,
+        "lumeo": {
+          "exit": 0,
+          "peak_rss_bytes": 8421376,
+          "verdict": "accepted",
+          "wall_s": 0.0
+        },
+        "paper": {
+          "hostile_parts_in_saved_output": [],
+          "opened": true,
+          "peak_rss_bytes": 44531712,
+          "saved": true,
+          "saved_part_count": 48,
+          "seconds": 0.064,
+          "verdict": "accepted",
+          "wall_s": 0.09
+        }
+      },
+      "xlsx": {
+        "input_bytes": 5003,
+        "lumeo": {
+          "exit": 0,
+          "peak_rss_bytes": 8290304,
+          "verdict": "accepted",
+          "wall_s": 0.0
+        },
+        "paper": {
+          "hostile_parts_in_saved_output": [],
+          "opened": true,
+          "peak_rss_bytes": 40026112,
+          "saved": true,
+          "saved_part_count": 9,
+          "seconds": 0.069,
+          "verdict": "accepted",
+          "wall_s": 0.09
+        }
+      }
+    },
+    "exact_duplicate_part": {
+      "docx": {
+        "input_bytes": 37928,
+        "lumeo": {
+          "exit": 2,
+          "kind": "duplicate_part_name",
+          "peak_rss_bytes": 8437760,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "entry 'word/document.xml' appears more than once in the archive, so different readers can see different content; ask for a re-saved copy"
+        },
+        "paper": {
+          "error": "MalformedPackageError: ZIP contains duplicate member name 'word/document.xml'",
+          "opened": false,
+          "peak_rss_bytes": 33423360,
+          "saved": false,
+          "seconds": 0.036,
+          "verdict": "refused",
+          "wall_s": 0.06
+        }
+      },
+      "pptx": {
+        "input_bytes": 41112,
+        "lumeo": {
+          "exit": 2,
+          "kind": "duplicate_part_name",
+          "peak_rss_bytes": 8437760,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "entry 'ppt/slides/slide1.xml' appears more than once in the archive, so different readers can see different content; ask for a re-saved copy"
+        },
+        "paper": {
+          "error": "PackageLimitError: ZIP contains duplicate member name 'ppt/slides/slide1.xml'",
+          "opened": false,
+          "peak_rss_bytes": 40763392,
+          "saved": false,
+          "seconds": 0.051,
+          "verdict": "refused",
+          "wall_s": 0.08
+        }
+      },
+      "xlsx": {
+        "input_bytes": 5579,
+        "lumeo": {
+          "exit": 2,
+          "kind": "duplicate_part_name",
+          "peak_rss_bytes": 8323072,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "entry 'xl/worksheets/sheet1.xml' appears more than once in the archive, so different readers can see different content; ask for a re-saved copy"
+        },
+        "paper": {
+          "error": "UnsupportedStructureError: preserve-mode workbook: the archive contains duplicate ZIP entry names (xl/worksheets/sheet1.xml); readers may choose different copies. Nothing was loaded.",
+          "opened": false,
+          "peak_rss_bytes": 37240832,
+          "saved": false,
+          "seconds": 0.053,
+          "verdict": "refused",
+          "wall_s": 0.08
+        }
+      }
+    },
+    "leading_bytes": {
+      "docx": {
+        "input_bytes": 37277,
+        "lumeo": {
+          "exit": 2,
+          "kind": "not_a_zip",
+          "peak_rss_bytes": 8077312,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+        },
+        "paper": {
+          "error": "MalformedPackageError: ZIP central-directory offset and size do not identify one unambiguous region",
+          "opened": false,
+          "peak_rss_bytes": 33259520,
+          "saved": false,
+          "seconds": 0.038,
+          "verdict": "refused",
+          "wall_s": 0.06
+        }
+      },
+      "pptx": {
+        "input_bytes": 40493,
+        "lumeo": {
+          "exit": 2,
+          "kind": "not_a_zip",
+          "peak_rss_bytes": 8060928,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+        },
+        "paper": {
+          "error": "PackageLimitError: ZIP central-directory offset and size do not identify one unambiguous region",
+          "opened": false,
+          "peak_rss_bytes": 40681472,
+          "saved": false,
+          "seconds": 0.056,
+          "verdict": "refused",
+          "wall_s": 0.08
+        }
+      },
+      "xlsx": {
+        "input_bytes": 5067,
+        "lumeo": {
+          "exit": 2,
+          "kind": "not_a_zip",
+          "peak_rss_bytes": 7979008,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+        },
+        "paper": {
+          "hostile_parts_in_saved_output": [],
+          "opened": true,
+          "peak_rss_bytes": 39976960,
+          "saved": true,
+          "saved_part_count": 9,
+          "seconds": 0.066,
+          "verdict": "accepted",
+          "wall_s": 0.09
+        }
+      }
+    },
+    "ole_not_a_zip": {
+      "docx": {
+        "input_bytes": 512,
+        "lumeo": {
+          "exit": 2,
+          "kind": "not_a_zip",
+          "peak_rss_bytes": 7995392,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+        },
+        "paper": {
+          "error": "PackageNotFoundError: Package not found at 'WORK/hostile/wrapped/docx/ole_not_a_zip.docx'",
+          "opened": false,
+          "peak_rss_bytes": 33292288,
+          "saved": false,
+          "seconds": 0.037,
+          "verdict": "refused",
+          "wall_s": 0.06
+        }
+      },
+      "pptx": {
+        "input_bytes": 512,
+        "lumeo": {
+          "exit": 2,
+          "kind": "not_a_zip",
+          "peak_rss_bytes": 7995392,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+        },
+        "paper": {
+          "error": "PackageNotFoundError: Package not found at 'WORK/hostile/wrapped/pptx/ole_not_a_zip.pptx'",
+          "opened": false,
+          "peak_rss_bytes": 40632320,
+          "saved": false,
+          "seconds": 0.052,
+          "verdict": "refused",
+          "wall_s": 0.08
+        }
+      },
+      "xlsx": {
+        "input_bytes": 512,
+        "lumeo": {
+          "exit": 2,
+          "kind": "not_a_zip",
+          "peak_rss_bytes": 7979008,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "not an Office Open XML file (it does not start with a zip header). Legacy .doc/.xls/.ppt files are not supported"
+        },
+        "paper": {
+          "error": "UnsupportedStructureError: this file is an OLE2/Compound File container \u2014 almost always a password-ENCRYPTED workbook (or a legacy .xls saved with an .xlsx name). openpyxl cannot decrypt; remove the password in Excel or LibreOffice (File > Save As, clear the password) and reopen, or decrypt with a dedicated tool first.",
+          "opened": false,
+          "peak_rss_bytes": 37224448,
+          "saved": false,
+          "seconds": 0.052,
+          "verdict": "refused",
+          "wall_s": 0.08
+        }
+      }
+    },
+    "path_traversal_part": {
+      "docx": {
+        "input_bytes": 37317,
+        "lumeo": {
+          "exit": 2,
+          "kind": "unsafe_part_name",
+          "peak_rss_bytes": 8437760,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "part name has an empty, '.' or '..' segment"
+        },
+        "paper": {
+          "error": "MalformedPackageError: ZIP member name '../evil.xml' has a noncanonical path segment",
+          "opened": false,
+          "peak_rss_bytes": 33243136,
+          "saved": false,
+          "seconds": 0.04,
+          "verdict": "refused",
+          "wall_s": 0.06
+        }
+      },
+      "pptx": {
+        "input_bytes": 40533,
+        "lumeo": {
+          "exit": 2,
+          "kind": "unsafe_part_name",
+          "peak_rss_bytes": 8486912,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "part name has an empty, '.' or '..' segment"
+        },
+        "paper": {
+          "error": "PackageLimitError: ZIP member name '../evil.xml' has a noncanonical path segment",
+          "opened": false,
+          "peak_rss_bytes": 40681472,
+          "saved": false,
+          "seconds": 0.053,
+          "verdict": "refused",
+          "wall_s": 0.08
+        }
+      },
+      "xlsx": {
+        "input_bytes": 5107,
+        "lumeo": {
+          "exit": 2,
+          "kind": "unsafe_part_name",
+          "peak_rss_bytes": 8355840,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "part name has an empty, '.' or '..' segment"
+        },
+        "paper": {
+          "hostile_parts_in_saved_output": [
+            "../evil.xml"
+          ],
+          "opened": true,
+          "peak_rss_bytes": 40091648,
+          "saved": true,
+          "saved_part_count": 10,
+          "seconds": 0.065,
+          "verdict": "accepted",
+          "wall_s": 0.09
+        }
+      }
+    },
+    "trailing_bytes": {
+      "docx": {
+        "input_bytes": 37269,
+        "lumeo": {
+          "exit": 2,
+          "kind": "trailing_or_leading_bytes",
+          "peak_rss_bytes": 8060928,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "the archive has extra bytes after its end record, so it could be read more than one way"
+        },
+        "paper": {
+          "error": "MalformedPackageError: the file does not end with an archive footer, so nothing marks where the package stops: usually bytes were appended after the archive, or the file was truncated in transfer. Word cannot open a .docx unless the archive is exactly the file. Re-saving the document fixes an appended tail; a truncated fi",
+          "opened": false,
+          "peak_rss_bytes": 33374208,
+          "saved": false,
+          "seconds": 0.038,
+          "verdict": "refused",
+          "wall_s": 0.06
+        }
+      },
+      "pptx": {
+        "input_bytes": 40485,
+        "lumeo": {
+          "exit": 2,
+          "kind": "trailing_or_leading_bytes",
+          "peak_rss_bytes": 8060928,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "the archive has extra bytes after its end record, so it could be read more than one way"
+        },
+        "paper": {
+          "error": "PackageLimitError: ZIP package has no end-of-central-directory record accounting for the end of the file: either bytes were appended after the archive, or the record declares an archive comment that is not there; PowerPoint refuses a package in this state, so remove the trailing bytes or re-save the package",
+          "opened": false,
+          "peak_rss_bytes": 40599552,
+          "saved": false,
+          "seconds": 0.054,
+          "verdict": "refused",
+          "wall_s": 0.08
+        }
+      },
+      "xlsx": {
+        "input_bytes": 5059,
+        "lumeo": {
+          "exit": 2,
+          "kind": "trailing_or_leading_bytes",
+          "peak_rss_bytes": 8011776,
+          "verdict": "refused",
+          "wall_s": 0.0,
+          "why": "the archive has extra bytes after its end record, so it could be read more than one way"
+        },
+        "paper": {
+          "hostile_parts_in_saved_output": [],
+          "opened": true,
+          "peak_rss_bytes": 39895040,
+          "saved": true,
+          "saved_part_count": 9,
+          "seconds": 0.066,
+          "verdict": "accepted",
+          "wall_s": 0.09
+        }
+      }
+    }
+  }
+}

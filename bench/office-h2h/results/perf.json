@@ -1,0 +1,389 @@
+{
+  "input": {
+    "bytes": 3779821,
+    "certify": {
+      "diverged": 0,
+      "formula_cells": 200101,
+      "matched": 200101,
+      "no_cached_value": 0
+    }
+  },
+  "ops": {
+    "insert10": {
+      "lumeo": {
+        "certify_output": {
+          "diverged": 0,
+          "formula_cells": 200101,
+          "matched": 200101,
+          "no_cached_value": 0
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 1981269,
+          "bytes_total_in": 19778354,
+          "file_bytes_in": 3779821,
+          "file_bytes_out": 3781897,
+          "parts_changed": 3,
+          "parts_total_in": 26,
+          "removed": []
+        },
+        "median_peak_rss_mb": 589.8,
+        "median_wall_s": 1.58,
+        "peak_rss_bytes": [
+          618332160,
+          618512384,
+          618430464,
+          618381312,
+          618594304
+        ],
+        "wall_s": [
+          1.58,
+          1.58,
+          1.57,
+          1.57,
+          1.61
+        ]
+      },
+      "lumeo-nv": {
+        "certify_output": {
+          "diverged": 0,
+          "formula_cells": 200101,
+          "matched": 200101,
+          "no_cached_value": 0
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 1981269,
+          "bytes_total_in": 19778354,
+          "file_bytes_in": 3779821,
+          "file_bytes_out": 3781897,
+          "parts_changed": 3,
+          "parts_total_in": 26,
+          "removed": []
+        },
+        "median_peak_rss_mb": 587.3,
+        "median_wall_s": 1.43,
+        "peak_rss_bytes": [
+          614416384,
+          616873984,
+          615825408,
+          616955904,
+          614989824
+        ],
+        "wall_s": [
+          1.31,
+          1.42,
+          1.43,
+          1.54,
+          1.56
+        ]
+      },
+      "paper": {
+        "certify_output": {
+          "diverged": 0,
+          "formula_cells": 200101,
+          "matched": 0,
+          "no_cached_value": 200101
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 19756131,
+          "bytes_total_in": 19778354,
+          "file_bytes_in": 3779821,
+          "file_bytes_out": 3190840,
+          "parts_changed": 22,
+          "parts_total_in": 26,
+          "removed": []
+        },
+        "median_peak_rss_mb": 348.8,
+        "median_wall_s": 12.75,
+        "peak_rss_bytes": [
+          365674496,
+          365772800,
+          365625344,
+          365740032,
+          365690880
+        ],
+        "wall_s": [
+          12.6,
+          12.7,
+          12.75,
+          12.85,
+          12.79
+        ]
+      }
+    },
+    "rename": {
+      "lumeo": {
+        "certify_output": {
+          "diverged": 0,
+          "formula_cells": 200101,
+          "matched": 200101,
+          "no_cached_value": 0
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 1040347,
+          "bytes_total_in": 19778354,
+          "file_bytes_in": 3779821,
+          "file_bytes_out": 3782105,
+          "parts_changed": 3,
+          "parts_total_in": 26,
+          "removed": []
+        },
+        "median_peak_rss_mb": 511.7,
+        "median_wall_s": 1.57,
+        "peak_rss_bytes": [
+          537624576,
+          536707072,
+          536477696,
+          536461312,
+          536526848
+        ],
+        "wall_s": [
+          1.65,
+          1.58,
+          1.57,
+          1.5,
+          1.44
+        ]
+      },
+      "lumeo-nv": {
+        "certify_output": {
+          "diverged": 0,
+          "formula_cells": 200101,
+          "matched": 200101,
+          "no_cached_value": 0
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 1040347,
+          "bytes_total_in": 19778354,
+          "file_bytes_in": 3779821,
+          "file_bytes_out": 3782105,
+          "parts_changed": 3,
+          "parts_total_in": 26,
+          "removed": []
+        },
+        "median_peak_rss_mb": 507.5,
+        "median_wall_s": 1.14,
+        "peak_rss_bytes": [
+          532152320,
+          534036480,
+          532135936,
+          532135936,
+          532217856
+        ],
+        "wall_s": [
+          1.17,
+          1.15,
+          1.13,
+          1.13,
+          1.14
+        ]
+      },
+      "paper": {
+        "certify_output": {
+          "diverged": 0,
+          "formula_cells": 200101,
+          "matched": 0,
+          "no_cached_value": 200101
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 19756075,
+          "bytes_total_in": 19778354,
+          "file_bytes_in": 3779821,
+          "file_bytes_out": 3189776,
+          "parts_changed": 22,
+          "parts_total_in": 26,
+          "removed": []
+        },
+        "median_peak_rss_mb": 337.9,
+        "median_wall_s": 10.72,
+        "peak_rss_bytes": [
+          356188160,
+          353632256,
+          354336768,
+          353665024,
+          354566144
+        ],
+        "wall_s": [
+          11.63,
+          10.19,
+          10.05,
+          10.72,
+          10.85
+        ]
+      }
+    },
+    "set": {
+      "lumeo": {
+        "certify_output": {
+          "diverged": 0,
+          "formula_cells": 200101,
+          "matched": 200101,
+          "no_cached_value": 0
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 805,
+          "bytes_total_in": 19778354,
+          "file_bytes_in": 3779821,
+          "file_bytes_out": 3780730,
+          "parts_changed": 4,
+          "parts_total_in": 26,
+          "removed": []
+        },
+        "median_peak_rss_mb": 444.6,
+        "median_wall_s": 2.3,
+        "peak_rss_bytes": [
+          466173952,
+          466272256,
+          466108416,
+          466255872,
+          466092032
+        ],
+        "wall_s": [
+          3.7,
+          2.31,
+          2.29,
+          2.3,
+          2.27
+        ]
+      },
+      "lumeo-nv": {
+        "certify_output": {
+          "diverged": 0,
+          "formula_cells": 200101,
+          "matched": 200101,
+          "no_cached_value": 0
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 805,
+          "bytes_total_in": 19778354,
+          "file_bytes_in": 3779821,
+          "file_bytes_out": 3780730,
+          "parts_changed": 4,
+          "parts_total_in": 26,
+          "removed": []
+        },
+        "median_peak_rss_mb": 444.6,
+        "median_wall_s": 1.96,
+        "peak_rss_bytes": [
+          466190336,
+          466190336,
+          466141184,
+          466173952,
+          466141184
+        ],
+        "wall_s": [
+          1.97,
+          1.98,
+          1.95,
+          1.96,
+          1.96
+        ]
+      },
+      "paper": {
+        "certify_output": {
+          "diverged": 0,
+          "formula_cells": 200101,
+          "matched": 0,
+          "no_cached_value": 200101
+        },
+        "exit_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integrity": {
+          "added": [],
+          "bytes_changed": 19756011,
+          "bytes_total_in": 19778354,
+          "file_bytes_in": 3779821,
+          "file_bytes_out": 3190600,
+          "parts_changed": 22,
+          "parts_total_in": 26,
+          "removed": []
+        },
+        "median_peak_rss_mb": 395.8,
+        "median_wall_s": 8.42,
+        "peak_rss_bytes": [
+          415006720,
+          415039488,
+          415055872,
+          415072256,
+          415006720
+        ],
+        "wall_s": [
+          8.43,
+          8.3,
+          8.57,
+          8.15,
+          8.42
+        ]
+      }
+    }
+  },
+  "runs": 5
+}

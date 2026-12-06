@@ -1,0 +1,997 @@
+{
+  "chart-series-update": {
+    "edit": "Model!B2 = 105",
+    "lumeo": {
+      "correct": 0,
+      "formula_cells": 0,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 13,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 7067,
+        "file_bytes_out": 7076,
+        "parts_changed": 1,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "none": 0,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "lumeo_status": "saved",
+    "lumeo_warnings": [],
+    "oracle": {
+      "cells_with_truth": 0,
+      "multi_source_agree": 0,
+      "multi_source_disagree": [],
+      "primary_source_counts": {
+        "formulas": 0,
+        "ironcalc": 0,
+        "task_grader": 0
+      }
+    },
+    "paper": {
+      "correct": 0,
+      "formula_cells": 0,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 512,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 7067,
+        "file_bytes_out": 7069,
+        "parts_changed": 1,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "none": 0,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "paper_status": "saved"
+  },
+  "copy-format-extension": {
+    "edit": "Inputs!B3 = 80",
+    "lumeo": {
+      "correct": 1,
+      "formula_cells": 1,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 89,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 6651,
+        "file_bytes_out": 6657,
+        "parts_changed": 1,
+        "parts_total_in": 12,
+        "removed": []
+      },
+      "none": 0,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "lumeo_status": "saved",
+    "lumeo_warnings": [
+      "recalculated 1 formula value(s) with IronCalc"
+    ],
+    "oracle": {
+      "cells_with_truth": 1,
+      "multi_source_agree": 1,
+      "multi_source_disagree": [],
+      "primary_source_counts": {
+        "formulas": 0,
+        "ironcalc": 1,
+        "task_grader": 0
+      }
+    },
+    "paper": {
+      "correct": 0,
+      "formula_cells": 1,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 615,
+        "changed": [
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 6651,
+        "file_bytes_out": 6662,
+        "parts_changed": 2,
+        "parts_total_in": 12,
+        "removed": []
+      },
+      "none": 1,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "paper_status": "saved"
+  },
+  "cover-update-with-threaded-review": {
+    "edit": "Cover!D6 = 'Alex Chen'",
+    "lumeo": {
+      "correct": 0,
+      "formula_cells": 0,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 10,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 4449,
+        "file_bytes_out": 4457,
+        "parts_changed": 1,
+        "parts_total_in": 12,
+        "removed": []
+      },
+      "none": 0,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "lumeo_status": "saved",
+    "lumeo_warnings": [],
+    "oracle": {
+      "cells_with_truth": 0,
+      "multi_source_agree": 0,
+      "multi_source_disagree": [],
+      "primary_source_counts": {
+        "formulas": 0,
+        "ironcalc": 0,
+        "task_grader": 0
+      }
+    },
+    "paper": {
+      "correct": 0,
+      "formula_cells": 0,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 303,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 4449,
+        "file_bytes_out": 4455,
+        "parts_changed": 1,
+        "parts_total_in": 12,
+        "removed": []
+      },
+      "none": 0,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "paper_status": "saved"
+  },
+  "data-only-formula-custody": {
+    "edit": "Model!B2 = 125",
+    "lumeo": {
+      "correct": 2,
+      "formula_cells": 2,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 231,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 5003,
+        "file_bytes_out": 5010,
+        "parts_changed": 1,
+        "parts_total_in": 9,
+        "removed": []
+      },
+      "none": 0,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "lumeo_status": "saved",
+    "lumeo_warnings": [
+      "recalculated 2 formula value(s) with IronCalc"
+    ],
+    "oracle": {
+      "cells_with_truth": 2,
+      "multi_source_agree": 2,
+      "multi_source_disagree": [],
+      "primary_source_counts": {
+        "formulas": 0,
+        "ironcalc": 2,
+        "task_grader": 0
+      }
+    },
+    "paper": {
+      "correct": 0,
+      "formula_cells": 2,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 775,
+        "changed": [
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 5003,
+        "file_bytes_out": 5013,
+        "parts_changed": 2,
+        "parts_total_in": 9,
+        "removed": []
+      },
+      "none": 2,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "paper_status": "saved"
+  },
+  "discontinued-product-row-deletion": {
+    "edit": "Product Plan!B2 = 300",
+    "lumeo": {
+      "correct": 7,
+      "formula_cells": 7,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 772,
+        "changed": [
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet2.xml"
+        ],
+        "file_bytes_in": 7413,
+        "file_bytes_out": 7421,
+        "parts_changed": 2,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "none": 0,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "lumeo_status": "saved",
+    "lumeo_warnings": [
+      "recalculated 5 formula value(s) with IronCalc"
+    ],
+    "oracle": {
+      "cells_with_truth": 7,
+      "multi_source_agree": 7,
+      "multi_source_disagree": [],
+      "primary_source_counts": {
+        "formulas": 0,
+        "ironcalc": 7,
+        "task_grader": 0
+      }
+    },
+    "paper": {
+      "correct": 0,
+      "formula_cells": 7,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 1828,
+        "changed": [
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet2.xml"
+        ],
+        "file_bytes_in": 7413,
+        "file_bytes_out": 7408,
+        "parts_changed": 3,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "none": 7,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "paper_status": "saved"
+  },
+  "forecast-quarter-column-insertion": {
+    "edit": "Forecast!B2 = 110",
+    "lumeo": {
+      "correct": 5,
+      "formula_cells": 10,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 672,
+        "changed": [
+          "xl/worksheets/sheet2.xml",
+          "xl/worksheets/sheet3.xml"
+        ],
+        "file_bytes_in": 8205,
+        "file_bytes_out": 8242,
+        "parts_changed": 2,
+        "parts_total_in": 15,
+        "removed": []
+      },
+      "none": 5,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "lumeo_status": "saved",
+    "lumeo_warnings": [
+      "recalculated 5 formula value(s) with IronCalc"
+    ],
+    "oracle": {
+      "cells_with_truth": 10,
+      "multi_source_agree": 10,
+      "multi_source_disagree": [],
+      "primary_source_counts": {
+        "formulas": 0,
+        "ironcalc": 10,
+        "task_grader": 0
+      }
+    },
+    "paper": {
+      "correct": 0,
+      "formula_cells": 10,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 1,
+        "changed": [
+          "xl/worksheets/sheet2.xml"
+        ],
+        "file_bytes_in": 8205,
+        "file_bytes_out": 8205,
+        "parts_changed": 1,
+        "parts_total_in": 15,
+        "removed": []
+      },
+      "none": 10,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "paper_status": "saved"
+  },
+  "formula-error-review": {
+    "edit": "Close!A7 = 'Reconciled (edited)'",
+    "lumeo": null,
+    "lumeo_status": "refused (unsupported_structure): verification failed (xlsx.formula_errors), so nothing was saved; fix the failing checks or undo the commit",
+    "oracle": {
+      "cells_with_truth": 4,
+      "multi_source_agree": 4,
+      "multi_source_disagree": [],
+      "primary_source_counts": {
+        "formulas": 0,
+        "ironcalc": 4,
+        "task_grader": 0
+      }
+    },
+    "paper": {
+      "correct": 0,
+      "formula_cells": 4,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 930,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 5062,
+        "file_bytes_out": 5070,
+        "parts_changed": 1,
+        "parts_total_in": 9,
+        "removed": []
+      },
+      "none": 4,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "paper_status": "saved"
+  },
+  "formula-fed-pivot-update": {
+    "edit": "FX!B2 = 1.2",
+    "lumeo": {
+      "correct": 2,
+      "formula_cells": 2,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 128,
+        "changed": [
+          "xl/pivotCache/pivotCacheDefinition1.xml",
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet3.xml"
+        ],
+        "file_bytes_in": 15292,
+        "file_bytes_out": 15298,
+        "parts_changed": 3,
+        "parts_total_in": 30,
+        "removed": []
+      },
+      "none": 0,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "lumeo_status": "saved",
+    "lumeo_warnings": [
+      "the pivot cache xl/pivotCache/pivotCacheDefinition1.xml summarizes changed data; it is marked to refresh when Excel opens the file",
+      "recalculated 2 formula value(s) with IronCalc"
+    ],
+    "oracle": {
+      "cells_with_truth": 2,
+      "multi_source_agree": 2,
+      "multi_source_disagree": [],
+      "primary_source_counts": {
+        "formulas": 0,
+        "ironcalc": 2,
+        "task_grader": 0
+      }
+    },
+    "paper": {
+      "correct": 0,
+      "formula_cells": 2,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 946,
+        "changed": [
+          "xl/pivotCache/pivotCacheDefinition1.xml",
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet3.xml"
+        ],
+        "file_bytes_in": 15292,
+        "file_bytes_out": 15296,
+        "parts_changed": 4,
+        "parts_total_in": 30,
+        "removed": []
+      },
+      "none": 2,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "paper_status": "saved"
+  },
+  "formula-repair-with-x14-validation": {
+    "edit": "Summary!B18 = 150",
+    "lumeo": null,
+    "lumeo_status": "refused (unsupported_structure): verification failed (xlsx.formula_errors), so nothing was saved; fix the failing checks or undo the commit",
+    "oracle": {
+      "cells_with_truth": 2,
+      "multi_source_agree": 0,
+      "multi_source_disagree": [],
+      "primary_source_counts": {
+        "formulas": 2,
+        "ironcalc": 0,
+        "task_grader": 0
+      }
+    },
+    "paper": {
+      "correct": 0,
+      "formula_cells": 2,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 478,
+        "changed": [
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 7374,
+        "file_bytes_out": 6848,
+        "parts_changed": 2,
+        "parts_total_in": 9,
+        "removed": []
+      },
+      "none": 2,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "paper_status": "saved"
+  },
+  "isolated-image-replacement": {
+    "edit": "Model!B2 = 105",
+    "lumeo": {
+      "correct": 0,
+      "formula_cells": 0,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 13,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 7067,
+        "file_bytes_out": 7076,
+        "parts_changed": 1,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "none": 0,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "lumeo_status": "saved",
+    "lumeo_warnings": [],
+    "oracle": {
+      "cells_with_truth": 0,
+      "multi_source_agree": 0,
+      "multi_source_disagree": [],
+      "primary_source_counts": {
+        "formulas": 0,
+        "ironcalc": 0,
+        "task_grader": 0
+      }
+    },
+    "paper": {
+      "correct": 0,
+      "formula_cells": 0,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 512,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 7067,
+        "file_bytes_out": 7069,
+        "parts_changed": 1,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "none": 0,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "paper_status": "saved"
+  },
+  "operating-model-sheet-rename": {
+    "edit": "Ops Model!B2 = 150",
+    "lumeo": {
+      "correct": 2,
+      "formula_cells": 5,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 114,
+        "changed": [
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet2.xml"
+        ],
+        "file_bytes_in": 7286,
+        "file_bytes_out": 7304,
+        "parts_changed": 2,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "none": 3,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "lumeo_status": "saved",
+    "lumeo_warnings": [
+      "recalculated 2 formula value(s) with IronCalc"
+    ],
+    "oracle": {
+      "cells_with_truth": 5,
+      "multi_source_agree": 5,
+      "multi_source_disagree": [],
+      "primary_source_counts": {
+        "formulas": 0,
+        "ironcalc": 5,
+        "task_grader": 0
+      }
+    },
+    "paper": {
+      "correct": 0,
+      "formula_cells": 5,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 669,
+        "changed": [
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet2.xml"
+        ],
+        "file_bytes_in": 7286,
+        "file_bytes_out": 7291,
+        "parts_changed": 3,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "none": 5,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "paper_status": "saved"
+  },
+  "pivot-source-edit-with-stale-cache": {
+    "edit": "Source!B2 = 125",
+    "lumeo": {
+      "correct": 0,
+      "formula_cells": 0,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 14,
+        "changed": [
+          "xl/pivotCache/pivotCacheDefinition1.xml",
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 14231,
+        "file_bytes_out": 14242,
+        "parts_changed": 2,
+        "parts_total_in": 28,
+        "removed": []
+      },
+      "none": 0,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "lumeo_status": "saved",
+    "lumeo_warnings": [
+      "the pivot cache xl/pivotCache/pivotCacheDefinition1.xml summarizes changed data; it is marked to refresh when Excel opens the file"
+    ],
+    "oracle": {
+      "cells_with_truth": 0,
+      "multi_source_agree": 0,
+      "multi_source_disagree": [],
+      "primary_source_counts": {
+        "formulas": 0,
+        "ironcalc": 0,
+        "task_grader": 0
+      }
+    },
+    "paper": {
+      "correct": 0,
+      "formula_cells": 0,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 378,
+        "changed": [
+          "xl/pivotCache/pivotCacheDefinition1.xml",
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 14231,
+        "file_bytes_out": 14233,
+        "parts_changed": 2,
+        "parts_total_in": 28,
+        "removed": []
+      },
+      "none": 0,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "paper_status": "saved"
+  },
+  "protected-input-format-update": {
+    "edit": "Inputs!B2 = 1200",
+    "lumeo": {
+      "correct": 1,
+      "formula_cells": 3,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 49,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 5176,
+        "file_bytes_out": 5190,
+        "parts_changed": 1,
+        "parts_total_in": 9,
+        "removed": []
+      },
+      "none": 2,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "lumeo_status": "saved",
+    "lumeo_warnings": [
+      "recalculated 1 formula value(s) with IronCalc"
+    ],
+    "oracle": {
+      "cells_with_truth": 3,
+      "multi_source_agree": 3,
+      "multi_source_disagree": [],
+      "primary_source_counts": {
+        "formulas": 0,
+        "ironcalc": 3,
+        "task_grader": 0
+      }
+    },
+    "paper": {
+      "correct": 0,
+      "formula_cells": 3,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 824,
+        "changed": [
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 5176,
+        "file_bytes_out": 5189,
+        "parts_changed": 2,
+        "parts_total_in": 9,
+        "removed": []
+      },
+      "none": 3,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "paper_status": "saved"
+  },
+  "regional-hiring-input-update": {
+    "edit": "FY2027 Plan!C4 = 14",
+    "lumeo": {
+      "correct": 4,
+      "formula_cells": 27,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 682,
+        "changed": [
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet3.xml"
+        ],
+        "file_bytes_in": 8850,
+        "file_bytes_out": 8882,
+        "parts_changed": 2,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "none": 23,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "lumeo_status": "saved",
+    "lumeo_warnings": [
+      "recalculated 4 formula value(s) with IronCalc"
+    ],
+    "oracle": {
+      "cells_with_truth": 27,
+      "multi_source_agree": 27,
+      "multi_source_disagree": [],
+      "primary_source_counts": {
+        "formulas": 0,
+        "ironcalc": 27,
+        "task_grader": 0
+      }
+    },
+    "paper": {
+      "correct": 0,
+      "formula_cells": 27,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 6586,
+        "changed": [
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet2.xml",
+          "xl/worksheets/sheet3.xml",
+          "xl/worksheets/sheet4.xml"
+        ],
+        "file_bytes_in": 8850,
+        "file_bytes_out": 8846,
+        "parts_changed": 5,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "none": 27,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "paper_status": "saved"
+  },
+  "revenue-plan-row-insertion": {
+    "edit": "Revenue Plan!B5 = 1100",
+    "lumeo": {
+      "correct": 5,
+      "formula_cells": 5,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 405,
+        "changed": [
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet2.xml"
+        ],
+        "file_bytes_in": 11038,
+        "file_bytes_out": 9824,
+        "parts_changed": 2,
+        "parts_total_in": 13,
+        "removed": []
+      },
+      "none": 0,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "lumeo_status": "saved",
+    "lumeo_warnings": [
+      "recalculated 4 formula value(s) with IronCalc"
+    ],
+    "oracle": {
+      "cells_with_truth": 5,
+      "multi_source_agree": 5,
+      "multi_source_disagree": [],
+      "primary_source_counts": {
+        "formulas": 0,
+        "ironcalc": 5,
+        "task_grader": 0
+      }
+    },
+    "paper": {
+      "correct": 0,
+      "formula_cells": 5,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 743,
+        "changed": [
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet2.xml"
+        ],
+        "file_bytes_in": 11038,
+        "file_bytes_out": 9606,
+        "parts_changed": 3,
+        "parts_total_in": 13,
+        "removed": []
+      },
+      "none": 5,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "paper_status": "saved"
+  },
+  "structured-reference-cache-invalidation": {
+    "edit": "Inputs!B2 = 125",
+    "lumeo": {
+      "correct": 4,
+      "formula_cells": 6,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 633,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 6271,
+        "file_bytes_out": 6274,
+        "parts_changed": 1,
+        "parts_total_in": 12,
+        "removed": []
+      },
+      "none": 2,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "lumeo_status": "saved",
+    "lumeo_warnings": [
+      "recalculated 2 formula value(s) with IronCalc",
+      "2 formula value(s) left for Excel to recalculate on open (IronCalc not trusted for them): Inputs!C2, Inputs!D5"
+    ],
+    "oracle": {
+      "cells_with_truth": 6,
+      "multi_source_agree": 3,
+      "multi_source_disagree": [],
+      "primary_source_counts": {
+        "formulas": 0,
+        "ironcalc": 3,
+        "task_grader": 3
+      }
+    },
+    "paper": {
+      "correct": 0,
+      "formula_cells": 6,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 1196,
+        "changed": [
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 6271,
+        "file_bytes_out": 6277,
+        "parts_changed": 2,
+        "parts_total_in": 12,
+        "removed": []
+      },
+      "none": 6,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "paper_status": "saved"
+  },
+  "validation-guided-input": {
+    "edit": "Request!B3 = 'Ready for scheduling'",
+    "lumeo": {
+      "correct": 0,
+      "formula_cells": 0,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 20,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 5716,
+        "file_bytes_out": 5726,
+        "parts_changed": 1,
+        "parts_total_in": 10,
+        "removed": []
+      },
+      "none": 0,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "lumeo_status": "saved",
+    "lumeo_warnings": [],
+    "oracle": {
+      "cells_with_truth": 0,
+      "multi_source_agree": 0,
+      "multi_source_disagree": [],
+      "primary_source_counts": {
+        "formulas": 0,
+        "ironcalc": 0,
+        "task_grader": 0
+      }
+    },
+    "paper": {
+      "correct": 0,
+      "formula_cells": 0,
+      "formulas_identical_to_paper_output": true,
+      "integrity": {
+        "added": [],
+        "bytes_changed_estimate": 666,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 5716,
+        "file_bytes_out": 5724,
+        "parts_changed": 1,
+        "parts_total_in": 10,
+        "removed": []
+      },
+      "none": 0,
+      "unknown": 0,
+      "wrong": 0,
+      "wrong_cells": []
+    },
+    "paper_status": "saved"
+  }
+}

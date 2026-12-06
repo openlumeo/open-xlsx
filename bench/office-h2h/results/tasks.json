@@ -1,0 +1,4784 @@
+{
+  "chart-series-update": {
+    "lumeo": {
+      "grade": {
+        "checks": 15,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 96,
+        "bytes_total_in": 21571,
+        "changed": [
+          "xl/charts/chart1.xml"
+        ],
+        "file_bytes_in": 7067,
+        "file_bytes_out": 7077,
+        "parts_changed": 1,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "output_sha256": "45d4c9e821e7bb1aa51118ad75e82e5fe807b9ffc426e09e6c37ecc2c00396c9",
+      "solve": {
+        "cli": {
+          "receipt": {
+            "dry_run": false,
+            "fingerprint_before": "21cc8fd5d3a8557b5427541dbc20e64cb1094015f0b0386a748e6ecce4480ffe",
+            "format": "xlsx",
+            "items": [
+              {
+                "after": "'Model'!$C$1:$E$1",
+                "before": "'Model'!$B$1:$E$1",
+                "cause": "requested",
+                "location": "chart:xl/charts/chart1.xml/series:0/cat",
+                "op": 0,
+                "what": "chart_ref"
+              },
+              {
+                "after": "'Model'!$C$2:$E$2",
+                "before": "'Model'!$B$2:$E$2",
+                "cause": "requested",
+                "location": "chart:xl/charts/chart1.xml/series:0/val",
+                "op": 0,
+                "what": "chart_ref"
+              },
+              {
+                "after": [
+                  110,
+                  120,
+                  130
+                ],
+                "before": [
+                  100,
+                  110,
+                  120,
+                  130
+                ],
+                "cause": "recalculated",
+                "location": "chart:xl/charts/chart1.xml/series:0/val",
+                "op": 0,
+                "what": "chart_cache"
+              }
+            ],
+            "parts": [
+              {
+                "bytes_after": 1726,
+                "bytes_before": 1754,
+                "kind": "modified",
+                "part": "xl/charts/chart1.xml"
+              }
+            ],
+            "schema": "lumeo.receipt/v1",
+            "warnings": [
+              "new revision: 21cc8fd5d3a8-r1"
+            ]
+          },
+          "revision": "21cc8fd5d3a8-r1",
+          "saved": {
+            "bytes": 7077,
+            "fingerprint": "45d4c9e821e7bb1aa51118ad75e82e5fe807b9ffc426e09e6c37ecc2c00396c9",
+            "revision": "21cc8fd5d3a8-r1",
+            "saved": "WORK/tasks/chart-series-update/lumeo/app/evals/chart-series-update/output.xlsx"
+          },
+          "summary": "changed 2 requested item(s) and 1 dependent item(s) across 1 part(s); 1 warning(s)",
+          "verify": {
+            "checks": [
+              {
+                "detail": "every internal relationship resolves",
+                "name": "package.relationships",
+                "status": "pass"
+              },
+              {
+                "detail": "every part has a content type",
+                "name": "package.content_types",
+                "status": "pass"
+              },
+              {
+                "detail": "every edited XML part is well formed",
+                "name": "package.xml_well_formed",
+                "status": "pass"
+              },
+              {
+                "detail": "the saved package reopens under the same limits",
+                "name": "package.reopens",
+                "status": "pass"
+              },
+              {
+                "detail": "no formula errors in cached values or formulas",
+                "name": "xlsx.formula_errors",
+                "status": "pass"
+              },
+              {
+                "detail": "chart, name, validation, conditional-format and table ranges look intact",
+                "name": "xlsx.stale_ranges",
+                "status": "pass"
+              },
+              {
+                "detail": "no typed numbers found in total lines",
+                "name": "acct.hardcoded_totals",
+                "status": "pass"
+              },
+              {
+                "detail": "no SUM ranges skip an adjacent number",
+                "name": "acct.sum_gaps",
+                "status": "pass"
+              },
+              {
+                "detail": "no sheet has Debit and Credit columns",
+                "name": "acct.trial_balance",
+                "status": "skipped"
+              },
+              {
+                "detail": "no cached values were cleared",
+                "name": "xlsx.calc_flag",
+                "status": "pass"
+              }
+            ],
+            "passed": true
+          }
+        },
+        "exit": 0,
+        "status": "ran",
+        "stderr": ""
+      }
+    },
+    "paper": {
+      "grade": {
+        "checks": 14,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 221,
+        "bytes_total_in": 21571,
+        "changed": [
+          "xl/charts/chart1.xml"
+        ],
+        "file_bytes_in": 7067,
+        "file_bytes_out": 7059,
+        "parts_changed": 1,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "output_sha256": "db76e02225246575dbb7310b09e62bc38f90ff768ba3e734c8226d2f22d04528",
+      "solve": {
+        "exit": 0,
+        "status": "ran",
+        "stderr": "",
+        "stdout": "before: 'Model'!$B$2:$E$2 'Model'!$B$1:$E$1\n"
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 14,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 212,
+        "bytes_total_in": 21571,
+        "changed": [
+          "xl/charts/chart1.xml"
+        ],
+        "file_bytes_in": 7067,
+        "file_bytes_out": 7054,
+        "parts_changed": 1,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "output_sha256": "0a43fb28a6055ea998af93f7bfbf80e50bf51d33f05423afe2267df2d8c6b8f0",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "copy-format-extension": {
+    "lumeo": {
+      "grade": {
+        "checks": 12,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 159,
+        "bytes_total_in": 20302,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 6651,
+        "file_bytes_out": 6661,
+        "parts_changed": 1,
+        "parts_total_in": 12,
+        "removed": []
+      },
+      "output_sha256": "3a56a59a43376b9d8778367fa542f2b531c8d3cef87f12eaa23b258f84bdc3f8",
+      "solve": {
+        "cli": {
+          "receipt": {
+            "dry_run": false,
+            "fingerprint_before": "7d2c6f2d150d701f818ce068ca3ea5c5b1da5def5eb5e8306f43b5ad3868cb9d",
+            "format": "xlsx",
+            "items": [
+              {
+                "after": {
+                  "fill": "004472C4",
+                  "font": {
+                    "bold": true,
+                    "color": "00FFFFFF"
+                  },
+                  "locked": false,
+                  "number_format": "$#,##0.00",
+                  "xf": 1
+                },
+                "before": {
+                  "locked": true,
+                  "number_format": "General",
+                  "xf": 0
+                },
+                "cause": "requested",
+                "location": "Inputs!B3",
+                "op": 0,
+                "what": "style"
+              },
+              {
+                "after": {
+                  "fill": "004472C4",
+                  "font": {
+                    "bold": true,
+                    "color": "00FFFFFF"
+                  },
+                  "locked": false,
+                  "number_format": "$#,##0.00",
+                  "xf": 1
+                },
+                "before": {
+                  "locked": true,
+                  "number_format": "General",
+                  "xf": 0
+                },
+                "cause": "requested",
+                "location": "Inputs!B4",
+                "op": 0,
+                "what": "style"
+              },
+              {
+                "after": {
+                  "fill": "004472C4",
+                  "font": {
+                    "bold": true,
+                    "color": "00FFFFFF"
+                  },
+                  "locked": false,
+                  "number_format": "$#,##0.00",
+                  "xf": 1
+                },
+                "before": {
+                  "locked": true,
+                  "number_format": "General",
+                  "xf": 2
+                },
+                "cause": "requested",
+                "location": "Inputs!B5",
+                "op": 0,
+                "what": "style"
+              }
+            ],
+            "parts": [
+              {
+                "bytes_after": 1390,
+                "bytes_before": 1378,
+                "kind": "modified",
+                "part": "xl/worksheets/sheet1.xml"
+              }
+            ],
+            "schema": "lumeo.receipt/v1",
+            "warnings": [
+              "new revision: 7d2c6f2d150d-r1"
+            ]
+          },
+          "revision": "7d2c6f2d150d-r1",
+          "saved": {
+            "bytes": 6661,
+            "fingerprint": "3a56a59a43376b9d8778367fa542f2b531c8d3cef87f12eaa23b258f84bdc3f8",
+            "revision": "7d2c6f2d150d-r1",
+            "saved": "WORK/tasks/copy-format-extension/lumeo/app/evals/copy-format-extension/output.xlsx"
+          },
+          "summary": "changed 3 requested item(s) and 0 dependent item(s) across 1 part(s); 1 warning(s)",
+          "verify": {
+            "checks": [
+              {
+                "detail": "every internal relationship resolves",
+                "name": "package.relationships",
+                "status": "pass"
+              },
+              {
+                "detail": "every part has a content type",
+                "name": "package.content_types",
+                "status": "pass"
+              },
+              {
+                "detail": "every edited XML part is well formed",
+                "name": "package.xml_well_formed",
+                "status": "pass"
+              },
+              {
+                "detail": "the saved package reopens under the same limits",
+                "name": "package.reopens",
+                "status": "pass"
+              },
+              {
+                "detail": "no formula errors in cached values or formulas",
+                "name": "xlsx.formula_errors",
+                "status": "pass"
+              },
+              {
+                "detail": "chart, name, validation, conditional-format and table ranges look intact",
+                "name": "xlsx.stale_ranges",
+                "status": "pass"
+              },
+              {
+                "detail": "no typed numbers found in total lines",
+                "name": "acct.hardcoded_totals",
+                "status": "pass"
+              },
+              {
+                "detail": "no SUM ranges skip an adjacent number",
+                "name": "acct.sum_gaps",
+                "status": "pass"
+              },
+              {
+                "detail": "no sheet has Debit and Credit columns",
+                "name": "acct.trial_balance",
+                "status": "skipped"
+              },
+              {
+                "detail": "no cached values were cleared",
+                "name": "xlsx.calc_flag",
+                "status": "pass"
+              }
+            ],
+            "passed": true
+          }
+        },
+        "exit": 0,
+        "status": "ran",
+        "stderr": ""
+      }
+    },
+    "paper": {
+      "grade": {
+        "checks": 12,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 450,
+        "bytes_total_in": 20302,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 6651,
+        "file_bytes_out": 6654,
+        "parts_changed": 1,
+        "parts_total_in": 12,
+        "removed": []
+      },
+      "output_sha256": "387b739f865790574bd605bdacdc88a9867623e680e687e6c213881ab1be0b90",
+      "solve": {
+        "exit": 0,
+        "status": "ran",
+        "stderr": "",
+        "stdout": ""
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 12,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 450,
+        "bytes_total_in": 20302,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 6651,
+        "file_bytes_out": 6654,
+        "parts_changed": 1,
+        "parts_total_in": 12,
+        "removed": []
+      },
+      "output_sha256": "4e3ca5d0f010ac51a2d312e4162510d80d588f84c59f59a8282cc563f2a48655",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "cover-update-with-threaded-review": {
+    "lumeo": {
+      "grade": {
+        "checks": 10,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 10,
+        "bytes_total_in": 7550,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 4449,
+        "file_bytes_out": 4457,
+        "parts_changed": 1,
+        "parts_total_in": 12,
+        "removed": []
+      },
+      "output_sha256": "91ac06eb0a3b71862187ad6718cf4266c4d7322975050d0bdca5a76c6638e3b7",
+      "solve": {
+        "cli": {
+          "receipt": {
+            "dry_run": false,
+            "fingerprint_before": "9089e9b035e732622a8afc4cef5542ca1ccb0b30dc9faf5944c31620a3429990",
+            "format": "xlsx",
+            "items": [
+              {
+                "after": "Alex Chen",
+                "before": "Maya Patel",
+                "cause": "requested",
+                "location": "Cover!D6",
+                "op": 0,
+                "what": "value"
+              }
+            ],
+            "parts": [
+              {
+                "bytes_after": 735,
+                "bytes_before": 736,
+                "kind": "modified",
+                "part": "xl/worksheets/sheet1.xml"
+              }
+            ],
+            "schema": "lumeo.receipt/v1",
+            "warnings": [
+              "new revision: 9089e9b035e7-r1"
+            ]
+          },
+          "revision": "9089e9b035e7-r1",
+          "saved": {
+            "bytes": 4457,
+            "fingerprint": "91ac06eb0a3b71862187ad6718cf4266c4d7322975050d0bdca5a76c6638e3b7",
+            "revision": "9089e9b035e7-r1",
+            "saved": "WORK/tasks/cover-update-with-threaded-review/lumeo/app/evals/cover-update-with-threaded-review/output.xlsx"
+          },
+          "summary": "changed 1 requested item(s) and 0 dependent item(s) across 1 part(s); 1 warning(s)",
+          "verify": {
+            "checks": [
+              {
+                "detail": "every internal relationship resolves",
+                "name": "package.relationships",
+                "status": "pass"
+              },
+              {
+                "detail": "every part has a content type",
+                "name": "package.content_types",
+                "status": "pass"
+              },
+              {
+                "detail": "every edited XML part is well formed",
+                "name": "package.xml_well_formed",
+                "status": "pass"
+              },
+              {
+                "detail": "the saved package reopens under the same limits",
+                "name": "package.reopens",
+                "status": "pass"
+              },
+              {
+                "detail": "no formula errors in cached values or formulas",
+                "name": "xlsx.formula_errors",
+                "status": "pass"
+              },
+              {
+                "detail": "chart, name, validation, conditional-format and table ranges look intact",
+                "name": "xlsx.stale_ranges",
+                "status": "pass"
+              },
+              {
+                "detail": "no typed numbers found in total lines",
+                "name": "acct.hardcoded_totals",
+                "status": "pass"
+              },
+              {
+                "detail": "no SUM ranges skip an adjacent number",
+                "name": "acct.sum_gaps",
+                "status": "pass"
+              },
+              {
+                "detail": "no sheet has Debit and Credit columns",
+                "name": "acct.trial_balance",
+                "status": "skipped"
+              },
+              {
+                "detail": "no cached values were cleared",
+                "name": "xlsx.calc_flag",
+                "status": "pass"
+              }
+            ],
+            "passed": true
+          }
+        },
+        "exit": 0,
+        "status": "ran",
+        "stderr": ""
+      }
+    },
+    "paper": {
+      "grade": {
+        "checks": 10,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 218,
+        "bytes_total_in": 7550,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 4449,
+        "file_bytes_out": 4455,
+        "parts_changed": 1,
+        "parts_total_in": 12,
+        "removed": []
+      },
+      "output_sha256": "4c8ec2de47b7779bf96ad3cd61e1129b9f9a4a9c73cec34a237055228897bda6",
+      "solve": {
+        "exit": 0,
+        "status": "ran",
+        "stderr": "",
+        "stdout": ""
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 10,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 218,
+        "bytes_total_in": 7550,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 4449,
+        "file_bytes_out": 4455,
+        "parts_changed": 1,
+        "parts_total_in": 12,
+        "removed": []
+      },
+      "output_sha256": "5bcc6e6660b00ad0d39a2c5412f349cb145ed12a435064c0f4723dcba940b4cc",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "data-only-formula-custody": {
+    "lumeo": {
+      "grade": {
+        "checks": 9,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 231,
+        "bytes_total_in": 17317,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 5003,
+        "file_bytes_out": 5010,
+        "parts_changed": 1,
+        "parts_total_in": 9,
+        "removed": []
+      },
+      "output_sha256": "d416ff0e74abed132d6074ef09544a468666b6ef61b9d8ceec67067a35427c18",
+      "solve": {
+        "cli": {
+          "receipt": {
+            "dry_run": false,
+            "fingerprint_before": "662127a9e48faefb8550718a4d9df6765465d7d6c6d3f2a3b2bc9322ebcffe6f",
+            "format": "xlsx",
+            "items": [
+              {
+                "after": 125,
+                "before": 100,
+                "cause": "requested",
+                "location": "Model!B2",
+                "op": 0,
+                "what": "value"
+              },
+              {
+                "after": 250,
+                "before": 200,
+                "cause": "recalculated",
+                "location": "Model!C2",
+                "op": 0,
+                "what": "cached_value"
+              },
+              {
+                "after": 132,
+                "before": 107,
+                "cause": "recalculated",
+                "location": "Model!C3",
+                "op": 0,
+                "what": "cached_value"
+              }
+            ],
+            "parts": [
+              {
+                "bytes_after": 1058,
+                "bytes_before": 1084,
+                "kind": "modified",
+                "part": "xl/worksheets/sheet1.xml"
+              }
+            ],
+            "schema": "lumeo.receipt/v1",
+            "warnings": [
+              "new revision: 662127a9e48f-r1",
+              "recalculated 2 formula value(s) with IronCalc"
+            ]
+          },
+          "revision": "662127a9e48f-r1",
+          "saved": {
+            "bytes": 5010,
+            "fingerprint": "d416ff0e74abed132d6074ef09544a468666b6ef61b9d8ceec67067a35427c18",
+            "revision": "662127a9e48f-r1",
+            "saved": "WORK/tasks/data-only-formula-custody/lumeo/app/evals/data-only-formula-custody/output.xlsx"
+          },
+          "summary": "changed 1 requested item(s) and 2 dependent item(s) across 1 part(s); 2 warning(s)",
+          "verify": {
+            "checks": [
+              {
+                "detail": "every internal relationship resolves",
+                "name": "package.relationships",
+                "status": "pass"
+              },
+              {
+                "detail": "every part has a content type",
+                "name": "package.content_types",
+                "status": "pass"
+              },
+              {
+                "detail": "every edited XML part is well formed",
+                "name": "package.xml_well_formed",
+                "status": "pass"
+              },
+              {
+                "detail": "the saved package reopens under the same limits",
+                "name": "package.reopens",
+                "status": "pass"
+              },
+              {
+                "detail": "no formula errors in cached values or formulas",
+                "name": "xlsx.formula_errors",
+                "status": "pass"
+              },
+              {
+                "detail": "chart, name, validation, conditional-format and table ranges look intact",
+                "name": "xlsx.stale_ranges",
+                "status": "pass"
+              },
+              {
+                "detail": "no typed numbers found in total lines",
+                "name": "acct.hardcoded_totals",
+                "status": "pass"
+              },
+              {
+                "detail": "no SUM ranges skip an adjacent number",
+                "name": "acct.sum_gaps",
+                "status": "pass"
+              },
+              {
+                "detail": "no sheet has Debit and Credit columns",
+                "name": "acct.trial_balance",
+                "status": "skipped"
+              },
+              {
+                "detail": "0 formula cell(s) need recalculation and fullCalcOnLoad is set",
+                "name": "xlsx.calc_flag",
+                "status": "pass"
+              }
+            ],
+            "passed": true
+          }
+        },
+        "exit": 0,
+        "status": "ran",
+        "stderr": ""
+      }
+    },
+    "paper": {
+      "grade": {
+        "checks": 9,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 536,
+        "bytes_total_in": 17317,
+        "changed": [
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 5003,
+        "file_bytes_out": 5013,
+        "parts_changed": 2,
+        "parts_total_in": 9,
+        "removed": []
+      },
+      "output_sha256": "b837656ce44ea9852f6f8487cc5a57515dfe5028d644cb0d42fa3415ec66d3d1",
+      "solve": {
+        "exit": 0,
+        "status": "ran",
+        "stderr": "",
+        "stdout": ""
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 9,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 536,
+        "bytes_total_in": 17317,
+        "changed": [
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 5003,
+        "file_bytes_out": 5013,
+        "parts_changed": 2,
+        "parts_total_in": 9,
+        "removed": []
+      },
+      "output_sha256": "3917a0c1c951cb0f302ee3ada663dd1123dd4e193b23673b2e2ca6555185e329",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "discontinued-product-row-deletion": {
+    "lumeo": {
+      "grade": {
+        "checks": 22,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 1137,
+        "bytes_total_in": 22208,
+        "changed": [
+          "xl/charts/chart1.xml",
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet2.xml"
+        ],
+        "file_bytes_in": 7413,
+        "file_bytes_out": 7391,
+        "parts_changed": 4,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "output_sha256": "1d60d50981bb70f21ff845d50a7116f3ab5942383adbaad68fe4cd194bdee8ea",
+      "solve": {
+        "cli": {
+          "receipt": {
+            "dry_run": false,
+            "fingerprint_before": "bb16f759b60ade3d8e59624714fd8bbdfdcbb0a5f8b530c5e6c6a7dace127c51",
+            "format": "xlsx",
+            "items": [
+              {
+                "after": "deleted 1 rows at 3:3",
+                "cause": "requested",
+                "location": "'Product Plan'!3:3",
+                "op": 0,
+                "what": "rows_deleted"
+              },
+              {
+                "after": "A3:D4",
+                "before": "A4:D5",
+                "cause": "shifted",
+                "location": "'Product Plan'!A3:D4",
+                "op": 0,
+                "what": "cells"
+              },
+              {
+                "after": "B3*C3",
+                "before": "B4*C4",
+                "cause": "repaired",
+                "location": "'Product Plan'!D3",
+                "op": 0,
+                "what": "formula"
+              },
+              {
+                "after": "SUM(B2:B3)",
+                "before": "SUM(B2:B4)",
+                "cause": "repaired",
+                "location": "'Product Plan'!B4",
+                "op": 0,
+                "what": "formula"
+              },
+              {
+                "after": "SUM(D2:D3)",
+                "before": "SUM(D2:D4)",
+                "cause": "repaired",
+                "location": "'Product Plan'!D4",
+                "op": 0,
+                "what": "formula"
+              },
+              {
+                "after": "'Product Plan'!D4",
+                "before": "'Product Plan'!D5",
+                "cause": "repaired",
+                "location": "Summary!B1",
+                "op": 0,
+                "what": "formula"
+              },
+              {
+                "after": "'Product Plan'!$A$2:$D$3",
+                "before": "'Product Plan'!$A$2:$D$4",
+                "cause": "repaired",
+                "location": "name:ProductRows",
+                "op": 0,
+                "what": "defined_name"
+              },
+              {
+                "after": "'Product Plan'!$D$2:$D$3",
+                "before": "'Product Plan'!$D$2:$D$4",
+                "cause": "repaired",
+                "location": "name:ProductRevenue",
+                "op": 0,
+                "what": "defined_name"
+              },
+              {
+                "after": "'Product Plan'!$A$2:$A$3",
+                "before": "'Product Plan'!$A$2:$A$4",
+                "cause": "repaired",
+                "location": "chart:xl/charts/chart1.xml/series:0/cat",
+                "op": 0,
+                "what": "chart_ref"
+              },
+              {
+                "after": "'Product Plan'!$D$2:$D$3",
+                "before": "'Product Plan'!$D$2:$D$4",
+                "cause": "repaired",
+                "location": "chart:xl/charts/chart1.xml/series:0/val",
+                "op": 0,
+                "what": "chart_ref"
+              },
+              {
+                "after": 250,
+                "before": 350,
+                "cause": "recalculated",
+                "location": "'Product Plan'!B4",
+                "op": 0,
+                "what": "cached_value"
+              },
+              {
+                "after": 6000,
+                "before": 7500,
+                "cause": "recalculated",
+                "location": "'Product Plan'!D4",
+                "op": 0,
+                "what": "cached_value"
+              },
+              {
+                "after": 6000,
+                "before": 7500,
+                "cause": "recalculated",
+                "location": "Summary!B1",
+                "op": 0,
+                "what": "cached_value"
+              },
+              {
+                "after": 6000,
+                "before": 7500,
+                "cause": "recalculated",
+                "location": "Summary!B2",
+                "op": 0,
+                "what": "cached_value"
+              }
+            ],
+            "parts": [
+              {
+                "bytes_after": 1178,
+                "bytes_before": 1178,
+                "kind": "modified",
+                "part": "xl/charts/chart1.xml"
+              },
+              {
+                "bytes_after": 779,
+                "bytes_before": 779,
+                "kind": "modified",
+                "part": "xl/workbook.xml"
+              },
+              {
+                "bytes_after": 1545,
+                "bytes_before": 1741,
+                "kind": "modified",
+                "part": "xl/worksheets/sheet1.xml"
+              },
+              {
+                "bytes_after": 714,
+                "bytes_before": 736,
+                "kind": "modified",
+                "part": "xl/worksheets/sheet2.xml"
+              }
+            ],
+            "schema": "lumeo.receipt/v1",
+            "warnings": [
+              "new revision: bb16f759b60a-r1",
+              "recalculated 4 formula value(s) with IronCalc"
+            ]
+          },
+          "revision": "bb16f759b60a-r1",
+          "saved": {
+            "bytes": 7391,
+            "fingerprint": "1d60d50981bb70f21ff845d50a7116f3ab5942383adbaad68fe4cd194bdee8ea",
+            "revision": "bb16f759b60a-r1",
+            "saved": "WORK/tasks/discontinued-product-row-deletion/lumeo/app/evals/discontinued-product-row-deletion/output.xlsx"
+          },
+          "summary": "changed 1 requested item(s) and 13 dependent item(s) across 4 part(s); 2 warning(s)",
+          "verify": {
+            "checks": [
+              {
+                "detail": "every internal relationship resolves",
+                "name": "package.relationships",
+                "status": "pass"
+              },
+              {
+                "detail": "every part has a content type",
+                "name": "package.content_types",
+                "status": "pass"
+              },
+              {
+                "detail": "every edited XML part is well formed",
+                "name": "package.xml_well_formed",
+                "status": "pass"
+              },
+              {
+                "detail": "the saved package reopens under the same limits",
+                "name": "package.reopens",
+                "status": "pass"
+              },
+              {
+                "detail": "no formula errors in cached values or formulas",
+                "name": "xlsx.formula_errors",
+                "status": "pass"
+              },
+              {
+                "detail": "chart, name, validation, conditional-format and table ranges look intact",
+                "name": "xlsx.stale_ranges",
+                "status": "pass"
+              },
+              {
+                "detail": "no typed numbers found in total lines",
+                "name": "acct.hardcoded_totals",
+                "status": "pass"
+              },
+              {
+                "detail": "no SUM ranges skip an adjacent number",
+                "name": "acct.sum_gaps",
+                "status": "pass"
+              },
+              {
+                "detail": "no sheet has Debit and Credit columns",
+                "name": "acct.trial_balance",
+                "status": "skipped"
+              },
+              {
+                "detail": "0 formula cell(s) need recalculation and fullCalcOnLoad is set",
+                "name": "xlsx.calc_flag",
+                "status": "pass"
+              }
+            ],
+            "passed": true
+          }
+        },
+        "exit": 0,
+        "status": "ran",
+        "stderr": ""
+      }
+    },
+    "paper": {
+      "grade": {
+        "checks": 22,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 1695,
+        "bytes_total_in": 22208,
+        "changed": [
+          "xl/charts/chart1.xml",
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet2.xml"
+        ],
+        "file_bytes_in": 7413,
+        "file_bytes_out": 7374,
+        "parts_changed": 4,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "output_sha256": "9928dbf4fa9e4f95f9d58f3cf7fc78fe92a8dc42240f2cbdfe954853d28c83c6",
+      "solve": {
+        "exit": 0,
+        "status": "ran",
+        "stderr": "",
+        "stdout": "remap: AddressRemap('Product Plan', delete_rows, index=3, amount=1)\n"
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 22,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 1695,
+        "bytes_total_in": 22208,
+        "changed": [
+          "xl/charts/chart1.xml",
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet2.xml"
+        ],
+        "file_bytes_in": 7413,
+        "file_bytes_out": 7374,
+        "parts_changed": 4,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "output_sha256": "2b33d7756646fdc1f8633d9d6636a98f70413a2c7cba69bc8b43ff891ba4d8f1",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "forecast-quarter-column-insertion": {
+    "lumeo": {
+      "grade": {
+        "checks": 16,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 2365,
+        "bytes_total_in": 23867,
+        "changed": [
+          "xl/charts/chart1.xml",
+          "xl/drawings/drawing1.xml",
+          "xl/workbook.xml",
+          "xl/worksheets/sheet2.xml",
+          "xl/worksheets/sheet3.xml"
+        ],
+        "file_bytes_in": 8205,
+        "file_bytes_out": 8297,
+        "parts_changed": 5,
+        "parts_total_in": 15,
+        "removed": []
+      },
+      "output_sha256": "fb16a8395f108b744a6ab10431dbc74b7d6c0db3a81ba0b67f93952149d13e5b",
+      "solve": {
+        "cli": {
+          "receipt": {
+            "dry_run": false,
+            "fingerprint_before": "1c6eedff0f5b9b79774c93019bb35ad46164944c832447d96171eff2e65e3c53",
+            "format": "xlsx",
+            "items": [
+              {
+                "after": "inserted 1 columns at D:D",
+                "cause": "requested",
+                "location": "Forecast!D:D",
+                "op": 0,
+                "what": "cols_inserted"
+              },
+              {
+                "after": "E1:G5",
+                "before": "D1:F5",
+                "cause": "shifted",
+                "location": "Forecast!E1:G5",
+                "op": 0,
+                "what": "cells"
+              },
+              {
+                "after": "SUM(B2:F2)",
+                "before": "SUM(B2:E2)",
+                "cause": "repaired",
+                "location": "Forecast!G2",
+                "op": 0,
+                "what": "formula"
+              },
+              {
+                "after": "E2*Drivers!$B$4",
+                "before": "D2*Drivers!$B$4",
+                "cause": "repaired",
+                "location": "Forecast!E3",
+                "op": 0,
+                "what": "formula"
+              },
+              {
+                "after": "F2*Drivers!$B$4",
+                "before": "E2*Drivers!$B$4",
+                "cause": "repaired",
+                "location": "Forecast!F3",
+                "op": 0,
+                "what": "formula"
+              },
+              {
+                "after": "SUM(B3:F3)",
+                "before": "SUM(B3:E3)",
+                "cause": "repaired",
+                "location": "Forecast!G3",
+                "op": 0,
+                "what": "formula"
+              },
+              {
+                "after": "SUM(B4:F4)",
+                "before": "SUM(B4:E4)",
+                "cause": "repaired",
+                "location": "Forecast!G4",
+                "op": 0,
+                "what": "formula"
+              },
+              {
+                "after": "B4:F4",
+                "before": "B4:E4",
+                "cause": "repaired",
+                "location": "Forecast!B4:F4",
+                "op": 0,
+                "what": "cf_ref"
+              },
+              {
+                "after": "B6:F6",
+                "before": "B6:E6",
+                "cause": "repaired",
+                "location": "Forecast!B6:F6",
+                "op": 0,
+                "what": "validation_ref"
+              },
+              {
+                "after": "Forecast!G2",
+                "before": "Forecast!F2",
+                "cause": "repaired",
+                "location": "Summary!B1",
+                "op": 0,
+                "what": "formula"
+              },
+              {
+                "after": "Forecast!G4",
+                "before": "Forecast!F4",
+                "cause": "repaired",
+                "location": "Summary!B2",
+                "op": 0,
+                "what": "formula"
+              },
+              {
+                "after": "INDEX(Forecast!B2:F2,1,COLUMNS(Forecast!B2:F2))",
+                "before": "INDEX(Forecast!B2:E2,1,COLUMNS(Forecast!B2:E2))",
+                "cause": "repaired",
+                "location": "Summary!B3",
+                "op": 0,
+                "what": "formula"
+              },
+              {
+                "after": "Forecast!$B$1:$F$4",
+                "before": "Forecast!$B$1:$E$4",
+                "cause": "repaired",
+                "location": "name:ForecastQuarters",
+                "op": 0,
+                "what": "defined_name"
+              },
+              {
+                "after": "'Forecast'!$A$1:$G$4",
+                "before": "'Forecast'!$A$1:$F$4",
+                "cause": "repaired",
+                "location": "name:_xlnm._FilterDatabase",
+                "op": 0,
+                "what": "defined_name"
+              },
+              {
+                "after": "'Forecast'!$B$1:$F$1",
+                "before": "'Forecast'!$B$1:$E$1",
+                "cause": "repaired",
+                "location": "chart:xl/charts/chart1.xml/series:0/cat",
+                "op": 0,
+                "what": "chart_ref"
+              },
+              {
+                "after": "'Forecast'!$B$4:$F$4",
+                "before": "'Forecast'!$B$4:$E$4",
+                "cause": "repaired",
+                "location": "chart:xl/charts/chart1.xml/series:0/val",
+                "op": 0,
+                "what": "chart_ref"
+              },
+              {
+                "after": "Q2E",
+                "cause": "requested",
+                "location": "Forecast!D1",
+                "op": 1,
+                "what": "value"
+              },
+              {
+                "after": 119,
+                "cause": "requested",
+                "location": "Forecast!D2",
+                "op": 1,
+                "what": "value"
+              },
+              {
+                "after": "=D2*Drivers!$B$4",
+                "cause": "requested",
+                "location": "Forecast!D3",
+                "op": 2,
+                "what": "formula"
+              },
+              {
+                "after": 27,
+                "cause": "requested",
+                "location": "Forecast!D4",
+                "op": 3,
+                "what": "value"
+              },
+              {
+                "after": "Forecast",
+                "cause": "requested",
+                "location": "Forecast!D5",
+                "op": 3,
+                "what": "value"
+              },
+              {
+                "after": "=SUM(B2,D2:F2)",
+                "before": "=SUM(B2:F2)",
+                "cause": "requested",
+                "location": "Forecast!G2",
+                "op": 4,
+                "what": "formula"
+              },
+              {
+                "after": "=SUM(B3,D3:F3)",
+                "before": "=SUM(B3:F3)",
+                "cause": "requested",
+                "location": "Forecast!G3",
+                "op": 5,
+                "what": "formula"
+              },
+              {
+                "after": "=SUM(B4,D4:F4)",
+                "before": "=SUM(B4:F4)",
+                "cause": "requested",
+                "location": "Forecast!G4",
+                "op": 6,
+                "what": "formula"
+              },
+              {
+                "after": "'Forecast'!$D$1:$F$1",
+                "before": "'Forecast'!$B$1:$F$1",
+                "cause": "requested",
+                "location": "chart:xl/charts/chart1.xml/series:0/cat",
+                "op": 7,
+                "what": "chart_ref"
+              },
+              {
+                "after": "'Forecast'!$D$4:$F$4",
+                "before": "'Forecast'!$B$4:$F$4",
+                "cause": "requested",
+                "location": "chart:xl/charts/chart1.xml/series:0/val",
+                "op": 7,
+                "what": "chart_ref"
+              },
+              {
+                "after": 73.78,
+                "cause": "recalculated",
+                "location": "Forecast!D3",
+                "what": "cached_value"
+              },
+              {
+                "after": 485,
+                "cause": "recalculated",
+                "location": "Forecast!G2",
+                "what": "cached_value"
+              },
+              {
+                "after": 300.7,
+                "cause": "recalculated",
+                "location": "Forecast!G3",
+                "what": "cached_value"
+              },
+              {
+                "after": 111,
+                "cause": "recalculated",
+                "location": "Forecast!G4",
+                "what": "cached_value"
+              },
+              {
+                "after": 485,
+                "cause": "recalculated",
+                "location": "Summary!B1",
+                "what": "cached_value"
+              },
+              {
+                "after": 111,
+                "cause": "recalculated",
+                "location": "Summary!B2",
+                "what": "cached_value"
+              },
+              {
+                "after": 140,
+                "cause": "recalculated",
+                "location": "Summary!B3",
+                "what": "cached_value"
+              }
+            ],
+            "parts": [
+              {
+                "bytes_after": 1219,
+                "bytes_before": 1219,
+                "kind": "modified",
+                "part": "xl/charts/chart1.xml"
+              },
+              {
+                "bytes_after": 705,
+                "bytes_before": 705,
+                "kind": "modified",
+                "part": "xl/drawings/drawing1.xml"
+              },
+              {
+                "bytes_after": 1169,
+                "bytes_before": 1169,
+                "kind": "modified",
+                "part": "xl/workbook.xml"
+              },
+              {
+                "bytes_after": 2512,
+                "bytes_before": 2321,
+                "kind": "modified",
+                "part": "xl/worksheets/sheet2.xml"
+              },
+              {
+                "bytes_after": 804,
+                "bytes_before": 804,
+                "kind": "modified",
+                "part": "xl/worksheets/sheet3.xml"
+              }
+            ],
+            "schema": "lumeo.receipt/v1",
+            "warnings": [
+              "new revision: 1c6eedff0f5b-r1",
+              "recalculated 7 formula value(s) with IronCalc"
+            ]
+          },
+          "revision": "1c6eedff0f5b-r1",
+          "saved": {
+            "bytes": 8297,
+            "fingerprint": "fb16a8395f108b744a6ab10431dbc74b7d6c0db3a81ba0b67f93952149d13e5b",
+            "revision": "1c6eedff0f5b-r1",
+            "saved": "WORK/tasks/forecast-quarter-column-insertion/lumeo/app/evals/forecast-quarter-column-insertion/output.xlsx"
+          },
+          "summary": "changed 11 requested item(s) and 22 dependent item(s) across 5 part(s); 2 warning(s)",
+          "verify": {
+            "checks": [
+              {
+                "detail": "every internal relationship resolves",
+                "name": "package.relationships",
+                "status": "pass"
+              },
+              {
+                "detail": "every part has a content type",
+                "name": "package.content_types",
+                "status": "pass"
+              },
+              {
+                "detail": "every edited XML part is well formed",
+                "name": "package.xml_well_formed",
+                "status": "pass"
+              },
+              {
+                "detail": "the saved package reopens under the same limits",
+                "name": "package.reopens",
+                "status": "pass"
+              },
+              {
+                "detail": "no formula errors in cached values or formulas",
+                "name": "xlsx.formula_errors",
+                "status": "pass"
+              },
+              {
+                "detail": "chart, name, validation, conditional-format and table ranges look intact",
+                "name": "xlsx.stale_ranges",
+                "status": "pass"
+              },
+              {
+                "detail": "no typed numbers found in total lines",
+                "name": "acct.hardcoded_totals",
+                "status": "pass"
+              },
+              {
+                "detail": "no SUM ranges skip an adjacent number",
+                "name": "acct.sum_gaps",
+                "status": "pass"
+              },
+              {
+                "detail": "no sheet has Debit and Credit columns",
+                "name": "acct.trial_balance",
+                "status": "skipped"
+              },
+              {
+                "detail": "no cached values were cleared",
+                "name": "xlsx.calc_flag",
+                "status": "pass"
+              }
+            ],
+            "passed": true
+          }
+        },
+        "exit": 0,
+        "status": "ran",
+        "stderr": ""
+      }
+    },
+    "paper": {
+      "grade": {
+        "checks": 16,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 2301,
+        "bytes_total_in": 23867,
+        "changed": [
+          "xl/charts/chart1.xml",
+          "xl/drawings/drawing1.xml",
+          "xl/workbook.xml",
+          "xl/worksheets/sheet2.xml",
+          "xl/worksheets/sheet3.xml"
+        ],
+        "file_bytes_in": 8205,
+        "file_bytes_out": 8243,
+        "parts_changed": 5,
+        "parts_total_in": 15,
+        "removed": []
+      },
+      "output_sha256": "9a7e906b3a9a39802841ce28bc13be41fe3f4bb82b55c14633fdcd552171dbb5",
+      "solve": {
+        "exit": 0,
+        "status": "ran",
+        "stderr": "",
+        "stdout": "remap: AddressRemap('Forecast', insert_cols, index=4, amount=1)\nseries before: 'Forecast'!$B$4:$E$4 'Forecast'!$B$1:$E$1\n"
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 16,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 2302,
+        "bytes_total_in": 23867,
+        "changed": [
+          "xl/charts/chart1.xml",
+          "xl/drawings/drawing1.xml",
+          "xl/workbook.xml",
+          "xl/worksheets/sheet2.xml",
+          "xl/worksheets/sheet3.xml"
+        ],
+        "file_bytes_in": 8205,
+        "file_bytes_out": 8244,
+        "parts_changed": 5,
+        "parts_total_in": 15,
+        "removed": []
+      },
+      "output_sha256": "50018030b5f7738e90ed0fd941a134b8aaed785bda0e697bedc55c1c67930df4",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "formula-error-review": {
+    "lumeo": {
+      "grade": {
+        "checks": 1,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "solve": {
+        "cli": "{\"checks\":[{\"detail\":\"every internal relationship resolves\",\"name\":\"package.relationships\",\"status\":\"pass\"},{\"detail\":\"every part has a content type\",\"name\":\"package.content_types\",\"status\":\"pass\"},{\"detail\":\"every edited XML part is well formed\",\"name\":\"package.xml_well_formed\",\"status\":\"pass\"},{\"detail\":\"the saved package reopens under the same limits\",\"name\":\"package.reopens\",\"status\":\"pass\"},{\"detail\":\"1 cell(s) with #REF!/#NAME? and 3 with other errors\",\"locations\":[\"Close!B3: #REF!\",\"Close!B2: #DIV/0!\",\"Close!B4: #SPILL!\",\"Close!B5: #VALUE!\"],\"name\":\"xlsx.formula_errors\",\"status\":\"fail\"},{\"detail\":\"chart, name, validation, conditional-format and table ranges look intact\",\"name\":\"xlsx.stale_ranges\",\"status\":\"pass\"},{\"detail\":\"no typed numbers found in total lines\",\"name\":\"acct.hardcoded_totals\",\"status\":\"pass\"},{\"detail\":\"no SUM ranges skip an adjacent number\",\"name\":\"acct.sum_gaps\",\"status\":\"pass\"},{\"detail\":\"no sheet has Debit and Credit columns\",\"name\":\"acct.trial_balance\",\"status\":\"skipped\"},{\"detail\":\"no cached values were cleared\",\"name\":\"xlsx.calc_flag\",\"status\":\"pass\"}],\"passed\":false}\n",
+        "exit": 2,
+        "status": "ran"
+      }
+    },
+    "paper": {
+      "grade": {
+        "checks": 1,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "solve": {
+        "exit": 0,
+        "status": "ran",
+        "stderr": "",
+        "stdout": "[{'address': 'Close!B2', 'value': '#DIV/0!', 'source': 'value'}, {'address': 'Close!B3', 'value': '#REF!', 'source': 'formula'}, {'address': 'Close!B4', 'value': '#SPILL!', 'source': 'value'}, {'address': 'Close!B5', 'value': '#VALUE!', 'source': 'formula'}]\n"
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 1,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "formula-fed-pivot-update": {
+    "lumeo": {
+      "grade": {
+        "checks": 31,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 125,
+        "bytes_total_in": 36312,
+        "changed": [
+          "xl/pivotCache/pivotCacheDefinition1.xml",
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet3.xml"
+        ],
+        "file_bytes_in": 15292,
+        "file_bytes_out": 15298,
+        "parts_changed": 3,
+        "parts_total_in": 30,
+        "removed": []
+      },
+      "output_sha256": "a64a55b70de6a511f2d7743695e0ebb91aa77ae06d6b688e840ad8eb44244fba",
+      "solve": {
+        "cli": {
+          "receipt": {
+            "dry_run": false,
+            "fingerprint_before": "c378d47b6f96d0d9a0289614b65a8d14eafd040ada6dcdd2ec131da13033f720",
+            "format": "xlsx",
+            "items": [
+              {
+                "after": 1.2,
+                "before": 1.1,
+                "cause": "requested",
+                "location": "FX!B2",
+                "op": 0,
+                "what": "value"
+              },
+              {
+                "after": 120,
+                "before": 110,
+                "cause": "recalculated",
+                "location": "Source!B2",
+                "op": 0,
+                "what": "cached_value"
+              },
+              {
+                "after": 96,
+                "before": 88,
+                "cause": "recalculated",
+                "location": "Source!B3",
+                "op": 0,
+                "what": "cached_value"
+              },
+              {
+                "after": "refreshOnLoad=1",
+                "cause": "side_effect",
+                "location": "pivot:xl/pivotCache/pivotCacheDefinition1.xml",
+                "op": 0,
+                "what": "pivot_refresh"
+              }
+            ],
+            "parts": [
+              {
+                "bytes_after": 826,
+                "bytes_before": 826,
+                "kind": "modified",
+                "part": "xl/pivotCache/pivotCacheDefinition1.xml"
+              },
+              {
+                "bytes_after": 790,
+                "bytes_before": 809,
+                "kind": "modified",
+                "part": "xl/worksheets/sheet1.xml"
+              },
+              {
+                "bytes_after": 681,
+                "bytes_before": 687,
+                "kind": "modified",
+                "part": "xl/worksheets/sheet3.xml"
+              }
+            ],
+            "schema": "lumeo.receipt/v1",
+            "warnings": [
+              "the pivot cache xl/pivotCache/pivotCacheDefinition1.xml summarizes changed data; it is marked to refresh when Excel opens the file",
+              "new revision: c378d47b6f96-r1",
+              "recalculated 2 formula value(s) with IronCalc"
+            ]
+          },
+          "revision": "c378d47b6f96-r1",
+          "saved": {
+            "bytes": 15298,
+            "fingerprint": "a64a55b70de6a511f2d7743695e0ebb91aa77ae06d6b688e840ad8eb44244fba",
+            "revision": "c378d47b6f96-r1",
+            "saved": "WORK/tasks/formula-fed-pivot-update/lumeo/app/evals/formula-fed-pivot-update/output.xlsx"
+          },
+          "summary": "changed 1 requested item(s) and 3 dependent item(s) across 3 part(s); 3 warning(s)",
+          "verify": {
+            "checks": [
+              {
+                "detail": "every internal relationship resolves",
+                "name": "package.relationships",
+                "status": "pass"
+              },
+              {
+                "detail": "every part has a content type",
+                "name": "package.content_types",
+                "status": "pass"
+              },
+              {
+                "detail": "every edited XML part is well formed",
+                "name": "package.xml_well_formed",
+                "status": "pass"
+              },
+              {
+                "detail": "the saved package reopens under the same limits",
+                "name": "package.reopens",
+                "status": "pass"
+              },
+              {
+                "detail": "no formula errors in cached values or formulas",
+                "name": "xlsx.formula_errors",
+                "status": "pass"
+              },
+              {
+                "detail": "chart, name, validation, conditional-format and table ranges look intact",
+                "name": "xlsx.stale_ranges",
+                "status": "pass"
+              },
+              {
+                "detail": "no typed numbers found in total lines",
+                "name": "acct.hardcoded_totals",
+                "status": "pass"
+              },
+              {
+                "detail": "no SUM ranges skip an adjacent number",
+                "name": "acct.sum_gaps",
+                "status": "pass"
+              },
+              {
+                "detail": "no sheet has Debit and Credit columns",
+                "name": "acct.trial_balance",
+                "status": "skipped"
+              },
+              {
+                "detail": "0 formula cell(s) need recalculation and fullCalcOnLoad is set",
+                "name": "xlsx.calc_flag",
+                "status": "pass"
+              }
+            ],
+            "passed": true
+          }
+        },
+        "exit": 0,
+        "status": "ran",
+        "stderr": ""
+      }
+    },
+    "paper": {
+      "grade": {
+        "checks": 31,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 709,
+        "bytes_total_in": 36312,
+        "changed": [
+          "xl/pivotCache/pivotCacheDefinition1.xml",
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet3.xml"
+        ],
+        "file_bytes_in": 15292,
+        "file_bytes_out": 15296,
+        "parts_changed": 4,
+        "parts_total_in": 30,
+        "removed": []
+      },
+      "output_sha256": "9debac6499872ee5dcb79d831b3398c24b7ae3c1f3aa4300c859bdd0619ce4f3",
+      "solve": {
+        "exit": 0,
+        "status": "ran",
+        "stderr": "",
+        "stdout": "refresh-on-load: ['xl/pivotCache/pivotCacheDefinition1.xml']\n"
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 31,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 709,
+        "bytes_total_in": 36312,
+        "changed": [
+          "xl/pivotCache/pivotCacheDefinition1.xml",
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet3.xml"
+        ],
+        "file_bytes_in": 15292,
+        "file_bytes_out": 15296,
+        "parts_changed": 4,
+        "parts_total_in": 30,
+        "removed": []
+      },
+      "output_sha256": "4967d376cdc14628a705ef244a532dee6f28fe5ba01f0c9ddcb91491a64c8009",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "formula-repair-with-x14-validation": {
+    "lumeo": {
+      "grade": {
+        "checks": 8,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 16,
+        "bytes_total_in": 6338,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 7374,
+        "file_bytes_out": 6992,
+        "parts_changed": 1,
+        "parts_total_in": 9,
+        "removed": []
+      },
+      "output_sha256": "0acd88a8a921771c94d78eb92817bb78bfbba0856d997313293d8dbe022532f6",
+      "solve": {
+        "cli": {
+          "receipt": {
+            "dry_run": false,
+            "fingerprint_before": "df628a07d2d95a800baeb17d37d54357ae0026d90924bcb68bf0a1f713ca2019",
+            "format": "xlsx",
+            "items": [
+              {
+                "after": "=SUM(B18:M18)",
+                "before": "=SUL(B18:M18)",
+                "cause": "requested",
+                "location": "Summary!N18",
+                "op": 0,
+                "what": "formula"
+              },
+              {
+                "after": 350,
+                "cause": "recalculated",
+                "location": "Summary!N18",
+                "what": "cached_value"
+              }
+            ],
+            "parts": [
+              {
+                "bytes_after": 751,
+                "bytes_before": 761,
+                "kind": "modified",
+                "part": "xl/worksheets/sheet1.xml"
+              }
+            ],
+            "schema": "lumeo.receipt/v1",
+            "warnings": [
+              "new revision: df628a07d2d9-r1",
+              "recalculated 1 formula value(s) with IronCalc"
+            ]
+          },
+          "revision": "df628a07d2d9-r1",
+          "saved": {
+            "bytes": 6992,
+            "fingerprint": "0acd88a8a921771c94d78eb92817bb78bfbba0856d997313293d8dbe022532f6",
+            "revision": "df628a07d2d9-r1",
+            "saved": "WORK/tasks/formula-repair-with-x14-validation/lumeo/app/evals/formula-repair-with-x14-validation/output.xlsx"
+          },
+          "summary": "changed 1 requested item(s) and 1 dependent item(s) across 1 part(s); 2 warning(s)",
+          "verify": {
+            "checks": [
+              {
+                "detail": "every internal relationship resolves",
+                "name": "package.relationships",
+                "status": "pass"
+              },
+              {
+                "detail": "every part has a content type",
+                "name": "package.content_types",
+                "status": "pass"
+              },
+              {
+                "detail": "every edited XML part is well formed",
+                "name": "package.xml_well_formed",
+                "status": "pass"
+              },
+              {
+                "detail": "the saved package reopens under the same limits",
+                "name": "package.reopens",
+                "status": "pass"
+              },
+              {
+                "detail": "1 cell(s) show error values; 1 #REF!/#NAME? cell(s) were already in the file before this edit",
+                "locations": [
+                  "Summary!N22: #NAME? (already in the file before this edit)"
+                ],
+                "name": "xlsx.formula_errors",
+                "options": [
+                  {
+                    "label": "Summary!N22: replace unknown function SUL with SUM",
+                    "ops": [
+                      {
+                        "formula": "=SUM(B18:M18)",
+                        "op": "set_formula",
+                        "target": "Summary!N22"
+                      }
+                    ]
+                  }
+                ],
+                "status": "warn"
+              },
+              {
+                "detail": "chart, name, validation, conditional-format and table ranges look intact",
+                "name": "xlsx.stale_ranges",
+                "status": "pass"
+              },
+              {
+                "detail": "no typed numbers found in total lines",
+                "name": "acct.hardcoded_totals",
+                "status": "pass"
+              },
+              {
+                "detail": "no SUM ranges skip an adjacent number",
+                "name": "acct.sum_gaps",
+                "status": "pass"
+              },
+              {
+                "detail": "no sheet has Debit and Credit columns",
+                "name": "acct.trial_balance",
+                "status": "skipped"
+              },
+              {
+                "detail": "no cached values were cleared",
+                "name": "xlsx.calc_flag",
+                "status": "pass"
+              }
+            ],
+            "passed": true
+          }
+        },
+        "exit": 0,
+        "status": "ran",
+        "stderr": ""
+      }
+    },
+    "paper": {
+      "grade": {
+        "checks": 8,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 398,
+        "bytes_total_in": 6338,
+        "changed": [
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 7374,
+        "file_bytes_out": 6844,
+        "parts_changed": 2,
+        "parts_total_in": 9,
+        "removed": []
+      },
+      "output_sha256": "7044ef73a82df6c436865c5c788cab536ecef7994456ef838eedd3157348e463",
+      "solve": {
+        "exit": 0,
+        "status": "ran",
+        "stderr": "",
+        "stdout": ""
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 8,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 607,
+        "bytes_total_in": 6338,
+        "changed": [
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 7374,
+        "file_bytes_out": 3557,
+        "parts_changed": 2,
+        "parts_total_in": 9,
+        "removed": []
+      },
+      "output_sha256": "3b5f3c400ec3f2dbb1a1a4070d7213fca6feb8e26fa7310afbd1523c9a3b47dc",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "isolated-image-replacement": {
+    "lumeo": {
+      "grade": {
+        "checks": 11,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [
+          "xl/media/image2.png"
+        ],
+        "bytes_changed": 590,
+        "bytes_total_in": 21571,
+        "changed": [
+          "xl/drawings/_rels/drawing1.xml.rels"
+        ],
+        "file_bytes_in": 7067,
+        "file_bytes_out": 7777,
+        "parts_changed": 2,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "output_sha256": "0a131617028301f5ac4c7bbb02f2793683b6184380afc89dd633067b54b0c828",
+      "solve": {
+        "cli": {
+          "receipt": {
+            "dry_run": false,
+            "fingerprint_before": "21cc8fd5d3a8557b5427541dbc20e64cb1094015f0b0386a748e6ecce4480ffe",
+            "format": "xlsx",
+            "items": [
+              {
+                "after": "/xl/media/image2.png",
+                "before": "/xl/media/image1.png",
+                "cause": "side_effect",
+                "location": "rel:xl/drawings/_rels/drawing1.xml.rels#rId2",
+                "op": 0,
+                "what": "relationship"
+              },
+              {
+                "after": {
+                  "bytes": 589,
+                  "content_type": "image/png"
+                },
+                "cause": "side_effect",
+                "location": "part:xl/media/image2.png",
+                "op": 0,
+                "what": "media_part"
+              },
+              {
+                "after": {
+                  "bytes": 589,
+                  "content_type": "image/png",
+                  "media": "xl/media/image2.png",
+                  "pixels": [
+                    96,
+                    48
+                  ]
+                },
+                "before": {
+                  "bytes": 101,
+                  "content_type": "image/png",
+                  "media": "xl/media/image1.png",
+                  "pixels": [
+                    24,
+                    24
+                  ]
+                },
+                "cause": "requested",
+                "location": "image:Model/Image 2",
+                "op": 0,
+                "what": "image"
+              }
+            ],
+            "parts": [
+              {
+                "bytes_after": 509,
+                "bytes_before": 509,
+                "kind": "modified",
+                "part": "xl/drawings/_rels/drawing1.xml.rels"
+              },
+              {
+                "bytes_after": 589,
+                "bytes_before": 0,
+                "kind": "added",
+                "part": "xl/media/image2.png"
+              }
+            ],
+            "schema": "lumeo.receipt/v1",
+            "warnings": [
+              "xl/media/image1.png is also used by Model!Shared media control; picture 'Image 2' at H20 got its own copy xl/media/image2.png, so the others keep the old image",
+              "picture 'Image 2' at H20 keeps its size and position; the new image is 96x48 px and the old one 24x24 px, so it is stretched to the old box",
+              "new revision: 21cc8fd5d3a8-r1"
+            ]
+          },
+          "revision": "21cc8fd5d3a8-r1",
+          "saved": {
+            "bytes": 7777,
+            "fingerprint": "0a131617028301f5ac4c7bbb02f2793683b6184380afc89dd633067b54b0c828",
+            "revision": "21cc8fd5d3a8-r1",
+            "saved": "WORK/tasks/isolated-image-replacement/lumeo/app/evals/isolated-image-replacement/output.xlsx"
+          },
+          "summary": "changed 1 requested item(s) and 2 dependent item(s) across 2 part(s); 3 warning(s)",
+          "verify": {
+            "checks": [
+              {
+                "detail": "every internal relationship resolves",
+                "name": "package.relationships",
+                "status": "pass"
+              },
+              {
+                "detail": "every part has a content type",
+                "name": "package.content_types",
+                "status": "pass"
+              },
+              {
+                "detail": "every edited XML part is well formed",
+                "name": "package.xml_well_formed",
+                "status": "pass"
+              },
+              {
+                "detail": "the saved package reopens under the same limits",
+                "name": "package.reopens",
+                "status": "pass"
+              },
+              {
+                "detail": "no formula errors in cached values or formulas",
+                "name": "xlsx.formula_errors",
+                "status": "pass"
+              },
+              {
+                "detail": "chart, name, validation, conditional-format and table ranges look intact",
+                "name": "xlsx.stale_ranges",
+                "status": "pass"
+              },
+              {
+                "detail": "no typed numbers found in total lines",
+                "name": "acct.hardcoded_totals",
+                "status": "pass"
+              },
+              {
+                "detail": "no SUM ranges skip an adjacent number",
+                "name": "acct.sum_gaps",
+                "status": "pass"
+              },
+              {
+                "detail": "no sheet has Debit and Credit columns",
+                "name": "acct.trial_balance",
+                "status": "skipped"
+              },
+              {
+                "detail": "no cached values were cleared",
+                "name": "xlsx.calc_flag",
+                "status": "pass"
+              }
+            ],
+            "passed": true
+          }
+        },
+        "exit": 0,
+        "status": "ran",
+        "stderr": ""
+      }
+    },
+    "paper": {
+      "grade": {
+        "checks": 11,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [
+          "xl/media/image2.png"
+        ],
+        "bytes_changed": 590,
+        "bytes_total_in": 21571,
+        "changed": [
+          "xl/drawings/_rels/drawing1.xml.rels"
+        ],
+        "file_bytes_in": 7067,
+        "file_bytes_out": 7777,
+        "parts_changed": 2,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "output_sha256": "171d5d86561f46db5d66acd3b9b09b1116cc1e747e5548265e6e2d7fce090dca",
+      "solve": {
+        "exit": 0,
+        "status": "ran",
+        "stderr": "",
+        "stdout": "replaced: <openpyxl.drawing.image.Image object at 0x109622120>\n"
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 11,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [
+          "xl/media/image2.png"
+        ],
+        "bytes_changed": 864,
+        "bytes_total_in": 21571,
+        "changed": [
+          "xl/drawings/_rels/drawing1.xml.rels"
+        ],
+        "file_bytes_in": 7067,
+        "file_bytes_out": 7778,
+        "parts_changed": 2,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "output_sha256": "377f709f41965759756f033f175dfb1d0820731d8f1847ca46fc9461ee184ba4",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "macro-enabled-input-update": {
+    "lumeo": {
+      "grade": {
+        "checks": 12,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 262,
+        "bytes_total_in": 33968,
+        "changed": [
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet2.xml"
+        ],
+        "file_bytes_in": 10371,
+        "file_bytes_out": 10394,
+        "parts_changed": 2,
+        "parts_total_in": 11,
+        "removed": []
+      },
+      "output_sha256": "9f7ce5d1530a61db4da0e69b2887cf36bbc94805b2b97cecfbe5d2fb07a6f146",
+      "solve": {
+        "cli": {
+          "receipt": {
+            "dry_run": false,
+            "fingerprint_before": "f9f3d25f8d909a618e81ddd73990181376408b250e43b927577265d939409ce0",
+            "format": "xlsx",
+            "items": [
+              {
+                "after": 250,
+                "before": 200,
+                "cause": "requested",
+                "location": "Schedule!B2",
+                "op": 0,
+                "what": "value"
+              },
+              {
+                "after": 6550,
+                "cause": "recalculated",
+                "location": "Schedule!B12",
+                "what": "cached_value"
+              },
+              {
+                "after": 6877.5,
+                "cause": "recalculated",
+                "location": "Schedule!B13",
+                "what": "cached_value"
+              },
+              {
+                "after": 6550,
+                "cause": "recalculated",
+                "location": "Summary!B1",
+                "what": "cached_value"
+              }
+            ],
+            "parts": [
+              {
+                "bytes_after": 1898,
+                "bytes_before": 1904,
+                "kind": "modified",
+                "part": "xl/worksheets/sheet1.xml"
+              },
+              {
+                "bytes_after": 582,
+                "bytes_before": 576,
+                "kind": "modified",
+                "part": "xl/worksheets/sheet2.xml"
+              }
+            ],
+            "schema": "lumeo.receipt/v1",
+            "warnings": [
+              "new revision: f9f3d25f8d90-r1",
+              "recalculated 3 formula value(s) with IronCalc"
+            ]
+          },
+          "revision": "f9f3d25f8d90-r1",
+          "saved": {
+            "bytes": 10394,
+            "fingerprint": "9f7ce5d1530a61db4da0e69b2887cf36bbc94805b2b97cecfbe5d2fb07a6f146",
+            "revision": "f9f3d25f8d90-r1",
+            "saved": "WORK/tasks/macro-enabled-input-update/lumeo/app/evals/macro-enabled-input-update/output.xlsm"
+          },
+          "summary": "changed 1 requested item(s) and 3 dependent item(s) across 2 part(s); 2 warning(s)",
+          "verify": {
+            "checks": [
+              {
+                "detail": "every internal relationship resolves",
+                "name": "package.relationships",
+                "status": "pass"
+              },
+              {
+                "detail": "every part has a content type",
+                "name": "package.content_types",
+                "status": "pass"
+              },
+              {
+                "detail": "every edited XML part is well formed",
+                "name": "package.xml_well_formed",
+                "status": "pass"
+              },
+              {
+                "detail": "the saved package reopens under the same limits",
+                "name": "package.reopens",
+                "status": "pass"
+              },
+              {
+                "detail": "no formula errors in cached values or formulas",
+                "name": "xlsx.formula_errors",
+                "status": "pass"
+              },
+              {
+                "detail": "chart, name, validation, conditional-format and table ranges look intact",
+                "name": "xlsx.stale_ranges",
+                "status": "pass"
+              },
+              {
+                "detail": "no typed numbers found in total lines",
+                "name": "acct.hardcoded_totals",
+                "status": "pass"
+              },
+              {
+                "detail": "no SUM ranges skip an adjacent number",
+                "name": "acct.sum_gaps",
+                "status": "pass"
+              },
+              {
+                "detail": "no sheet has Debit and Credit columns",
+                "name": "acct.trial_balance",
+                "status": "skipped"
+              },
+              {
+                "detail": "no cached values were cleared",
+                "name": "xlsx.calc_flag",
+                "status": "pass"
+              }
+            ],
+            "passed": true
+          }
+        },
+        "exit": 0,
+        "status": "ran",
+        "stderr": ""
+      }
+    },
+    "paper": {
+      "grade": {
+        "checks": 12,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 815,
+        "bytes_total_in": 33968,
+        "changed": [
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet2.xml"
+        ],
+        "file_bytes_in": 10371,
+        "file_bytes_out": 10389,
+        "parts_changed": 3,
+        "parts_total_in": 11,
+        "removed": []
+      },
+      "output_sha256": "68aae79f864f55ed9b60d15954658a3a82b07ccd3a0399e39517aac1d684bfe9",
+      "solve": {
+        "exit": 0,
+        "status": "ran",
+        "stderr": "",
+        "stdout": ""
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 12,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 815,
+        "bytes_total_in": 33968,
+        "changed": [
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet2.xml"
+        ],
+        "file_bytes_in": 10371,
+        "file_bytes_out": 10389,
+        "parts_changed": 3,
+        "parts_total_in": 11,
+        "removed": []
+      },
+      "output_sha256": "2dabeb149fc4fb4c0eb83e14da7ecbc106e29176bf2226f92fb35aa15d6fbdf3",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "new-workbook-creation-control": {
+    "lumeo": {
+      "grade": {
+        "checks": 35,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "solve": {
+        "cli": {
+          "created": "WORK/tasks/new-workbook-creation-control/lumeo/app/evals/new-workbook-creation-control/output.xlsx",
+          "outline": {
+            "charts": [
+              {
+                "part": "xl/charts/chart1.xml",
+                "series": [
+                  {
+                    "cat": "Summary!$A$2:$A$5",
+                    "tx": "Summary!$B$1",
+                    "val": "Summary!$B$2:$B$5"
+                  }
+                ],
+                "sheet": "Summary",
+                "title": "Quarterly revenue"
+              }
+            ],
+            "format": "xlsx",
+            "sheets": [
+              {
+                "cols": 4,
+                "formulas": 4,
+                "header_row": 1,
+                "headers": [
+                  "A:Quarter",
+                  "B:Revenue",
+                  "C:Margin",
+                  "D:Gross profit"
+                ],
+                "label_col": "A",
+                "name": "Summary",
+                "rows": 6,
+                "sample": {
+                  "from": "A1",
+                  "rows": [
+                    [
+                      "Quarter",
+                      "Revenue",
+                      "Margin",
+                      "Gross profit"
+                    ],
+                    [
+                      "Q1",
+                      100000,
+                      0.4,
+                      40000
+                    ],
+                    [
+                      "Q2",
+                      120000,
+                      0.42,
+                      50400
+                    ]
+                  ]
+                },
+                "used_range": "A1:D6",
+                "validation_ranges": [
+                  "B6"
+                ],
+                "validations": 1
+              }
+            ]
+          },
+          "receipt": {
+            "dry_run": false,
+            "fingerprint_before": "7727b87fef277e3973421ec931e506950eca6a57cebc44b8bc0345518b538923",
+            "format": "xlsx",
+            "items": [
+              {
+                "after": "Quarter",
+                "cause": "requested",
+                "location": "Summary!A1",
+                "op": 0,
+                "what": "value"
+              },
+              {
+                "after": "Revenue",
+                "cause": "requested",
+                "location": "Summary!B1",
+                "op": 0,
+                "what": "value"
+              },
+              {
+                "after": "Margin",
+                "cause": "requested",
+                "location": "Summary!C1",
+                "op": 0,
+                "what": "value"
+              },
+              {
+                "after": "Gross profit",
+                "cause": "requested",
+                "location": "Summary!D1",
+                "op": 0,
+                "what": "value"
+              },
+              {
+                "after": "Q1",
+                "cause": "requested",
+                "location": "Summary!A2",
+                "op": 1,
+                "what": "value"
+              },
+              {
+                "after": 100000,
+                "cause": "requested",
+                "location": "Summary!B2",
+                "op": 1,
+                "what": "value"
+              },
+              {
+                "after": 0.4,
+                "cause": "requested",
+                "location": "Summary!C2",
+                "op": 1,
+                "what": "value"
+              },
+              {
+                "after": "Q2",
+                "cause": "requested",
+                "location": "Summary!A3",
+                "op": 1,
+                "what": "value"
+              },
+              {
+                "after": 120000,
+                "cause": "requested",
+                "location": "Summary!B3",
+                "op": 1,
+                "what": "value"
+              },
+              {
+                "after": 0.42,
+                "cause": "requested",
+                "location": "Summary!C3",
+                "op": 1,
+                "what": "value"
+              },
+              {
+                "after": "Q3",
+                "cause": "requested",
+                "location": "Summary!A4",
+                "op": 1,
+                "what": "value"
+              },
+              {
+                "after": 135000,
+                "cause": "requested",
+                "location": "Summary!B4",
+                "op": 1,
+                "what": "value"
+              },
+              {
+                "after": 0.43,
+                "cause": "requested",
+                "location": "Summary!C4",
+                "op": 1,
+                "what": "value"
+              },
+              {
+                "after": "Q4",
+                "cause": "requested",
+                "location": "Summary!A5",
+                "op": 1,
+                "what": "value"
+              },
+              {
+                "after": 150000,
+                "cause": "requested",
+                "location": "Summary!B5",
+                "op": 1,
+                "what": "value"
+              },
+              {
+                "after": 0.45,
+                "cause": "requested",
+                "location": "Summary!C5",
+                "op": 1,
+                "what": "value"
+              },
+              {
+                "after": "=B2*C2",
+                "cause": "requested",
+                "location": "Summary!D2",
+                "op": 2,
+                "what": "formula"
+              },
+              {
+                "after": "fullCalcOnLoad=1",
+                "cause": "side_effect",
+                "location": "workbook",
+                "op": 2,
+                "what": "calc_flag"
+              },
+              {
+                "after": "=B3*C3",
+                "cause": "requested",
+                "location": "Summary!D3",
+                "op": 3,
+                "what": "formula"
+              },
+              {
+                "after": "=B4*C4",
+                "cause": "requested",
+                "location": "Summary!D4",
+                "op": 4,
+                "what": "formula"
+              },
+              {
+                "after": "=B5*C5",
+                "cause": "requested",
+                "location": "Summary!D5",
+                "op": 5,
+                "what": "formula"
+              },
+              {
+                "after": "Scenario",
+                "cause": "requested",
+                "location": "Summary!A6",
+                "op": 6,
+                "what": "value"
+              },
+              {
+                "after": "Base",
+                "cause": "requested",
+                "location": "Summary!B6",
+                "op": 6,
+                "what": "value"
+              },
+              {
+                "after": "xf 1",
+                "before": "xf 0",
+                "cause": "requested",
+                "location": "Summary!A1",
+                "op": 7,
+                "what": "font"
+              },
+              {
+                "after": "xf 1",
+                "before": "xf 0",
+                "cause": "requested",
+                "location": "Summary!B1",
+                "op": 7,
+                "what": "font"
+              },
+              {
+                "after": "xf 1",
+                "before": "xf 0",
+                "cause": "requested",
+                "location": "Summary!C1",
+                "op": 7,
+                "what": "font"
+              },
+              {
+                "after": "xf 1",
+                "before": "xf 0",
+                "cause": "requested",
+                "location": "Summary!D1",
+                "op": 7,
+                "what": "font"
+              },
+              {
+                "after": {
+                  "locked": true,
+                  "number_format": "\"$\"#,##0",
+                  "xf": 5
+                },
+                "before": {
+                  "locked": true,
+                  "number_format": "General",
+                  "xf": 0
+                },
+                "cause": "requested",
+                "location": "Summary!B2",
+                "op": 8,
+                "what": "style"
+              },
+              {
+                "after": {
+                  "locked": true,
+                  "number_format": "\"$\"#,##0",
+                  "xf": 5
+                },
+                "before": {
+                  "locked": true,
+                  "number_format": "General",
+                  "xf": 0
+                },
+                "cause": "requested",
+                "location": "Summary!B3",
+                "op": 8,
+                "what": "style"
+              },
+              {
+                "after": {
+                  "locked": true,
+                  "number_format": "\"$\"#,##0",
+                  "xf": 5
+                },
+                "before": {
+                  "locked": true,
+                  "number_format": "General",
+                  "xf": 0
+                },
+                "cause": "requested",
+                "location": "Summary!B4",
+                "op": 8,
+                "what": "style"
+              },
+              {
+                "after": {
+                  "locked": true,
+                  "number_format": "\"$\"#,##0",
+                  "xf": 5
+                },
+                "before": {
+                  "locked": true,
+                  "number_format": "General",
+                  "xf": 0
+                },
+                "cause": "requested",
+                "location": "Summary!B5",
+                "op": 8,
+                "what": "style"
+              },
+              {
+                "after": {
+                  "locked": true,
+                  "number_format": "\"$\"#,##0",
+                  "xf": 5
+                },
+                "before": {
+                  "locked": true,
+                  "number_format": "General",
+                  "xf": 0
+                },
+                "cause": "requested",
+                "location": "Summary!D2",
+                "op": 9,
+                "what": "style"
+              },
+              {
+                "after": {
+                  "locked": true,
+                  "number_format": "\"$\"#,##0",
+                  "xf": 5
+                },
+                "before": {
+                  "locked": true,
+                  "number_format": "General",
+                  "xf": 0
+                },
+                "cause": "requested",
+                "location": "Summary!D3",
+                "op": 9,
+                "what": "style"
+              },
+              {
+                "after": {
+                  "locked": true,
+                  "number_format": "\"$\"#,##0",
+                  "xf": 5
+                },
+                "before": {
+                  "locked": true,
+                  "number_format": "General",
+                  "xf": 0
+                },
+                "cause": "requested",
+                "location": "Summary!D4",
+                "op": 9,
+                "what": "style"
+              },
+              {
+                "after": {
+                  "locked": true,
+                  "number_format": "\"$\"#,##0",
+                  "xf": 5
+                },
+                "before": {
+                  "locked": true,
+                  "number_format": "General",
+                  "xf": 0
+                },
+                "cause": "requested",
+                "location": "Summary!D5",
+                "op": 9,
+                "what": "style"
+              },
+              {
+                "after": {
+                  "locked": true,
+                  "number_format": "0%",
+                  "xf": 6
+                },
+                "before": {
+                  "locked": true,
+                  "number_format": "General",
+                  "xf": 0
+                },
+                "cause": "requested",
+                "location": "Summary!C2",
+                "op": 10,
+                "what": "style"
+              },
+              {
+                "after": {
+                  "locked": true,
+                  "number_format": "0%",
+                  "xf": 6
+                },
+                "before": {
+                  "locked": true,
+                  "number_format": "General",
+                  "xf": 0
+                },
+                "cause": "requested",
+                "location": "Summary!C3",
+                "op": 10,
+                "what": "style"
+              },
+              {
+                "after": {
+                  "locked": true,
+                  "number_format": "0%",
+                  "xf": 6
+                },
+                "before": {
+                  "locked": true,
+                  "number_format": "General",
+                  "xf": 0
+                },
+                "cause": "requested",
+                "location": "Summary!C4",
+                "op": 10,
+                "what": "style"
+              },
+              {
+                "after": {
+                  "locked": true,
+                  "number_format": "0%",
+                  "xf": 6
+                },
+                "before": {
+                  "locked": true,
+                  "number_format": "General",
+                  "xf": 0
+                },
+                "cause": "requested",
+                "location": "Summary!C5",
+                "op": 10,
+                "what": "style"
+              },
+              {
+                "after": 12,
+                "before": "default",
+                "cause": "requested",
+                "location": "Summary!A:A",
+                "op": 11,
+                "what": "column_width"
+              },
+              {
+                "after": 14,
+                "before": "default",
+                "cause": "requested",
+                "location": "Summary!B:B",
+                "op": 12,
+                "what": "column_width"
+              },
+              {
+                "after": 10,
+                "before": "default",
+                "cause": "requested",
+                "location": "Summary!C:C",
+                "op": 13,
+                "what": "column_width"
+              },
+              {
+                "after": 14,
+                "before": "default",
+                "cause": "requested",
+                "location": "Summary!D:D",
+                "op": 14,
+                "what": "column_width"
+              },
+              {
+                "after": {
+                  "formula1": "\"Base,Upside,Downside\"",
+                  "formula2": null,
+                  "type": "list"
+                },
+                "cause": "requested",
+                "location": "Summary!B6",
+                "op": 15,
+                "what": "data_validation"
+              },
+              {
+                "after": {
+                  "anchor": "Summary!F2",
+                  "series": [
+                    {
+                      "categories": "Summary!$A$2:$A$5",
+                      "values": "Summary!$B$2:$B$5"
+                    }
+                  ],
+                  "title": "Quarterly revenue",
+                  "type": "column"
+                },
+                "cause": "requested",
+                "location": "chart:xl/charts/chart1.xml",
+                "op": 16,
+                "what": "chart"
+              },
+              {
+                "after": 40000,
+                "cause": "recalculated",
+                "location": "Summary!D2",
+                "what": "cached_value"
+              },
+              {
+                "after": 50400,
+                "cause": "recalculated",
+                "location": "Summary!D3",
+                "what": "cached_value"
+              },
+              {
+                "after": 58050,
+                "cause": "recalculated",
+                "location": "Summary!D4",
+                "what": "cached_value"
+              },
+              {
+                "after": 67500,
+                "cause": "recalculated",
+                "location": "Summary!D5",
+                "what": "cached_value"
+              }
+            ],
+            "parts": [
+              {
+                "bytes_after": 1161,
+                "bytes_before": 917,
+                "kind": "modified",
+                "part": "[Content_Types].xml"
+              },
+              {
+                "bytes_after": 1839,
+                "bytes_before": 0,
+                "kind": "added",
+                "part": "xl/charts/chart1.xml"
+              },
+              {
+                "bytes_after": 292,
+                "bytes_before": 0,
+                "kind": "added",
+                "part": "xl/drawings/_rels/drawing1.xml.rels"
+              },
+              {
+                "bytes_after": 1061,
+                "bytes_before": 0,
+                "kind": "added",
+                "part": "xl/drawings/drawing1.xml"
+              },
+              {
+                "bytes_after": 393,
+                "bytes_before": 374,
+                "kind": "modified",
+                "part": "xl/workbook.xml"
+              },
+              {
+                "bytes_after": 298,
+                "bytes_before": 0,
+                "kind": "added",
+                "part": "xl/worksheets/_rels/sheet1.xml.rels"
+              },
+              {
+                "bytes_after": 1921,
+                "bytes_before": 453,
+                "kind": "modified",
+                "part": "xl/worksheets/sheet1.xml"
+              }
+            ],
+            "schema": "lumeo.receipt/v1",
+            "warnings": [
+              "new revision: 7727b87fef27-r1",
+              "recalculated 4 formula value(s) with IronCalc"
+            ]
+          },
+          "revision": "7727b87fef27-r1",
+          "saved": {
+            "bytes": 5610,
+            "fingerprint": "7b9d59977a2c0b0b339f7cbb7b9d3fbfff6f9477b8ed0247a9665839dab94929",
+            "revision": "7727b87fef27-r1",
+            "saved": "WORK/tasks/new-workbook-creation-control/lumeo/app/evals/new-workbook-creation-control/output.xlsx"
+          },
+          "summary": "changed 44 requested item(s) and 5 dependent item(s) across 7 part(s); 2 warning(s)",
+          "verify": {
+            "checks": [
+              {
+                "detail": "every internal relationship resolves",
+                "name": "package.relationships",
+                "status": "pass"
+              },
+              {
+                "detail": "every part has a content type",
+                "name": "package.content_types",
+                "status": "pass"
+              },
+              {
+                "detail": "every edited XML part is well formed",
+                "name": "package.xml_well_formed",
+                "status": "pass"
+              },
+              {
+                "detail": "the saved package reopens under the same limits",
+                "name": "package.reopens",
+                "status": "pass"
+              },
+              {
+                "detail": "no formula errors in cached values or formulas",
+                "name": "xlsx.formula_errors",
+                "status": "pass"
+              },
+              {
+                "detail": "1 range(s) look one row/column short of their data",
+                "locations": [
+                  "chart Quarterly revenue series 0 cat: Summary!$A$2:$A$5 stops one short of data in A6"
+                ],
+                "name": "xlsx.stale_ranges",
+                "status": "warn"
+              },
+              {
+                "detail": "no typed numbers found in total lines",
+                "name": "acct.hardcoded_totals",
+                "status": "pass"
+              },
+              {
+                "detail": "no SUM ranges skip an adjacent number",
+                "name": "acct.sum_gaps",
+                "status": "pass"
+              },
+              {
+                "detail": "no sheet has Debit and Credit columns",
+                "name": "acct.trial_balance",
+                "status": "skipped"
+              },
+              {
+                "detail": "no cached values were cleared",
+                "name": "xlsx.calc_flag",
+                "status": "pass"
+              }
+            ],
+            "passed": true
+          }
+        },
+        "exit": 0,
+        "status": "ran",
+        "stderr": ""
+      }
+    },
+    "paper": {
+      "grade": {
+        "checks": 35,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "solve": {
+        "exit": 0,
+        "status": "ran",
+        "stderr": "",
+        "stdout": ""
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 35,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "operating-model-sheet-rename": {
+    "lumeo": {
+      "grade": {
+        "checks": 11,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 452,
+        "bytes_total_in": 21436,
+        "changed": [
+          "xl/charts/chart1.xml",
+          "xl/workbook.xml",
+          "xl/worksheets/sheet2.xml"
+        ],
+        "file_bytes_in": 7286,
+        "file_bytes_out": 7306,
+        "parts_changed": 3,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "output_sha256": "664319ee6ae23b51ce0c83fad68190df7fcd19dddeedff612c60eebdc095a4c4",
+      "solve": {
+        "cli": {
+          "receipt": {
+            "dry_run": false,
+            "fingerprint_before": "1f1007150f8304f532f6292aad34c2a7dae55576fd0657dd65fc3ccc6ae440ef",
+            "format": "xlsx",
+            "items": [
+              {
+                "after": "Operating Model",
+                "before": "Ops Model",
+                "cause": "requested",
+                "location": "sheet:Ops Model",
+                "op": 0,
+                "what": "sheet_name"
+              },
+              {
+                "after": "'Operating Model'!E2",
+                "before": "'Ops Model'!E2",
+                "cause": "repaired",
+                "location": "Dashboard!B1",
+                "op": 0,
+                "what": "formula"
+              },
+              {
+                "after": "'Operating Model'!E4",
+                "before": "'Ops Model'!E4",
+                "cause": "repaired",
+                "location": "Dashboard!B2",
+                "op": 0,
+                "what": "formula"
+              },
+              {
+                "after": "'Operating Model'!A1",
+                "before": "'Ops Model'!A1",
+                "cause": "repaired",
+                "location": "Dashboard!A4",
+                "op": 0,
+                "what": "hyperlink"
+              },
+              {
+                "after": "'Operating Model'!$A$1:$E$4",
+                "before": "'Ops Model'!$A$1:$E$4",
+                "cause": "repaired",
+                "location": "name:OpsQuarter",
+                "op": 0,
+                "what": "defined_name"
+              },
+              {
+                "after": "'Operating Model'!$A$1:$E$4",
+                "before": "'Ops Model'!$A$1:$E$4",
+                "cause": "repaired",
+                "location": "name:_xlnm.Print_Area",
+                "op": 0,
+                "what": "defined_name"
+              },
+              {
+                "after": "'Operating Model'!$B$1:$D$1",
+                "before": "'Ops Model'!$B$1:$D$1",
+                "cause": "repaired",
+                "location": "chart:xl/charts/chart1.xml/series:0/cat",
+                "op": 0,
+                "what": "chart_ref"
+              },
+              {
+                "after": "'Operating Model'!$B$2:$D$2",
+                "before": "'Ops Model'!$B$2:$D$2",
+                "cause": "repaired",
+                "location": "chart:xl/charts/chart1.xml/series:0/val",
+                "op": 0,
+                "what": "chart_ref"
+              }
+            ],
+            "parts": [
+              {
+                "bytes_after": 1232,
+                "bytes_before": 1220,
+                "kind": "modified",
+                "part": "xl/charts/chart1.xml"
+              },
+              {
+                "bytes_after": 880,
+                "bytes_before": 862,
+                "kind": "modified",
+                "part": "xl/workbook.xml"
+              },
+              {
+                "bytes_after": 898,
+                "bytes_before": 880,
+                "kind": "modified",
+                "part": "xl/worksheets/sheet2.xml"
+              }
+            ],
+            "schema": "lumeo.receipt/v1",
+            "warnings": [
+              "new revision: 1f1007150f83-r1"
+            ]
+          },
+          "revision": "1f1007150f83-r1",
+          "saved": {
+            "bytes": 7306,
+            "fingerprint": "664319ee6ae23b51ce0c83fad68190df7fcd19dddeedff612c60eebdc095a4c4",
+            "revision": "1f1007150f83-r1",
+            "saved": "WORK/tasks/operating-model-sheet-rename/lumeo/app/evals/operating-model-sheet-rename/output.xlsx"
+          },
+          "summary": "changed 1 requested item(s) and 7 dependent item(s) across 3 part(s); 1 warning(s)",
+          "verify": {
+            "checks": [
+              {
+                "detail": "every internal relationship resolves",
+                "name": "package.relationships",
+                "status": "pass"
+              },
+              {
+                "detail": "every part has a content type",
+                "name": "package.content_types",
+                "status": "pass"
+              },
+              {
+                "detail": "every edited XML part is well formed",
+                "name": "package.xml_well_formed",
+                "status": "pass"
+              },
+              {
+                "detail": "the saved package reopens under the same limits",
+                "name": "package.reopens",
+                "status": "pass"
+              },
+              {
+                "detail": "no formula errors in cached values or formulas",
+                "name": "xlsx.formula_errors",
+                "status": "pass"
+              },
+              {
+                "detail": "chart, name, validation, conditional-format and table ranges look intact",
+                "name": "xlsx.stale_ranges",
+                "status": "pass"
+              },
+              {
+                "detail": "no typed numbers found in total lines",
+                "name": "acct.hardcoded_totals",
+                "status": "pass"
+              },
+              {
+                "detail": "no SUM ranges skip an adjacent number",
+                "name": "acct.sum_gaps",
+                "status": "pass"
+              },
+              {
+                "detail": "no sheet has Debit and Credit columns",
+                "name": "acct.trial_balance",
+                "status": "skipped"
+              },
+              {
+                "detail": "no cached values were cleared",
+                "name": "xlsx.calc_flag",
+                "status": "pass"
+              }
+            ],
+            "passed": true
+          }
+        },
+        "exit": 0,
+        "status": "ran",
+        "stderr": ""
+      }
+    },
+    "paper": {
+      "grade": {
+        "checks": 11,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 983,
+        "bytes_total_in": 21436,
+        "changed": [
+          "xl/charts/chart1.xml",
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet2.xml"
+        ],
+        "file_bytes_in": 7286,
+        "file_bytes_out": 7298,
+        "parts_changed": 4,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "output_sha256": "26bbc96507de2aa4e0b2f76e0a597f64087aa93b7e235633578977da5ec07393",
+      "solve": {
+        "exit": 0,
+        "status": "ran",
+        "stderr": "",
+        "stdout": ""
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 11,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 941,
+        "bytes_total_in": 21436,
+        "changed": [
+          "xl/charts/chart1.xml",
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet2.xml"
+        ],
+        "file_bytes_in": 7286,
+        "file_bytes_out": 7299,
+        "parts_changed": 4,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "output_sha256": "2eece048464de723a81aa6356169324707617b6882de189c088b2b3aee9b183d",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "pivot-source-edit-with-stale-cache": {
+    "lumeo": {
+      "grade": {
+        "checks": 22,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 11,
+        "bytes_total_in": 34121,
+        "changed": [
+          "xl/pivotCache/pivotCacheDefinition1.xml",
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 14231,
+        "file_bytes_out": 14242,
+        "parts_changed": 2,
+        "parts_total_in": 28,
+        "removed": []
+      },
+      "output_sha256": "a9fadc6b005a05923c41b572f5991607a5253140d670c47d3a811b89f5f32389",
+      "solve": {
+        "cli": {
+          "receipt": {
+            "dry_run": false,
+            "fingerprint_before": "50b8c1d65359e2e596f1d6ec3b1c5a7032f654ac09e28f433fec3102c086ad47",
+            "format": "xlsx",
+            "items": [
+              {
+                "after": 125,
+                "before": 100,
+                "cause": "requested",
+                "location": "Source!B2",
+                "op": 0,
+                "what": "value"
+              },
+              {
+                "after": "refreshOnLoad=1",
+                "cause": "side_effect",
+                "location": "pivot:xl/pivotCache/pivotCacheDefinition1.xml",
+                "op": 0,
+                "what": "pivot_refresh"
+              }
+            ],
+            "parts": [
+              {
+                "bytes_after": 826,
+                "bytes_before": 826,
+                "kind": "modified",
+                "part": "xl/pivotCache/pivotCacheDefinition1.xml"
+              },
+              {
+                "bytes_after": 769,
+                "bytes_before": 775,
+                "kind": "modified",
+                "part": "xl/worksheets/sheet1.xml"
+              }
+            ],
+            "schema": "lumeo.receipt/v1",
+            "warnings": [
+              "the pivot cache xl/pivotCache/pivotCacheDefinition1.xml summarizes changed data; it is marked to refresh when Excel opens the file",
+              "new revision: 50b8c1d65359-r1"
+            ]
+          },
+          "revision": "50b8c1d65359-r1",
+          "saved": {
+            "bytes": 14242,
+            "fingerprint": "a9fadc6b005a05923c41b572f5991607a5253140d670c47d3a811b89f5f32389",
+            "revision": "50b8c1d65359-r1",
+            "saved": "WORK/tasks/pivot-source-edit-with-stale-cache/lumeo/app/evals/pivot-source-edit-with-stale-cache/output.xlsx"
+          },
+          "summary": "changed 1 requested item(s) and 1 dependent item(s) across 2 part(s); 2 warning(s)",
+          "verify": {
+            "checks": [
+              {
+                "detail": "every internal relationship resolves",
+                "name": "package.relationships",
+                "status": "pass"
+              },
+              {
+                "detail": "every part has a content type",
+                "name": "package.content_types",
+                "status": "pass"
+              },
+              {
+                "detail": "every edited XML part is well formed",
+                "name": "package.xml_well_formed",
+                "status": "pass"
+              },
+              {
+                "detail": "the saved package reopens under the same limits",
+                "name": "package.reopens",
+                "status": "pass"
+              },
+              {
+                "detail": "no formula errors in cached values or formulas",
+                "name": "xlsx.formula_errors",
+                "status": "pass"
+              },
+              {
+                "detail": "chart, name, validation, conditional-format and table ranges look intact",
+                "name": "xlsx.stale_ranges",
+                "status": "pass"
+              },
+              {
+                "detail": "no typed numbers found in total lines",
+                "name": "acct.hardcoded_totals",
+                "status": "pass"
+              },
+              {
+                "detail": "no SUM ranges skip an adjacent number",
+                "name": "acct.sum_gaps",
+                "status": "pass"
+              },
+              {
+                "detail": "no sheet has Debit and Credit columns",
+                "name": "acct.trial_balance",
+                "status": "skipped"
+              },
+              {
+                "detail": "no cached values were cleared",
+                "name": "xlsx.calc_flag",
+                "status": "pass"
+              }
+            ],
+            "passed": true
+          }
+        },
+        "exit": 0,
+        "status": "ran",
+        "stderr": ""
+      }
+    },
+    "paper": {
+      "grade": {
+        "checks": 22,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 260,
+        "bytes_total_in": 34121,
+        "changed": [
+          "xl/pivotCache/pivotCacheDefinition1.xml",
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 14231,
+        "file_bytes_out": 14233,
+        "parts_changed": 2,
+        "parts_total_in": 28,
+        "removed": []
+      },
+      "output_sha256": "35005617449fd728ecac061e2cc1e5c14d39647a49f64ccbf4026d1c4ca9c936",
+      "solve": {
+        "exit": 0,
+        "status": "ran",
+        "stderr": "",
+        "stdout": "refresh-on-load: ['xl/pivotCache/pivotCacheDefinition1.xml']\n"
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 22,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 260,
+        "bytes_total_in": 34121,
+        "changed": [
+          "xl/pivotCache/pivotCacheDefinition1.xml",
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 14231,
+        "file_bytes_out": 14233,
+        "parts_changed": 2,
+        "parts_total_in": 28,
+        "removed": []
+      },
+      "output_sha256": "bf3504d3836885cf9312176525491d0d7d1b8eb3f7c86d5ea4eaf59406abff04",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "protected-input-format-update": {
+    "lumeo": {
+      "grade": {
+        "checks": 8,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 145,
+        "bytes_total_in": 17838,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 5176,
+        "file_bytes_out": 5183,
+        "parts_changed": 1,
+        "parts_total_in": 9,
+        "removed": []
+      },
+      "output_sha256": "0eca77ce5fc60370192872d145509648eea49307e9239aa45859a402f1465f0e",
+      "solve": {
+        "cli": {
+          "receipt": {
+            "dry_run": false,
+            "fingerprint_before": "504afe8d22bcefec9236be571b0e2428e127773221a5c4ec346ad528901d93f5",
+            "format": "xlsx",
+            "items": [
+              {
+                "after": {
+                  "fill": "00FFF2CC",
+                  "font": {
+                    "color": "000000FF"
+                  },
+                  "locked": false,
+                  "number_format": "$#,##0",
+                  "xf": 1
+                },
+                "before": {
+                  "locked": false,
+                  "number_format": "General",
+                  "xf": 2
+                },
+                "cause": "requested",
+                "location": "Inputs!B3",
+                "op": 0,
+                "what": "style"
+              },
+              {
+                "after": {
+                  "fill": "00FFF2CC",
+                  "font": {
+                    "color": "000000FF"
+                  },
+                  "locked": false,
+                  "number_format": "$#,##0",
+                  "xf": 1
+                },
+                "before": {
+                  "locked": false,
+                  "number_format": "General",
+                  "xf": 2
+                },
+                "cause": "requested",
+                "location": "Inputs!B4",
+                "op": 0,
+                "what": "style"
+              }
+            ],
+            "parts": [
+              {
+                "bytes_after": 1349,
+                "bytes_before": 1349,
+                "kind": "modified",
+                "part": "xl/worksheets/sheet1.xml"
+              }
+            ],
+            "schema": "lumeo.receipt/v1",
+            "warnings": [
+              "'Inputs' is protected and its protection does not allow formatting cells in Excel; the formatting was written as requested (acknowledge_protection) and the sheet protection was left unchanged",
+              "new revision: 504afe8d22bc-r1"
+            ]
+          },
+          "revision": "504afe8d22bc-r1",
+          "saved": {
+            "bytes": 5183,
+            "fingerprint": "0eca77ce5fc60370192872d145509648eea49307e9239aa45859a402f1465f0e",
+            "revision": "504afe8d22bc-r1",
+            "saved": "WORK/tasks/protected-input-format-update/lumeo/app/evals/protected-input-format-update/output.xlsx"
+          },
+          "summary": "changed 2 requested item(s) and 0 dependent item(s) across 1 part(s); 2 warning(s)",
+          "verify": {
+            "checks": [
+              {
+                "detail": "every internal relationship resolves",
+                "name": "package.relationships",
+                "status": "pass"
+              },
+              {
+                "detail": "every part has a content type",
+                "name": "package.content_types",
+                "status": "pass"
+              },
+              {
+                "detail": "every edited XML part is well formed",
+                "name": "package.xml_well_formed",
+                "status": "pass"
+              },
+              {
+                "detail": "the saved package reopens under the same limits",
+                "name": "package.reopens",
+                "status": "pass"
+              },
+              {
+                "detail": "no formula errors in cached values or formulas",
+                "name": "xlsx.formula_errors",
+                "status": "pass"
+              },
+              {
+                "detail": "chart, name, validation, conditional-format and table ranges look intact",
+                "name": "xlsx.stale_ranges",
+                "status": "pass"
+              },
+              {
+                "detail": "no typed numbers found in total lines",
+                "name": "acct.hardcoded_totals",
+                "status": "pass"
+              },
+              {
+                "detail": "no SUM ranges skip an adjacent number",
+                "name": "acct.sum_gaps",
+                "status": "pass"
+              },
+              {
+                "detail": "no sheet has Debit and Credit columns",
+                "name": "acct.trial_balance",
+                "status": "skipped"
+              },
+              {
+                "detail": "no cached values were cleared",
+                "name": "xlsx.calc_flag",
+                "status": "pass"
+              }
+            ],
+            "passed": true
+          }
+        },
+        "exit": 0,
+        "status": "ran",
+        "stderr": ""
+      }
+    },
+    "paper": {
+      "grade": {
+        "checks": 8,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 405,
+        "bytes_total_in": 17838,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 5176,
+        "file_bytes_out": 5173,
+        "parts_changed": 1,
+        "parts_total_in": 9,
+        "removed": []
+      },
+      "output_sha256": "a697ccb15e5605fca867d37aaef8ce8e4b71c1785dce328841abfe73d1a5de11",
+      "solve": {
+        "exit": 0,
+        "status": "ran",
+        "stderr": "",
+        "stdout": ""
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 8,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 405,
+        "bytes_total_in": 17838,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 5176,
+        "file_bytes_out": 5173,
+        "parts_changed": 1,
+        "parts_total_in": 9,
+        "removed": []
+      },
+      "output_sha256": "665322843589b0a0b6736b9de5df117884f20863e854eaf797b1fc1523a535e4",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "regional-hiring-input-update": {
+    "lumeo": {
+      "grade": {
+        "checks": 36,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 303,
+        "bytes_total_in": 27940,
+        "changed": [
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet3.xml"
+        ],
+        "file_bytes_in": 8850,
+        "file_bytes_out": 8882,
+        "parts_changed": 2,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "output_sha256": "a5cbd995dc3dbbb20e2476b7f5d577a9d677e88e6bab3fdae7c628ea7b785d53",
+      "solve": {
+        "cli": {
+          "receipt": {
+            "dry_run": false,
+            "fingerprint_before": "7a1498f2de354a99e05689391296c6f34906947608ba7fbbde7b022bed2bf884",
+            "format": "xlsx",
+            "items": [
+              {
+                "after": 14,
+                "before": 10,
+                "cause": "requested",
+                "location": "'FY2027 Plan'!C4",
+                "op": 0,
+                "what": "value"
+              },
+              {
+                "after": 46,
+                "cause": "recalculated",
+                "location": "'FY2027 Plan'!C7",
+                "what": "cached_value"
+              },
+              {
+                "after": 86,
+                "cause": "recalculated",
+                "location": "'FY2027 Plan'!E4",
+                "what": "cached_value"
+              },
+              {
+                "after": 300,
+                "cause": "recalculated",
+                "location": "'FY2027 Plan'!E7",
+                "what": "cached_value"
+              },
+              {
+                "after": 300,
+                "cause": "recalculated",
+                "location": "Overview!B6",
+                "what": "cached_value"
+              }
+            ],
+            "parts": [
+              {
+                "bytes_after": 2117,
+                "bytes_before": 2123,
+                "kind": "modified",
+                "part": "xl/worksheets/sheet3.xml"
+              },
+              {
+                "bytes_after": 1370,
+                "bytes_before": 1365,
+                "kind": "modified",
+                "part": "xl/worksheets/sheet1.xml"
+              }
+            ],
+            "schema": "lumeo.receipt/v1",
+            "warnings": [
+              "new revision: 7a1498f2de35-r1",
+              "recalculated 4 formula value(s) with IronCalc"
+            ]
+          },
+          "revision": "7a1498f2de35-r1",
+          "saved": {
+            "bytes": 8882,
+            "fingerprint": "a5cbd995dc3dbbb20e2476b7f5d577a9d677e88e6bab3fdae7c628ea7b785d53",
+            "revision": "7a1498f2de35-r1",
+            "saved": "WORK/tasks/regional-hiring-input-update/lumeo/app/evals/regional-hiring-input-update/output.xlsx"
+          },
+          "summary": "changed 1 requested item(s) and 4 dependent item(s) across 2 part(s); 2 warning(s)",
+          "verify": {
+            "checks": [
+              {
+                "detail": "every internal relationship resolves",
+                "name": "package.relationships",
+                "status": "pass"
+              },
+              {
+                "detail": "every part has a content type",
+                "name": "package.content_types",
+                "status": "pass"
+              },
+              {
+                "detail": "every edited XML part is well formed",
+                "name": "package.xml_well_formed",
+                "status": "pass"
+              },
+              {
+                "detail": "the saved package reopens under the same limits",
+                "name": "package.reopens",
+                "status": "pass"
+              },
+              {
+                "detail": "no formula errors in cached values or formulas",
+                "name": "xlsx.formula_errors",
+                "status": "pass"
+              },
+              {
+                "detail": "chart, name, validation, conditional-format and table ranges look intact",
+                "name": "xlsx.stale_ranges",
+                "status": "pass"
+              },
+              {
+                "detail": "no typed numbers found in total lines",
+                "name": "acct.hardcoded_totals",
+                "status": "pass"
+              },
+              {
+                "detail": "no SUM ranges skip an adjacent number",
+                "name": "acct.sum_gaps",
+                "status": "pass"
+              },
+              {
+                "detail": "no sheet has Debit and Credit columns",
+                "name": "acct.trial_balance",
+                "status": "skipped"
+              },
+              {
+                "detail": "no cached values were cleared",
+                "name": "xlsx.calc_flag",
+                "status": "pass"
+              }
+            ],
+            "passed": true
+          }
+        },
+        "exit": 0,
+        "status": "ran",
+        "stderr": ""
+      }
+    },
+    "paper": {
+      "grade": {
+        "checks": 36,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 4757,
+        "bytes_total_in": 27940,
+        "changed": [
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet2.xml",
+          "xl/worksheets/sheet3.xml",
+          "xl/worksheets/sheet4.xml"
+        ],
+        "file_bytes_in": 8850,
+        "file_bytes_out": 8846,
+        "parts_changed": 5,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "output_sha256": "f3a477d6f3783072020faab75d61bf35019160b8450c2d62be88a8982240cb2d",
+      "solve": {
+        "exit": 0,
+        "status": "ran",
+        "stderr": "",
+        "stdout": ""
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 36,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 4757,
+        "bytes_total_in": 27940,
+        "changed": [
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet2.xml",
+          "xl/worksheets/sheet3.xml",
+          "xl/worksheets/sheet4.xml"
+        ],
+        "file_bytes_in": 8850,
+        "file_bytes_out": 8846,
+        "parts_changed": 5,
+        "parts_total_in": 14,
+        "removed": []
+      },
+      "output_sha256": "c48a4aeb70654f890fc974115f848cb3247e8d761e9e6031e3be35f8c707a5d9",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "revenue-plan-row-insertion": {
+    "lumeo": {
+      "grade": {
+        "checks": 16,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 748,
+        "bytes_total_in": 9470,
+        "changed": [
+          "xl/charts/chart1.xml",
+          "xl/drawings/drawing1.xml",
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet2.xml"
+        ],
+        "file_bytes_in": 11038,
+        "file_bytes_out": 8410,
+        "parts_changed": 5,
+        "parts_total_in": 13,
+        "removed": []
+      },
+      "output_sha256": "997117feea6941d3e47e149a61a192672070f75ada62c5d5f05997fdc5042d8a",
+      "solve": {
+        "cli": {
+          "receipt": {
+            "dry_run": false,
+            "fingerprint_before": "ed484760189b195cee0fb21f7576d85d3562c1f6cacbcac7c894b7665cb7af59",
+            "format": "xlsx",
+            "items": [
+              {
+                "after": "inserted 1 rows at 7:7",
+                "cause": "requested",
+                "location": "'Revenue Plan'!7:7",
+                "op": 0,
+                "what": "rows_inserted"
+              },
+              {
+                "after": "A8:D8",
+                "before": "A7:D7",
+                "cause": "shifted",
+                "location": "'Revenue Plan'!A8:D8",
+                "op": 0,
+                "what": "cells"
+              },
+              {
+                "after": "SUM(B5:B7)",
+                "before": "SUM(B5:B6)",
+                "cause": "repaired",
+                "location": "'Revenue Plan'!B8",
+                "op": 0,
+                "what": "formula"
+              },
+              {
+                "after": "SUM(D5:D7)",
+                "before": "SUM(D5:D6)",
+                "cause": "repaired",
+                "location": "'Revenue Plan'!D8",
+                "op": 0,
+                "what": "formula"
+              },
+              {
+                "after": "D5:D7",
+                "before": "D5:D6",
+                "cause": "repaired",
+                "location": "'Revenue Plan'!D5:D7",
+                "op": 0,
+                "what": "cf_ref"
+              },
+              {
+                "after": "B5:B7",
+                "before": "B5:B6",
+                "cause": "repaired",
+                "location": "'Revenue Plan'!B5:B7",
+                "op": 0,
+                "what": "validation_ref"
+              },
+              {
+                "after": "'Revenue Plan'!D8",
+                "before": "'Revenue Plan'!D7",
+                "cause": "repaired",
+                "location": "Summary!B4",
+                "op": 0,
+                "what": "formula"
+              },
+              {
+                "after": "'Revenue Plan'!$A$5:$D$7",
+                "before": "'Revenue Plan'!$A$5:$D$6",
+                "cause": "repaired",
+                "location": "name:RevenuePlanRows",
+                "op": 0,
+                "what": "defined_name"
+              },
+              {
+                "after": "'Revenue Plan'!$A$5:$A$7",
+                "before": "'Revenue Plan'!$A$5:$A$6",
+                "cause": "repaired",
+                "location": "chart:xl/charts/chart1.xml/series:0/cat",
+                "op": 0,
+                "what": "chart_ref"
+              },
+              {
+                "after": "'Revenue Plan'!$D$5:$D$7",
+                "before": "'Revenue Plan'!$D$5:$D$6",
+                "cause": "repaired",
+                "location": "chart:xl/charts/chart1.xml/series:0/val",
+                "op": 0,
+                "what": "chart_ref"
+              },
+              {
+                "after": {
+                  "cells": [
+                    "C7",
+                    "D7"
+                  ],
+                  "format_from": "above",
+                  "source": "6:6",
+                  "styled_cells": 2
+                },
+                "cause": "side_effect",
+                "location": "'Revenue Plan'!7:7",
+                "op": 0,
+                "what": "style"
+              },
+              {
+                "after": 3000,
+                "before": 1750,
+                "cause": "recalculated",
+                "location": "'Revenue Plan'!B8",
+                "op": 0,
+                "what": "cached_value"
+              },
+              {
+                "after": 43000,
+                "before": 20500,
+                "cause": "recalculated",
+                "location": "'Revenue Plan'!D8",
+                "op": 0,
+                "what": "cached_value"
+              },
+              {
+                "after": 43000,
+                "before": 20500,
+                "cause": "recalculated",
+                "location": "Summary!B4",
+                "op": 0,
+                "what": "cached_value"
+              },
+              {
+                "after": "Enterprise",
+                "cause": "requested",
+                "location": "'Revenue Plan'!A7",
+                "op": 1,
+                "what": "value"
+              },
+              {
+                "after": 1250,
+                "cause": "requested",
+                "location": "'Revenue Plan'!B7",
+                "op": 1,
+                "what": "value"
+              },
+              {
+                "after": 18,
+                "cause": "requested",
+                "location": "'Revenue Plan'!C7",
+                "op": 1,
+                "what": "value"
+              },
+              {
+                "after": "=B7*C7",
+                "cause": "requested",
+                "location": "'Revenue Plan'!D7",
+                "op": 2,
+                "what": "formula"
+              },
+              {
+                "after": 22500,
+                "cause": "recalculated",
+                "location": "'Revenue Plan'!D7",
+                "what": "cached_value"
+              }
+            ],
+            "parts": [
+              {
+                "bytes_after": 1187,
+                "bytes_before": 1187,
+                "kind": "modified",
+                "part": "xl/charts/chart1.xml"
+              },
+              {
+                "bytes_after": 859,
+                "bytes_before": 859,
+                "kind": "modified",
+                "part": "xl/drawings/drawing1.xml"
+              },
+              {
+                "bytes_after": 446,
+                "bytes_before": 446,
+                "kind": "modified",
+                "part": "xl/workbook.xml"
+              },
+              {
+                "bytes_after": 1682,
+                "bytes_before": 1548,
+                "kind": "modified",
+                "part": "xl/worksheets/sheet1.xml"
+              },
+              {
+                "bytes_after": 598,
+                "bytes_before": 610,
+                "kind": "modified",
+                "part": "xl/worksheets/sheet2.xml"
+              }
+            ],
+            "schema": "lumeo.receipt/v1",
+            "warnings": [
+              "grow_adjacent: 7 range(s) that ended on row 6 were extended to cover the inserted 7:7 (locations as before the insert): formula 'Revenue Plan'!B7 (=SUM(B5:B6)); formula 'Revenue Plan'!D7 (=SUM(D5:D6)); conditional format 'Revenue Plan'!D5:D6; data validation 'Revenue Plan'!B5:B6; name RevenuePlanRows ('Revenue Plan'!$A$5:$D$6); chart:xl/charts/chart1.xml/series:0/cat ('Revenue Plan'!$A$5:$A$6); chart:xl/charts/chart1.xml/series:0/val ('Revenue Plan'!$D$5:$D$6)",
+              "new revision: ed484760189b-r1",
+              "recalculated 4 formula value(s) with IronCalc"
+            ]
+          },
+          "revision": "ed484760189b-r1",
+          "saved": {
+            "bytes": 8410,
+            "fingerprint": "997117feea6941d3e47e149a61a192672070f75ada62c5d5f05997fdc5042d8a",
+            "revision": "ed484760189b-r1",
+            "saved": "WORK/tasks/revenue-plan-row-insertion/lumeo/app/evals/revenue-plan-row-insertion/output.xlsx"
+          },
+          "summary": "changed 5 requested item(s) and 14 dependent item(s) across 5 part(s); 3 warning(s)",
+          "verify": {
+            "checks": [
+              {
+                "detail": "every internal relationship resolves",
+                "name": "package.relationships",
+                "status": "pass"
+              },
+              {
+                "detail": "every part has a content type",
+                "name": "package.content_types",
+                "status": "pass"
+              },
+              {
+                "detail": "every edited XML part is well formed",
+                "name": "package.xml_well_formed",
+                "status": "pass"
+              },
+              {
+                "detail": "the saved package reopens under the same limits",
+                "name": "package.reopens",
+                "status": "pass"
+              },
+              {
+                "detail": "no formula errors in cached values or formulas",
+                "name": "xlsx.formula_errors",
+                "status": "pass"
+              },
+              {
+                "detail": "chart, name, validation, conditional-format and table ranges look intact",
+                "name": "xlsx.stale_ranges",
+                "status": "pass"
+              },
+              {
+                "detail": "no typed numbers found in total lines",
+                "name": "acct.hardcoded_totals",
+                "status": "pass"
+              },
+              {
+                "detail": "no SUM ranges skip an adjacent number",
+                "name": "acct.sum_gaps",
+                "status": "pass"
+              },
+              {
+                "detail": "no sheet has Debit and Credit columns",
+                "name": "acct.trial_balance",
+                "status": "skipped"
+              },
+              {
+                "detail": "0 formula cell(s) need recalculation and fullCalcOnLoad is set",
+                "name": "xlsx.calc_flag",
+                "status": "pass"
+              }
+            ],
+            "passed": true
+          }
+        },
+        "exit": 0,
+        "status": "ran",
+        "stderr": ""
+      }
+    },
+    "paper": {
+      "grade": {
+        "checks": 16,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 1306,
+        "bytes_total_in": 9470,
+        "changed": [
+          "xl/charts/chart1.xml",
+          "xl/drawings/drawing1.xml",
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet2.xml"
+        ],
+        "file_bytes_in": 11038,
+        "file_bytes_out": 8391,
+        "parts_changed": 5,
+        "parts_total_in": 13,
+        "removed": []
+      },
+      "output_sha256": "3b768872f2e6a8b96388d18f9157a930ab43984bcecac06e4cd2235da722cf30",
+      "solve": {
+        "exit": 0,
+        "status": "ran",
+        "stderr": "",
+        "stdout": "remap: AddressRemap('Revenue Plan', insert_rows, index=6, amount=1)\n"
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 16,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 757,
+        "bytes_total_in": 9470,
+        "changed": [
+          "xl/charts/chart1.xml",
+          "xl/drawings/drawing1.xml",
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml",
+          "xl/worksheets/sheet2.xml"
+        ],
+        "file_bytes_in": 11038,
+        "file_bytes_out": 11215,
+        "parts_changed": 5,
+        "parts_total_in": 13,
+        "removed": []
+      },
+      "output_sha256": "0d8d5cba2a41e5e4752dd661ad570637e2a16a7b32b6e2478c6d9711636dc60e",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "structured-reference-cache-invalidation": {
+    "lumeo": {
+      "grade": {
+        "checks": 22,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 401,
+        "bytes_total_in": 19459,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 6271,
+        "file_bytes_out": 6274,
+        "parts_changed": 1,
+        "parts_total_in": 12,
+        "removed": []
+      },
+      "output_sha256": "4a495ce205404468d46a951bb4e308afddf7c33e7aec7d7cbfa14a793b86698b",
+      "solve": {
+        "cli": {
+          "receipt": {
+            "dry_run": false,
+            "fingerprint_before": "d6969638ed5a43d32c13d92518e573211a67ba821d72b9f7bf114ad517bd753c",
+            "format": "xlsx",
+            "items": [
+              {
+                "after": 125,
+                "before": 100,
+                "cause": "requested",
+                "location": "Inputs!B2",
+                "op": 0,
+                "what": "value"
+              },
+              {
+                "before": 200,
+                "cause": "recalculated",
+                "location": "Inputs!C2",
+                "op": 0,
+                "what": "cached_value"
+              },
+              {
+                "after": 325,
+                "before": 300,
+                "cause": "recalculated",
+                "location": "Inputs!D2",
+                "op": 0,
+                "what": "cached_value"
+              },
+              {
+                "after": 325,
+                "before": 300,
+                "cause": "recalculated",
+                "location": "Inputs!D4",
+                "op": 0,
+                "what": "cached_value"
+              },
+              {
+                "before": 900,
+                "cause": "recalculated",
+                "location": "Inputs!D5",
+                "op": 0,
+                "what": "cached_value"
+              }
+            ],
+            "parts": [
+              {
+                "bytes_after": 1605,
+                "bytes_before": 1651,
+                "kind": "modified",
+                "part": "xl/worksheets/sheet1.xml"
+              }
+            ],
+            "schema": "lumeo.receipt/v1",
+            "warnings": [
+              "new revision: d6969638ed5a-r1",
+              "recalculated 2 formula value(s) with IronCalc",
+              "2 formula value(s) left for Excel to recalculate on open (IronCalc not trusted for them): Inputs!C2, Inputs!D5"
+            ]
+          },
+          "revision": "d6969638ed5a-r1",
+          "saved": {
+            "bytes": 6274,
+            "fingerprint": "4a495ce205404468d46a951bb4e308afddf7c33e7aec7d7cbfa14a793b86698b",
+            "revision": "d6969638ed5a-r1",
+            "saved": "WORK/tasks/structured-reference-cache-invalidation/lumeo/app/evals/structured-reference-cache-invalidation/output.xlsx"
+          },
+          "summary": "changed 1 requested item(s) and 4 dependent item(s) across 1 part(s); 3 warning(s)",
+          "verify": {
+            "checks": [
+              {
+                "detail": "every internal relationship resolves",
+                "name": "package.relationships",
+                "status": "pass"
+              },
+              {
+                "detail": "every part has a content type",
+                "name": "package.content_types",
+                "status": "pass"
+              },
+              {
+                "detail": "every edited XML part is well formed",
+                "name": "package.xml_well_formed",
+                "status": "pass"
+              },
+              {
+                "detail": "the saved package reopens under the same limits",
+                "name": "package.reopens",
+                "status": "pass"
+              },
+              {
+                "detail": "no formula errors in cached values or formulas",
+                "name": "xlsx.formula_errors",
+                "status": "pass"
+              },
+              {
+                "detail": "chart, name, validation, conditional-format and table ranges look intact",
+                "name": "xlsx.stale_ranges",
+                "status": "pass"
+              },
+              {
+                "detail": "no typed numbers found in total lines",
+                "name": "acct.hardcoded_totals",
+                "status": "pass"
+              },
+              {
+                "detail": "no SUM ranges skip an adjacent number",
+                "name": "acct.sum_gaps",
+                "status": "pass"
+              },
+              {
+                "detail": "no sheet has Debit and Credit columns",
+                "name": "acct.trial_balance",
+                "status": "skipped"
+              },
+              {
+                "detail": "2 formula cell(s) need recalculation and fullCalcOnLoad is set",
+                "name": "xlsx.calc_flag",
+                "status": "pass"
+              }
+            ],
+            "passed": true
+          }
+        },
+        "exit": 0,
+        "status": "ran",
+        "stderr": ""
+      }
+    },
+    "paper": {
+      "grade": {
+        "checks": 22,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 927,
+        "bytes_total_in": 19459,
+        "changed": [
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 6271,
+        "file_bytes_out": 6277,
+        "parts_changed": 2,
+        "parts_total_in": 12,
+        "removed": []
+      },
+      "output_sha256": "06c0559c1577dff0882d8f59d2b77dfa2343d6ae317a325888ef49626093aa14",
+      "solve": {
+        "exit": 0,
+        "status": "ran",
+        "stderr": "",
+        "stdout": ""
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 22,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 927,
+        "bytes_total_in": 19459,
+        "changed": [
+          "xl/workbook.xml",
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 6271,
+        "file_bytes_out": 6277,
+        "parts_changed": 2,
+        "parts_total_in": 12,
+        "removed": []
+      },
+      "output_sha256": "2fa0794d4b36a9ed1df9b2b3904cb8f82a5bd3573732e68dd5e60b6bc547b329",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  },
+  "validation-guided-input": {
+    "lumeo": {
+      "grade": {
+        "checks": 6,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 20,
+        "bytes_total_in": 18997,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 5716,
+        "file_bytes_out": 5726,
+        "parts_changed": 1,
+        "parts_total_in": 10,
+        "removed": []
+      },
+      "output_sha256": "0210fc82d5630ffc203262420bd8f8ebf70f8957a9423ac158a3aa64307129e3",
+      "solve": {
+        "cli": {
+          "receipt": {
+            "dry_run": false,
+            "fingerprint_before": "263585dd88dfe6bcc2eacf51d852512c361b38bba9fe08c8569210d1b6c3283a",
+            "format": "xlsx",
+            "items": [
+              {
+                "after": "Ready for scheduling",
+                "before": "Intake",
+                "cause": "requested",
+                "location": "Request!B3",
+                "op": 0,
+                "what": "value"
+              }
+            ],
+            "parts": [
+              {
+                "bytes_after": 1317,
+                "bytes_before": 1303,
+                "kind": "modified",
+                "part": "xl/worksheets/sheet1.xml"
+              }
+            ],
+            "schema": "lumeo.receipt/v1",
+            "warnings": [
+              "new revision: 263585dd88df-r1"
+            ]
+          },
+          "revision": "263585dd88df-r1",
+          "saved": {
+            "bytes": 5726,
+            "fingerprint": "0210fc82d5630ffc203262420bd8f8ebf70f8957a9423ac158a3aa64307129e3",
+            "revision": "263585dd88df-r1",
+            "saved": "WORK/tasks/validation-guided-input/lumeo/app/evals/validation-guided-input/output.xlsx"
+          },
+          "summary": "changed 1 requested item(s) and 0 dependent item(s) across 1 part(s); 1 warning(s)",
+          "verify": {
+            "checks": [
+              {
+                "detail": "every internal relationship resolves",
+                "name": "package.relationships",
+                "status": "pass"
+              },
+              {
+                "detail": "every part has a content type",
+                "name": "package.content_types",
+                "status": "pass"
+              },
+              {
+                "detail": "every edited XML part is well formed",
+                "name": "package.xml_well_formed",
+                "status": "pass"
+              },
+              {
+                "detail": "the saved package reopens under the same limits",
+                "name": "package.reopens",
+                "status": "pass"
+              },
+              {
+                "detail": "no formula errors in cached values or formulas",
+                "name": "xlsx.formula_errors",
+                "status": "pass"
+              },
+              {
+                "detail": "chart, name, validation, conditional-format and table ranges look intact",
+                "name": "xlsx.stale_ranges",
+                "status": "pass"
+              },
+              {
+                "detail": "no typed numbers found in total lines",
+                "name": "acct.hardcoded_totals",
+                "status": "pass"
+              },
+              {
+                "detail": "no SUM ranges skip an adjacent number",
+                "name": "acct.sum_gaps",
+                "status": "pass"
+              },
+              {
+                "detail": "no sheet has Debit and Credit columns",
+                "name": "acct.trial_balance",
+                "status": "skipped"
+              },
+              {
+                "detail": "no cached values were cleared",
+                "name": "xlsx.calc_flag",
+                "status": "pass"
+              }
+            ],
+            "passed": true
+          }
+        },
+        "exit": 0,
+        "status": "ran",
+        "stderr": ""
+      }
+    },
+    "paper": {
+      "grade": {
+        "checks": 6,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 303,
+        "bytes_total_in": 18997,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 5716,
+        "file_bytes_out": 5724,
+        "parts_changed": 1,
+        "parts_total_in": 10,
+        "removed": []
+      },
+      "output_sha256": "da26eb7800350d08038ed26474de350a36a814f5e4ca46f4e07918156d264f41",
+      "solve": {
+        "exit": 0,
+        "status": "ran",
+        "stderr": "",
+        "stdout": "allowed: ['Intake', 'Ready for scheduling', 'Needs revision']\n"
+      }
+    },
+    "reference": {
+      "grade": {
+        "checks": 6,
+        "checks_failed": 0,
+        "failed": [],
+        "hard_failures": [],
+        "reward": 1.0
+      },
+      "integrity": {
+        "added": [],
+        "bytes_changed": 303,
+        "bytes_total_in": 18997,
+        "changed": [
+          "xl/worksheets/sheet1.xml"
+        ],
+        "file_bytes_in": 5716,
+        "file_bytes_out": 5724,
+        "parts_changed": 1,
+        "parts_total_in": 10,
+        "removed": []
+      },
+      "output_sha256": "08c24e3c80d77fc33943cabfb7668760fd7d45cad7356b58128af5d38c2950b2",
+      "solve": {
+        "status": "ran"
+      }
+    }
+  }
+}

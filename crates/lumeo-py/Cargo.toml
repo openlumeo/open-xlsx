@@ -1,0 +1,39 @@
+[package]
+name = "lumeo-py"
+description = "Python bindings (open_xlsx) for Lumeo Office for Excel"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[lib]
+name = "lumeo_py"
+crate-type = ["cdylib", "rlib"]
+# Behaviour is tested from Python (tests/test_open_xlsx.py). A Rust test
+# binary would need libpython at link time, which extension builds never use.
+test = false
+doctest = false
+
+[features]
+# Enabled by maturin via pyproject.toml. Workspace builds get the same effect
+# from PYO3_BUILD_EXTENSION_MODULE in .cargo/config.toml.
+extension-module = ["pyo3/extension-module"]
+default = ["xlsx"]
+xlsx = ["lumeo-office/xlsx"]
+
+[dependencies]
+lumeo-core.workspace = true
+lumeo-office.workspace = true
+pyo3 = { workspace = true, features = ["abi3-py39"] }
+pythonize.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[build-dependencies]
+pyo3-build-config = "0.30"
+
+# Code for the sibling formats (open-xlsx, open-docx, open-pptx share this source)
+# is compiled out here; these feature names are known, not available.
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(feature, values("docx", "pptx"))'] }

@@ -1,0 +1,19 @@
+[package]
+name = "lumeo-xlsx"
+description = "Byte-preserving Excel (.xlsx) engine for agent edits"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+lumeo-core.workspace = true
+quick-xml.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+regex.workspace = true
+zip.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["maturin>=1.7,<2"]
+build-backend = "maturin"
+
+[project]
+name = "open-xlsx"
+description = "Let AI agents edit existing Excel (.xlsx) files safely (Lumeo Office)"
+requires-python = ">=3.9"
+license = "MIT OR Apache-2.0"
+readme = "../../README.md"
+dynamic = ["version"]
+classifiers = [
+    "Programming Language :: Rust",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.maturin]
+python-source = "python"
+module-name = "open_xlsx._native"
+# extension-module is only enabled for wheel builds so `cargo test --workspace`
+# can still link the crate.
+features = ["extension-module"]

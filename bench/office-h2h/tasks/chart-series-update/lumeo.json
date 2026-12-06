@@ -1,0 +1,6 @@
+{
+  "note": "Repoint the Revenue series (values and categories) to Q2..Q4. chart_repoint rewrites the series' value cache from the cells (110, 120, 130); the category reference had no cache and gets none.",
+  "ops": [
+    {"op": "chart_repoint", "chart": "xl/charts/chart1.xml", "series": "Revenue", "values": "Model!$C$2:$E$2", "categories": "Model!$C$1:$E$1"}
+  ]
+}

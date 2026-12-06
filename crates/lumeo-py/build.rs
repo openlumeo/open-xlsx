@@ -30,13 +30,42 @@ fn main() {
     // `cargo build --workspace` runs, not only under maturin.
     pyo3_build_config::add_extension_module_link_args();
 
-    println!("cargo:rerun-if-changed=pyproject.toml");
+    // pyproject.toml sits next to this crate in the repository; in a source
+    // distribution maturin moves it to the archive's root, so look upward too.
+    let pyproject_path =
+        Path::new(&std::env::var("CARGO_MANIFEST_DIR").expect("CARGO_MANIFEST_DIR"))
+            .ancestors()
+            .map(|dir| dir.join("pyproject.toml"))
+            .find(|p| {
+                std::fs::read_to_string(p)
+                    .map(|t| t.lines().any(|l| l.trim().starts_with("module-name")))
+                    .unwrap_or(false)
+            })
+            .expect(
+                "no pyproject.toml with [tool.maturin] module-name next to this crate or above it",
+            );
+    println!("cargo:rerun-if-changed={}", pyproject_path.display());
     println!("cargo:rerun-if-changed=src/lib.rs");
-    let pyproject = std::fs::read_to_string("pyproject.toml").expect("read pyproject.toml");
+    let pyproject = std::fs::read_to_string(&pyproject_path).expect("read pyproject.toml");
     let package = package_name(&pyproject);
+    // the Python sources are `python-source`, relative to pyproject.toml (it moves with it)
+    let python_source = pyproject
+        .lines()
+        .map(str::trim)
+        .find(|l| l.starts_with("python-source"))
+        .and_then(|l| l.split_once('='))
+        .map(|(_, v)| v.trim().trim_matches('"').to_string())
+        .unwrap_or_else(|| "python".to_string());
+    let init = pyproject_path
+        .parent()
+        .expect("pyproject.toml has a folder")
+        .join(&python_source)
+        .join(&package)
+        .join("__init__.py");
     assert!(
-        Path::new("python").join(&package).join("__init__.py").is_file(),
-        "pyproject.toml names the Python package {package}, but python/{package}/__init__.py is missing"
+        init.is_file(),
+        "pyproject.toml names the Python package {package}, but {} is missing",
+        init.display()
     );
     let lib = std::fs::read_to_string("src/lib.rs").expect("read src/lib.rs");
     let attribute = format!("#[pyclass(module = \"{package}\")]");

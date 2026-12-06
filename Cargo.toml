@@ -9,6 +9,9 @@ members = [
     "crates/lumeo-mcp",
     "crates/lumeo-py",
 ]
+# The vendored IronCalc is a path dependency of lumeo-calc, not a member: its own tests and
+# lints stay upstream's.
+exclude = ["vendor/ironcalc"]
 
 [workspace.package]
 version = "0.1.0"
@@ -35,8 +38,3 @@ schemars = "1"
 pyo3 = "0.30"
 pythonize = "0.30"
 regex = "1"
-
-# IronCalc 0.9.1 with its 8 import-time println! calls redirected to stderr, so
-# recalculation can never write to stdout (the MCP stdio channel). See vendor/README.md.
-[patch.crates-io]
-ironcalc = { path = "vendor/ironcalc" }

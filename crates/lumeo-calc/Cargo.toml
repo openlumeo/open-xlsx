@@ -12,5 +12,8 @@ lumeo-core.workspace = true
 quick-xml.workspace = true
 serde.workspace = true
 serde_json.workspace = true
-ironcalc = "=0.9.1"
+# IronCalc 0.9.1 vendored with its 8 import-time println! calls redirected to stderr, so
+# recalculation can never write to stdout (the MCP stdio channel). See vendor/README.md.
+# A path dependency (not a [patch]) so Python source distributions carry it.
+ironcalc = { path = "../../vendor/ironcalc", version = "=0.9.1" }
 ironcalc_base = "=0.9.1"
